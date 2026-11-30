@@ -73,7 +73,7 @@ test('Offline reload runs the cached binding dependency chain and preserves save
   await page.evaluate(() => navigator.serviceWorker.ready);
   await expect.poll(() => page.evaluate(() => Boolean(navigator.serviceWorker.controller))).toBe(true);
   const cached = await page.evaluate(async () => {
-    const cache = await caches.open('today-cache-today-v2-foundation-116');
+    const cache = await caches.open('today-cache-today-v2-foundation-117');
     return Promise.all(['core-static-copy-ui.mjs', 'core-static-copy.mjs', 'date-presentation.mjs', 'locales/core-tr.mjs']
       .map(async name => Boolean(await cache.match(new URL('./modules/' + name, location.href)))));
   });
@@ -98,4 +98,23 @@ test('Offline reload runs the cached binding dependency chain and preserves save
   await page.locator('#btnStart').click();
   await expect(page.locator('#note')).toHaveValue('Sentetik çevrimdışı not');
   expect(await page.evaluate(() => document.documentElement.lang)).toBe('tr');
+});
+
+test('module cards, navigation and rendered module views use the approved names', async ({ page }) => {
+  await open(page);
+  await page.evaluate(() => TodayRouter.navigate('modules'));
+  const cards = page.locator('[data-view="modules"] [data-module] strong');
+  await expect(cards).toHaveText(['Core', 'Health', 'Sky', 'Radio', 'Odak', 'Planlar', 'Yerler']);
+  await page.evaluate(() => TodayRouter.navigate('pick'));
+  const nav = page.locator('[data-view="pick"] nav[aria-label="Ana modüller"]');
+  for (const name of ['Core', 'Health', 'Sky', 'Radio']) {
+    await expect(nav.getByRole('button', { name, exact: true })).toBeVisible();
+  }
+  for (const [route, selector, name] of [
+    ['sky', '#skyTitle', 'Sky'], ['radio', '#radioTitle', 'Radio'],
+    ['focus', '#focusTitle', 'Odak'], ['plans', '#plansTitle', 'Planlar'], ['places', '#placesTitle', 'Yerler']
+  ]) {
+    await page.evaluate(route => TodayRouter.navigate(route), route);
+    await expect(page.locator(selector)).toHaveText(name);
+  }
 });

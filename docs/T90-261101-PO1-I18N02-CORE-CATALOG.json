@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "purpose": "Source-aligned preparation catalog; not loaded by Today. Raw occurrences are evidence, not DOM bindings or complete UI coverage.",
   "sourceRef": "080a18e1c76f7d2057f17764e2b260d7075c430f",
-  "sourceSha256": "abfabdf4e36b75ddee617b71b37af18c0efa41eb48497da3d73754ecce46b499",
+  "sourceSha256": "a06019a88f976e74d619b2dbe41e90be30be186fff5afe067d94d6408ed59f88",
   "sourceBranch": "task/t90-261101-po1-radio-mini",
   "completeEnglishRelease": false,
   "dictionaryModule": "modules/locales/core-tr.mjs",
@@ -152,15 +152,15 @@
           },
           {
             "line": 1972,
-            "lineText": "        <div class=\"topbar\"><h1 class=\"title\" id=\"focusTitle\" data-view-title tabindex=\"-1\">Today Odak</h1><button class=\"back\" id=\"btnFocusBack\" type=\"button\">Alanlarım</button></div>"
+            "lineText": "        <div class=\"topbar\"><h1 class=\"title\" id=\"focusTitle\" data-view-title tabindex=\"-1\">Odak</h1><button class=\"back\" id=\"btnFocusBack\" type=\"button\">Alanlarım</button></div>"
           },
           {
             "line": 1992,
-            "lineText": "        <div class=\"topbar\"><h1 class=\"title\" id=\"plansTitle\" data-view-title tabindex=\"-1\">Today Planlar</h1><button class=\"back\" id=\"btnPlansBack\" type=\"button\">Alanlarım</button></div>"
+            "lineText": "        <div class=\"topbar\"><h1 class=\"title\" id=\"plansTitle\" data-view-title tabindex=\"-1\">Planlar</h1><button class=\"back\" id=\"btnPlansBack\" type=\"button\">Alanlarım</button></div>"
           },
           {
             "line": 2012,
-            "lineText": "        <div class=\"topbar\"><h1 class=\"title\" id=\"placesTitle\" data-view-title tabindex=\"-1\">Today Yerler</h1><button class=\"back\" id=\"btnPlacesBack\" type=\"button\">Alanlarım</button></div>"
+            "lineText": "        <div class=\"topbar\"><h1 class=\"title\" id=\"placesTitle\" data-view-title tabindex=\"-1\">Yerler</h1><button class=\"back\" id=\"btnPlacesBack\" type=\"button\">Alanlarım</button></div>"
           },
           {
             "line": 2982,
@@ -177,36 +177,128 @@
     },
     {
       "key": "modules.core.title",
-      "tr": "Today Core",
-      "en": "Today Core",
+      "tr": "Core",
+      "en": "Core",
       "parameters": [],
       "source": {
         "file": "index.html",
-        "literal": "Today Core",
+        "literal": "Core",
         "occurrences": [
           {
+            "line": 674,
+            "lineText": "/* Core ekranındaki sıfırlama butonu şimdilik görünmez */"
+          },
+          {
+            "line": 1748,
+            "lineText": "/* PO1-UX02: Core layout only; existing routes, handlers and palette stay intact. */"
+          },
+          {
+            "line": 1781,
+            "lineText": "#btnCoreFromModules {min-height:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere}"
+          },
+          {
+            "line": 1891,
+            "lineText": "      <button class=\"ghost\" id=\"btnCoreFromModules\" type=\"button\">Core’a dön</button>"
+          },
+          {
+            "line": 1900,
+            "lineText": "      id=\"btnModuleCore\""
+          },
+          {
+            "line": 1903,
+            "lineText": "      aria-labelledby=\"moduleCoreTitle\""
+          },
+          {
+            "line": 1904,
+            "lineText": "      aria-describedby=\"moduleCoreDesc\""
+          },
+          {
             "line": 1909,
-            "lineText": "        <strong id=\"moduleCoreTitle\">Today Core</strong>"
+            "lineText": "        <strong id=\"moduleCoreTitle\">Core</strong>"
+          },
+          {
+            "line": 1910,
+            "lineText": "        <small id=\"moduleCoreDesc\">Günlük, notlar ve ajanda</small>"
           },
           {
             "line": 2146,
-            "lineText": "    aria-label=\"Today Core\""
+            "lineText": "    aria-label=\"Core\""
+          },
+          {
+            "line": 2150,
+            "lineText": "    <span>Core</span>"
           },
           {
             "line": 2728,
-            "lineText": "      aria-label=\"Today Core\""
+            "lineText": "      aria-label=\"Core\""
+          },
+          {
+            "line": 2731,
+            "lineText": "      <span>Core</span>"
           },
           {
             "line": 2797,
-            "lineText": "      aria-label=\"Today Core\""
+            "lineText": "      aria-label=\"Core\""
+          },
+          {
+            "line": 2800,
+            "lineText": "      <span>Core</span>"
           },
           {
             "line": 2835,
-            "lineText": "          <button class=\"back\" id=\"btnBackToPick\" type=\"button\" aria-label=\"Today Core'a dön\">"
+            "lineText": "          <button class=\"back\" id=\"btnBackToPick\" type=\"button\" aria-label=\"Core'a dön\">"
+          },
+          {
+            "line": 2982,
+            "lineText": "            <nav class=\"settingsQuickNav\" aria-label=\"Core ve Alanlarım'a geçiş\">"
           },
           {
             "line": 2983,
-            "lineText": "              <button class=\"ghost\" id=\"btnCoreFromSettings\" type=\"button\">Today Core</button>"
+            "lineText": "              <button class=\"ghost\" id=\"btnCoreFromSettings\" type=\"button\">Core</button>"
+          },
+          {
+            "line": 3799,
+            "lineText": "/* PO1-NAV01: user-initiated Core entry and module access. */"
+          },
+          {
+            "line": 3806,
+            "lineText": "$(\"#btnCoreFromModules\").addEventListener(\"click\", () => {"
+          },
+          {
+            "line": 3811,
+            "lineText": "$(\"#btnCoreFromSettings\").addEventListener(\"click\", () => router.navigate(\"pick\"));"
+          },
+          {
+            "line": 3859,
+            "lineText": "  window.TodayCoreHasPendingNote = () => pendingNotes.size > 0;"
+          },
+          {
+            "line": 3905,
+            "lineText": "  const trySaveCoreChange = () => {"
+          },
+          {
+            "line": 3933,
+            "lineText": "    const value = window.TodayCoreMessages?.[key];"
+          },
+          {
+            "line": 3948,
+            "lineText": "      const saved = trySaveCoreChange();"
+          },
+          {
+            "line": 4006,
+            "lineText": "      const saved = trySaveCoreChange();"
+          },
+          {
+            "line": 4059,
+            "lineText": "    window.TodayCoreSkyLink?.unlink?.(k, {"
+          },
+          {
+            "line": 4068,
+            "lineText": "    const saved = trySaveCoreChange();"
+          },
+          {
+            "line": 4355,
+            "lineText": "      const labels = window.TodayCoreLabels?.[kind];"
           }
         ]
       },
@@ -233,40 +325,140 @@
     },
     {
       "key": "modules.health.title",
-      "tr": "Today Health",
-      "en": "Today Health",
+      "tr": "Health",
+      "en": "Health",
       "parameters": [],
       "source": {
         "file": "index.html",
-        "literal": "Today Health",
+        "literal": "Health",
         "occurrences": [
           {
+            "line": 1784,
+            "lineText": "/* PO1-UX03: scoped Health alignment; no route or data changes. */"
+          },
+          {
+            "line": 1916,
+            "lineText": "      id=\"btnModuleHealth\""
+          },
+          {
+            "line": 1919,
+            "lineText": "      aria-labelledby=\"moduleHealthTitle\""
+          },
+          {
+            "line": 1920,
+            "lineText": "      aria-describedby=\"moduleHealthDesc\""
+          },
+          {
             "line": 1925,
-            "lineText": "        <strong id=\"moduleHealthTitle\">Today Health</strong>"
+            "lineText": "        <strong id=\"moduleHealthTitle\">Health</strong>"
+          },
+          {
+            "line": 1926,
+            "lineText": "        <small id=\"moduleHealthDesc\">Beslenme, su ve yaşam</small>"
           },
           {
             "line": 2157,
-            "lineText": "    aria-label=\"Today Health\""
+            "lineText": "    aria-label=\"Health\""
+          },
+          {
+            "line": 2160,
+            "lineText": "    <span>Health</span>"
+          },
+          {
+            "line": 2186,
+            "lineText": "      id=\"btnModulesFromHealth\""
           },
           {
             "line": 2193,
-            "lineText": "    <span class=\"pill\">Today Health</span>"
+            "lineText": "    <span class=\"pill\">Health</span>"
+          },
+          {
+            "line": 2215,
+            "lineText": "            id=\"btnHealthPreviousDay\""
+          },
+          {
+            "line": 2222,
+            "lineText": "            id=\"btnHealthToday\""
+          },
+          {
+            "line": 2228,
+            "lineText": "            id=\"btnHealthNextDay\""
+          },
+          {
+            "line": 2236,
+            "lineText": "          Health açılınca günün özeti burada görünecek."
+          },
+          {
+            "line": 2242,
+            "lineText": "        id=\"btnHealthRefresh\""
+          },
+          {
+            "line": 2348,
+            "lineText": "            <li class=\"healthEmptyItem\">Health açılınca yerel kütüphane burada görünecek.</li>"
+          },
+          {
+            "line": 2376,
+            "lineText": "        id=\"btnHealthMealSubmit\""
+          },
+          {
+            "line": 2404,
+            "lineText": "          id=\"btnHealthNewFood\""
+          },
+          {
+            "line": 2410,
+            "lineText": "          id=\"btnHealthNewRecipe\""
+          },
+          {
+            "line": 2621,
+            "lineText": "            id=\"btnHealthLibrarySave\""
+          },
+          {
+            "line": 2627,
+            "lineText": "            id=\"btnHealthLibraryCancel\""
+          },
+          {
+            "line": 2644,
+            "lineText": "          <li class=\"healthEmptyItem\">Health açılınca kütüphanen burada görünecek.</li>"
+          },
+          {
+            "line": 2685,
+            "lineText": "        <li class=\"healthEmptyItem\">Health açılınca planlar burada görünecek.</li>"
+          },
+          {
+            "line": 2695,
+            "lineText": "        <li class=\"healthEmptyItem\">Health açılınca kayıtlar burada görünecek.</li>"
           },
           {
             "line": 2738,
-            "lineText": "      aria-label=\"Today Health\""
+            "lineText": "      aria-label=\"Health\""
+          },
+          {
+            "line": 2742,
+            "lineText": "      <span>Health</span>"
           },
           {
             "line": 2807,
-            "lineText": "      aria-label=\"Today Health\""
+            "lineText": "      aria-label=\"Health\""
+          },
+          {
+            "line": 2810,
+            "lineText": "      <span>Health</span>"
           },
           {
             "line": 3711,
-            "lineText": "      \"Today Health beslenme arayüzü yüklenemedi.\""
+            "lineText": "      \"Health beslenme arayüzü yüklenemedi.\""
           },
           {
             "line": 3722,
-            "lineText": "      \"Today Health kütüphane yönetim arayüzü yüklenemedi.\""
+            "lineText": "      \"Health kütüphane yönetim arayüzü yüklenemedi.\""
+          },
+          {
+            "line": 3816,
+            "lineText": "  \"#btnModulesFromHealth\","
+          },
+          {
+            "line": 4646,
+            "lineText": "  // Health UI yalnız olaylarını bağlar; veriyi Health açılınca okur."
           }
         ]
       },
@@ -293,36 +485,100 @@
     },
     {
       "key": "modules.sky.title",
-      "tr": "Today Sky",
-      "en": "Today Sky",
+      "tr": "Sky",
+      "en": "Sky",
       "parameters": [],
       "source": {
         "file": "index.html",
-        "literal": "Today Sky",
+        "literal": "Sky",
         "occurrences": [
           {
+            "line": 1810,
+            "lineText": "/* PO1-UX04: Sky layout only; preserve calculations and profile actions. */"
+          },
+          {
+            "line": 1932,
+            "lineText": "      id=\"btnModuleSky\""
+          },
+          {
+            "line": 1935,
+            "lineText": "      aria-labelledby=\"moduleSkyTitle\""
+          },
+          {
+            "line": 1936,
+            "lineText": "      aria-describedby=\"moduleSkyDesc\""
+          },
+          {
             "line": 1941,
-            "lineText": "        <strong id=\"moduleSkyTitle\">Today Sky</strong>"
+            "lineText": "        <strong id=\"moduleSkyTitle\">Sky</strong>"
+          },
+          {
+            "line": 1942,
+            "lineText": "        <small id=\"moduleSkyDesc\">Haritan ve gökyüzü</small>"
           },
           {
             "line": 2167,
-            "lineText": "    aria-label=\"Today Sky\""
+            "lineText": "    aria-label=\"Sky\""
+          },
+          {
+            "line": 2170,
+            "lineText": "    <span>Sky</span>"
           },
           {
             "line": 2749,
-            "lineText": "      aria-label=\"Today Sky\""
+            "lineText": "      aria-label=\"Sky\""
+          },
+          {
+            "line": 2752,
+            "lineText": "      <span>Sky</span>"
+          },
+          {
+            "line": 2768,
+            "lineText": "      id=\"btnModulesFromSky\""
           },
           {
             "line": 2775,
-            "lineText": "    <span class=\"pill\">Today Sky</span>"
+            "lineText": "    <span class=\"pill\">Sky</span>"
           },
           {
             "line": 2782,
-            "lineText": "    <h1 class=\"q\" id=\"skyTitle\" data-view-title tabindex=\"-1\">Today Sky</h1>"
+            "lineText": "    <h1 class=\"q\" id=\"skyTitle\" data-view-title tabindex=\"-1\">Sky</h1>"
           },
           {
             "line": 2817,
-            "lineText": "      aria-label=\"Today Sky\""
+            "lineText": "      aria-label=\"Sky\""
+          },
+          {
+            "line": 2821,
+            "lineText": "      <span>Sky</span>"
+          },
+          {
+            "line": 3117,
+            "lineText": "                  <legend>Sky (sembolik)</legend>"
+          },
+          {
+            "line": 3124,
+            "lineText": "                    İsteğe bağlı Sky özeti"
+          },
+          {
+            "line": 3179,
+            "lineText": "                  uyku tekrarını inceler. Sky bu değerlendirmelerde kullanılmaz."
+          },
+          {
+            "line": 3290,
+            "lineText": "                <p id=\"aiAnalysisSkyBoundary\"></p>"
+          },
+          {
+            "line": 3325,
+            "lineText": "                <p id=\"aiPatternSkyBoundary\"></p>"
+          },
+          {
+            "line": 3817,
+            "lineText": "  \"#btnModulesFromSky\""
+          },
+          {
+            "line": 4059,
+            "lineText": "    window.TodayCoreSkyLink?.unlink?.(k, {"
           }
         ]
       },
@@ -349,36 +605,44 @@
     },
     {
       "key": "modules.radio.title",
-      "tr": "Today Radio",
-      "en": "Today Radio",
+      "tr": "Radio",
+      "en": "Radio",
       "parameters": [],
       "source": {
         "file": "index.html",
-        "literal": "Today Radio",
+        "literal": "Radio",
         "occurrences": [
           {
+            "line": 1822,
+            "lineText": "/* PO1-UX05: scoped Radio, shared mini-player and AI presentation only. */"
+          },
+          {
             "line": 1947,
-            "lineText": "  <button class=\"moduleCard\" id=\"btnModuleRadio\" type=\"button\" data-module=\"radio\" aria-label=\"Today Radio\">"
+            "lineText": "  <button class=\"moduleCard\" id=\"btnModuleRadio\" type=\"button\" data-module=\"radio\" aria-label=\"Radio\">"
           },
           {
             "line": 1948,
-            "lineText": "    <span class=\"moduleIcon\" aria-hidden=\"true\">♫</span><span class=\"moduleText\"><strong>Today Radio</strong><small>Türkiye ve dünyadan istasyonlar</small></span>"
+            "lineText": "    <span class=\"moduleIcon\" aria-hidden=\"true\">♫</span><span class=\"moduleText\"><strong>Radio</strong><small>Türkiye ve dünyadan istasyonlar</small></span>"
           },
           {
             "line": 1965,
-            "lineText": "        <div class=\"topbar\"><h1 class=\"title\" id=\"radioTitle\" data-view-title tabindex=\"-1\">Today Radio</h1><button class=\"back\" id=\"btnRadioBack\" type=\"button\">Modüller</button></div>"
+            "lineText": "        <div class=\"topbar\"><h1 class=\"title\" id=\"radioTitle\" data-view-title tabindex=\"-1\">Radio</h1><button class=\"back\" id=\"btnRadioBack\" type=\"button\">Modüller</button></div>"
+          },
+          {
+            "line": 1967,
+            "lineText": "        <p class=\"mini\">Arama için Radio Browser’a bağlantı izni gerekir. Sayfayı açmak bağlantı başlatmaz; dinleme geçmişi tutulmaz.</p>"
           },
           {
             "line": 2172,
-            "lineText": "<button class=\"navItem\" type=\"button\" data-open-module=\"radio\" aria-label=\"Today Radio\"><span class=\"navIcon\" aria-hidden=\"true\">♫</span><span>Radio</span></button></nav>"
+            "lineText": "<button class=\"navItem\" type=\"button\" data-open-module=\"radio\" aria-label=\"Radio\"><span class=\"navIcon\" aria-hidden=\"true\">♫</span><span>Radio</span></button></nav>"
           },
           {
             "line": 2754,
-            "lineText": "  <button class=\"navItem\" type=\"button\" data-open-module=\"radio\" aria-label=\"Today Radio\"><span class=\"navIcon\" aria-hidden=\"true\">♫</span><span>Radio</span></button></nav>"
+            "lineText": "  <button class=\"navItem\" type=\"button\" data-open-module=\"radio\" aria-label=\"Radio\"><span class=\"navIcon\" aria-hidden=\"true\">♫</span><span>Radio</span></button></nav>"
           },
           {
             "line": 2823,
-            "lineText": "  <button class=\"navItem\" type=\"button\" data-open-module=\"radio\" aria-label=\"Today Radio\"><span class=\"navIcon\" aria-hidden=\"true\">♫</span><span>Radio</span></button></nav>"
+            "lineText": "  <button class=\"navItem\" type=\"button\" data-open-module=\"radio\" aria-label=\"Radio\"><span class=\"navIcon\" aria-hidden=\"true\">♫</span><span>Radio</span></button></nav>"
           }
         ]
       },
@@ -396,7 +660,7 @@
         "occurrences": [
           {
             "line": 1948,
-            "lineText": "    <span class=\"moduleIcon\" aria-hidden=\"true\">♫</span><span class=\"moduleText\"><strong>Today Radio</strong><small>Türkiye ve dünyadan istasyonlar</small></span>"
+            "lineText": "    <span class=\"moduleIcon\" aria-hidden=\"true\">♫</span><span class=\"moduleText\"><strong>Radio</strong><small>Türkiye ve dünyadan istasyonlar</small></span>"
           },
           {
             "line": 1966,
@@ -813,24 +1077,24 @@
     },
     {
       "key": "navigation.label",
-      "tr": "Today ana modülleri",
+      "tr": "Ana modüller",
       "en": "Today main modules",
       "parameters": [],
       "source": {
         "file": "index.html",
-        "literal": "Today ana modülleri",
+        "literal": "Ana modüller",
         "occurrences": [
           {
             "line": 2141,
-            "lineText": "        <nav class=\"bottomNav\" aria-label=\"Today ana modülleri\">"
+            "lineText": "        <nav class=\"bottomNav\" aria-label=\"Ana modüller\">"
           },
           {
             "line": 2723,
-            "lineText": "  <nav class=\"bottomNav\" aria-label=\"Today ana modülleri\">"
+            "lineText": "  <nav class=\"bottomNav\" aria-label=\"Ana modüller\">"
           },
           {
             "line": 2792,
-            "lineText": "  <nav class=\"bottomNav\" aria-label=\"Today ana modülleri\">"
+            "lineText": "  <nav class=\"bottomNav\" aria-label=\"Ana modüller\">"
           }
         ]
       },
@@ -877,16 +1141,16 @@
     },
     {
       "key": "calendar.backCore",
-      "tr": "Today Core'a dön",
-      "en": "Return to Today Core",
+      "tr": "Core'a dön",
+      "en": "Return to Core",
       "parameters": [],
       "source": {
         "file": "index.html",
-        "literal": "Today Core'a dön",
+        "literal": "Core'a dön",
         "occurrences": [
           {
             "line": 2835,
-            "lineText": "          <button class=\"back\" id=\"btnBackToPick\" type=\"button\" aria-label=\"Today Core'a dön\">"
+            "lineText": "          <button class=\"back\" id=\"btnBackToPick\" type=\"button\" aria-label=\"Core'a dön\">"
           }
         ]
       },

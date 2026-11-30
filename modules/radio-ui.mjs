@@ -9,7 +9,7 @@ export function mountRadioMiniPlayer({root=document,player=getRadioPlayer()}={})
  if(miniMounts.has(home))return miniMounts.get(home);
  const doc=home.ownerDocument,view=doc.defaultView,host=root.querySelector('[data-radio-mini-host]')||home.querySelector('.radioModule');
  const shared=Boolean(host?.hasAttribute('data-radio-mini-host'));
- const card=doc.createElement('section');card.className='radioMini';card.setAttribute('aria-label','Today Radio mini oynatıcı');
+ const card=doc.createElement('section');card.className='radioMini';card.setAttribute('aria-label','Radio mini oynatıcı');
  const icon=doc.createElement('span');icon.className='radioMiniIcon';icon.textContent='♫';icon.setAttribute('aria-hidden','true');
  const info=doc.createElement('div');info.className='radioMiniInfo';
  const name=doc.createElement('strong');name.className='radioMiniName';
@@ -23,7 +23,7 @@ export function mountRadioMiniPlayer({root=document,player=getRadioPlayer()}={})
  function reflect(state=player.getState()){
   card.hidden=Boolean(host&&!state.station);
   const active=['loading','playing','buffering'].includes(state.status);
-  name.textContent=state.station?.name||'Today Radio';
+  name.textContent=state.station?.name||'Radio';
   status.textContent=({idle:'Bir istasyon seç, gününe eşlik etsin.',loading:'Yayına bağlanılıyor…',playing:'Canlı · Çalıyor',buffering:'Bağlantı bekleniyor…',paused:'Durduruldu.',stopped:'Durduruldu.',ended:'Yayın sona erdi.',error:'Yayın açılamadı · Radio’dan inceleyebilirsin.'})[state.status]||'Yayın durumu bilinmiyor.';
   const canReplay=replayActions.get(player)?.canReplay()===true;
   stop.textContent=active?'Durdur':'Tekrar dinle';stop.hidden=!active&&!canReplay;stop.disabled=stop.hidden;card.dataset.playback=state.status;
