@@ -12,7 +12,9 @@ test('Core, Alanlarım and Settings links preserve the note, history and narrow 
   await page.locator('#note').fill(note);
   await page.locator('#btnSettingsFromPick').click();
   await expect.poll(()=>page.evaluate(()=>TodayRouter.getState().route)).toBe('settings');
+  await page.locator('[data-settings-route="settingsSecurity"]').click();
   await expect(page.locator('#btnBackupLaunch')).toBeVisible();
+  await page.locator('#settingsSecurityPane [data-settings-back]').click();
   await page.goBack();
   await expect.poll(()=>page.evaluate(()=>TodayRouter.getState().route)).toBe('pick');
   await page.locator('#btnHomeFromPick').click();
@@ -34,4 +36,32 @@ test('Core, Alanlarım and Settings links preserve the note, history and narrow 
   await expect.poll(()=>page.evaluate(()=>TodayRouter.getState().route)).toBe('modules');
   await page.evaluate(()=>{document.documentElement.style.fontSize='200%';});
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+});
+
+test('settings has four separate categories with working back and persistent preferences', async ({ page }) => {
+  const scope = randomBytes(12).toString('hex');
+  await page.goto(`/runs/${scope}/index.html`);
+  await expect.poll(() => page.evaluate(() => TodayStartup.getStatus().phase)).toBe('ready');
+  await page.locator('#btnStart').click();
+  await page.locator('#btnSettingsFromPick').click();
+  const menu = page.locator('#settingsCards');
+  await expect(menu.locator('strong')).toHaveText(['İstatistik', 'Ayarlar', 'Güvenlik ve Gizlilik', 'Kişisel Öneri']);
+  await menu.locator('[data-settings-route="settingsGeneral"]').click();
+  await expect(menu).toBeHidden();
+  await expect(page.locator('#settingsGeneralTitle')).toBeFocused();
+  await page.locator('#themeSelect').selectOption('dark');
+  await page.goBack();
+  await expect(menu).toBeVisible();
+  for (const [route, target, back] of [
+    ['settingsStatistics', '#chart', '#settingsStatisticsBack'],
+    ['settingsSecurity', '#todaySecuritySettings', '#settingsSecurityPane [data-settings-back]'],
+    ['settingsSuggestions', '#aiContextPanel', '#settingsSuggestionsPane [data-settings-back]']
+  ]) {
+    await menu.locator(`[data-settings-route="${route}"]`).click();
+    await expect(page.locator(target)).toBeVisible();
+    await page.locator(back).click();
+    await expect(menu).toBeVisible();
+  }
+  await menu.locator('[data-settings-route="settingsGeneral"]').click();
+  await expect(page.locator('#themeSelect')).toHaveValue('dark');
 });

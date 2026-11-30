@@ -9,7 +9,7 @@ const openApp = async (page, root) => {
   await page.goto(root + "index.html");
   await expect(page.locator("body")).toHaveAttribute("data-route", "home");
   await expect.poll(() => page.evaluate(() => Boolean(navigator.serviceWorker.controller))).toBe(true);
-  await page.evaluate(() => window.TodayRouter.navigate("settings", { moveFocus: false }));
+  await page.evaluate(() => window.TodayRouter.navigate("settingsSecurity", { moveFocus: false }));
   return page.locator("#todaySecuritySettings");
 };
 
@@ -82,7 +82,7 @@ test("real app opts in, stays locked offline after reload and atomically replace
   await unlock(page, PASSWORD);
   await expect(page.locator("body")).toHaveAttribute("data-route", "home");
   expect(await page.evaluate(() => localStorage.getItem("__authPersonalSentinel"))).toBe("koru");
-  await page.evaluate(() => window.TodayRouter.navigate("settings", { moveFocus: false }));
+  await page.evaluate(() => window.TodayRouter.navigate("settingsSecurity", { moveFocus: false }));
   await expect(settings.getByLabel("Otomatik kilitleme")).toHaveValue("15");
 });
 

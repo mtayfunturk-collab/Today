@@ -345,7 +345,11 @@ test(
       "places",
         "calendar",
         "statistics",
-        "settings"
+        "settings",
+        "settingsStatistics",
+        "settingsGeneral",
+        "settingsSecurity",
+        "settingsSuggestions"
       ]
     );
     assert.equal(

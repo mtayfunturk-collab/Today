@@ -676,7 +676,7 @@ await test("Runtime dosyaları doğru sırayla yüklenir ve çevrimdışı kabu�
   await Promise.all(shellFiles.map(file =>
     access(new URL(`../${file.slice(2)}`, import.meta.url))
   ));
-  assert.match(swSource, /today-v2-foundation-117/);
+  assert.match(swSource, /today-v2-foundation-118/);
 });
 
 const watchInput = document.querySelector('[data-ai-context-class="wearable-steps"]');

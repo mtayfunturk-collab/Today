@@ -1845,6 +1845,21 @@ html[data-theme="light"] [data-view="radio"] select {color-scheme:light}
 html[data-theme="light"] #aiContextPanel select {color-scheme:light}
 @media(max-width:420px) {[data-view="radio"] .radioFilters {grid-template-columns:minmax(0,1fr)}}
 /* End PO1-UX05 */
+
+.settingsCards { display:grid; gap:10px; }
+.settingsCards[hidden] { display:none; }
+body[data-route^="settings"] [data-view="calendar"] > :is(.topbar,.calHead,#calGrid,.toolbar) { display:none; }
+body[data-route^="settings"]:not([data-route="settingsStatistics"]) #accStats,
+body[data-route="settingsStatistics"] #accSettings { display:none; }
+body[data-route^="settings"]:not([data-route="settings"]) .settingsQuickNav { margin-top:0; }
+.settingsCard {
+  display:grid; grid-template-columns:24px minmax(0,1fr) 18px; align-items:center;
+  gap:12px; padding:14px; text-align:left; color:inherit; width:100%;
+}
+.settingsCard svg { width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:1.5; }
+.settingsCard strong, .settingsCard small { display:block; }
+.settingsCard small { margin-top:3px; }
+.settingsPane h2 { margin:12px 0; font-size:1.15rem; }
 </style>
 </head>
 
@@ -2905,6 +2920,7 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
             <span class="mini" id="accStatsArrow" aria-hidden="true">▼</span>
           </div>
           <div class="accBody" id="accStatsBody" role="region" aria-labelledby="accStatsHead" hidden>
+            <button class="ghost" id="settingsStatisticsBack" type="button" data-settings-back hidden>Ayarlar’a dön</button>
             <div class="chartBox">
               <div class="chartTitle" id="chartLabel">Gün içi giriş ritmi (00:00 → 23:59)</div>
               <svg
@@ -2983,6 +2999,28 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
               <button class="ghost" id="btnCoreFromSettings" type="button">Core</button>
               <button class="ghost" id="btnModulesFromSettings" type="button">Alanlarım</button>
             </nav>
+            <div id="settingsCards" class="settingsCards">
+              <button class="ghost" type="button" data-settings-root-back>Geri</button>
+              <button class="ghost settingsCard" type="button" data-settings-route="settingsStatistics">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M6 16v-4m6 4V7m6 9V4"/></svg>
+                <span><strong>İstatistik</strong><small>Cihazındaki kayıtlar ve kullanım özeti</small></span><span aria-hidden="true">›</span>
+              </button>
+              <button class="ghost settingsCard" type="button" data-settings-route="settingsGeneral">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></svg>
+                <span><strong>Ayarlar</strong><small>Tema ve uygulama tercihleri</small></span><span aria-hidden="true">›</span>
+              </button>
+              <button class="ghost settingsCard" type="button" data-settings-route="settingsSecurity">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3zM9 12l2 2 4-4"/></svg>
+                <span><strong>Güvenlik ve Gizlilik</strong><small>Uygulama kilidi, kurtarma ve yedek</small></span><span aria-hidden="true">›</span>
+              </button>
+              <button class="ghost settingsCard" type="button" data-settings-route="settingsSuggestions">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.8 7.2L22 12l-7.2 2.8L12 22l-2.8-7.2L2 12l7.2-2.8L12 2z"/></svg>
+                <span><strong>Kişisel Öneri</strong><small>Öneriler ve veri kullanım izinleri</small></span><span aria-hidden="true">›</span>
+              </button>
+            </div>
+            <section class="settingsPane" id="settingsGeneralPane" aria-labelledby="settingsGeneralTitle" hidden>
+              <button class="ghost" type="button" data-settings-back>Ayarlar’a dön</button>
+              <h2 id="settingsGeneralTitle" tabindex="-1">Ayarlar</h2>
             <div class="field">
               <label class="mini" for="themeSelect">Tema</label>
               <select id="themeSelect">
@@ -2997,12 +3035,21 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
               Bu uygulama şu an backend kullanmıyor. Veriler cihazda tutulur.
             </div>
 
+              <div id="settingsNotificationHost"></div>
+            </section>
+            <section class="settingsPane" id="settingsSecurityPane" aria-labelledby="settingsSecurityTitle" hidden>
+              <button class="ghost" type="button" data-settings-back>Ayarlar’a dön</button>
+              <h2 id="settingsSecurityTitle" tabindex="-1">Güvenlik ve Gizlilik</h2>
             <div class="field" style="margin-top:12px;">
               <button class="btn" id="btnBackupLaunch" type="button" data-backup-launch>Tam yedek</button>
             </div>
 
             <section id="todaySecuritySettings" class="field" aria-label="Güvenlik ve Gizlilik"></section>
 
+            </section>
+            <section class="settingsPane" id="settingsSuggestionsPane" aria-labelledby="settingsSuggestionsTitle" hidden>
+              <button class="ghost" type="button" data-settings-back>Ayarlar’a dön</button>
+              <h2 id="settingsSuggestionsTitle" tabindex="-1">Kişisel Öneri</h2>
             <section
               class="aiContextPanel"
               id="aiContextPanel"
@@ -3370,6 +3417,7 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
                   dışına bilgi gönderilmez.
                 </p>
               </article>
+            </section>
             </section>
           </div>
         </div>
@@ -4321,6 +4369,14 @@ $("#btnModulesFromSettings").addEventListener("click", () => router.navigate("mo
     router.navigate("settings");
   });
 
+  $$("[data-settings-route]").forEach(button => {
+    button.addEventListener("click", () => router.navigate(button.dataset.settingsRoute));
+  });
+  $("[data-settings-root-back]").addEventListener("click", () => router.back());
+  $$("[data-settings-back]").forEach(button => {
+    button.addEventListener("click", () => router.backTo("settings"));
+  });
+
   /* =========================
      12) Summary (expandable)
      ========================= */
@@ -4584,6 +4640,11 @@ $("#btnModulesFromSettings").addEventListener("click", () => router.navigate("mo
     b.addEventListener("click", () => renderChart(b.dataset.mode));
   });
 
+  const settingsPanes = {
+    settingsGeneral: $("#settingsGeneralPane"),
+    settingsSecurity: $("#settingsSecurityPane"),
+    settingsSuggestions: $("#settingsSuggestionsPane")
+  };
   const handleRouteChange = ({ from, to }) => {
     if (from === "pick" && to !== "pick") {
       for (const k of pendingNotes.keys()) savePendingNote(k);
@@ -4607,16 +4668,26 @@ $("#btnModulesFromSettings").addEventListener("click", () => router.navigate("mo
     if (
       to === "calendar" ||
       to === "statistics" ||
-      to === "settings"
+      to === "settings" ||
+      to === "settingsStatistics" ||
+      Object.hasOwn(settingsPanes, to)
     ) {
       setAccordionState(
         "#accStats",
-        to === "statistics"
+        to === "statistics" || to === "settingsStatistics"
       );
       setAccordionState(
         "#accSettings",
-        to === "settings"
+        to === "settings" || Object.hasOwn(settingsPanes, to)
       );
+      $("#settingsCards").hidden = to !== "settings";
+      const title = settingsPanes[to]?.getAttribute("aria-labelledby")
+        || (to === "settings" ? "accSettingsHead" : to === "settingsStatistics" ? "accStatsHead" : "calPill");
+      $('[data-view="calendar"]').setAttribute("aria-labelledby", title);
+      $("#settingsStatisticsBack").hidden = to !== "settingsStatistics";
+      for (const [route, pane] of Object.entries(settingsPanes)) {
+        pane.hidden = to !== route;
+      }
 
       renderCalendar();
       renderSummary();

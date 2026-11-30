@@ -39,7 +39,7 @@ function node(doc, tag, attrs = {}, text) {
 }
 
 export async function mountNotificationUI({ root = document, serviceFactory = defaultFactory } = {}) {
-  const parent = root.querySelector('#aiContextPanel');
+  const parent = root.querySelector('#settingsNotificationHost') || root.querySelector('#aiContextPanel');
   if (!parent) return null;
   if (mounts.has(parent)) return mounts.get(parent);
   const mounting = build(parent, serviceFactory);
@@ -49,6 +49,7 @@ export async function mountNotificationUI({ root = document, serviceFactory = de
 
 async function build(parent, serviceFactory) {
   const doc = parent.ownerDocument, view = doc.defaultView;
+  const settingsRoute = parent.id === 'settingsNotificationHost' ? 'settingsGeneral' : 'settings';
   const make = (tag, attrs, text) => node(doc, tag, attrs, text);
   const panel = make('section', { id: 'notificationPanel', 'aria-labelledby': 'notificationTitle' });
   const title = make('h4', { id: 'notificationTitle' }, 'Bildirimler ve gözlem arşivi');
@@ -115,7 +116,7 @@ async function build(parent, serviceFactory) {
     output.replaceChildren();
     if (!result.ok) { output.textContent = 'Bu gözlem artık kullanılamıyor veya süresi dolmuş. Yeni bir inceleme oluşturabilirsin.'; return; }
     const insight = result.insight, report = insight.report;
-    view.TodayRouter?.navigate?.('settings', { moveFocus: false });
+    view.TodayRouter?.navigate?.(settingsRoute, { moveFocus: false });
     output.append(make('h4', {}, 'Kaydedilmiş gözlemin'), make('p', {}, `${insight.window.startDate} – ${insight.window.endDate}`));
     for (const observation of report.observations || []) {
       if (observation.metric === 'core-short-sleep') {
@@ -178,7 +179,7 @@ async function build(parent, serviceFactory) {
     service.subscribe(event => {
       if (event.type === 'open') { if (ready) showInsight(event.insightId); else pendingOpen = event.insightId; }
       else if (event.type === 'update-open') {
-        view.TodayRouter?.navigate?.('settings', { moveFocus: false });
+        view.TodayRouter?.navigate?.(settingsRoute, { moveFocus: false });
         output.replaceChildren(make('p', {}, `Today Yenilik · Uygulamadaki sürüm: ${event.version}. Güncel özelliklerini inceleyebilirsin.`));
       } else if (ready) reflect();
     });

@@ -83,6 +83,7 @@ test('Backup launch refuses an unsaved Core note after a synthetic storage failu
   await page.locator('#btnSettingsFromPick').click();
   const notice=page.locator('#todayErrorNotice');
   if(await notice.isVisible())await page.locator('#todayErrorDismiss').click();
+  await page.locator('[data-settings-route="settingsSecurity"]').click();
   await page.locator('#btnBackupLaunch').click();
   await expect(page.locator('#btnBackupLaunch + [role="status"]')).toContainText('Yedek bu notu içermez');
   expect(new URL(page.url()).pathname).toBe(path);
@@ -135,6 +136,7 @@ test('Settings launch enters isolated backup page and creates a verified synthet
   await page.locator('#btnCoreFromModules').click();
   await page.locator('#btnCalendar').click();
   await page.locator('#btnOpenSettings').click();
+  await page.locator('[data-settings-route="settingsSecurity"]').click();
   await page.locator('#btnBackupLaunch').click();
   await expect(page).toHaveURL(/\/backup\.html$/);
   await expect(page.locator('#backupDownload')).toBeHidden();
