@@ -66,6 +66,11 @@ test("real app opts in, stays locked offline after reload and atomically replace
   await expect(page.getByRole("button", { name: "Kilidi aç" })).toBeEnabled();
   await page.getByText("PIN’imi veya parolamı unuttum").click();
   const recovery = page.locator("[data-recover]");
+  await recovery.getByLabel("Mevcut kurtarma kodu").fill("1111-1111-1111-1111-1111-1111-1111-1111");
+  await prepareCode(recovery, PIN);
+  await recovery.getByRole("button", { name: "Kurtarma koduyla PIN veya parolayı yenile" }).click();
+  await expect(page.getByText("Mevcut kurtarma kodu doğrulanamadı.", { exact: false })).toBeVisible();
+  await expect(recovery.getByRole("button", { name: "Kurtarma koduyla PIN veya parolayı yenile" })).toBeEnabled();
   await recovery.getByLabel("Mevcut kurtarma kodu").fill(oldCode);
   await recovery.getByLabel("Yeni yöntem").selectOption("password");
   const newCode = await prepareCode(recovery, PASSWORD);
@@ -79,6 +84,34 @@ test("real app opts in, stays locked offline after reload and atomically replace
   expect(await page.evaluate(() => localStorage.getItem("__authPersonalSentinel"))).toBe("koru");
   await page.evaluate(() => window.TodayRouter.navigate("settings", { moveFocus: false }));
   await expect(settings.getByLabel("Otomatik kilitleme")).toHaveValue("15");
+});
+
+test("cold offline launch from the manifest entry requires PIN and restores the saved Core note", async ({ page, context }) => {
+  const root = rootPath();
+  const settings = await openApp(page, root);
+  await enroll(settings);
+  const entry = await page.evaluate(async () => {
+    const manifestUrl = document.querySelector('link[rel="manifest"]').href;
+    const manifest = await (await fetch(manifestUrl)).json();
+    return new URL(manifest.start_url, manifestUrl).href;
+  });
+  await page.evaluate(() => window.TodayRouter.navigate("home", { moveFocus: false }));
+  await page.locator("#btnStart").click();
+  await page.locator("#note").fill("Sentetik AUTH01 çevrimdışı başlangıç notu");
+  await expect.poll(() => page.evaluate(() =>
+    JSON.parse(localStorage.getItem("today_store_v2")).days[TodayDay.todayKey()]?.note))
+    .toBe("Sentetik AUTH01 çevrimdışı başlangıç notu");
+  await page.close();
+
+  await context.setOffline(true);
+  const reopened = await context.newPage();
+  await reopened.goto(entry);
+  await expect(reopened.getByRole("heading", { name: "Today kilitli" })).toBeVisible();
+  await expect(reopened.locator("#todayPrivate")).toBeHidden();
+  await unlock(reopened, PIN);
+  await expect(reopened.locator("body")).toHaveAttribute("data-route", "home");
+  await reopened.locator("#btnStart").click();
+  await expect(reopened.locator("#note")).toHaveValue("Sentetik AUTH01 çevrimdışı başlangıç notu");
 });
 
 test("direct backup is gated and the v5 archive keeps its normal format after unlock", async ({ page }) => {

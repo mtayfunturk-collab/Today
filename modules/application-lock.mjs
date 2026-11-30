@@ -195,11 +195,11 @@ export function createApplicationLock({ store, device, crypto = globalThis.crypt
     return "ok";
   }
 
-  function reject(current) {
+  function reject(current, reason = "incorrect") {
     const count = Math.min(record.attempts.count + 1, 7);
     const retryAt = clock.wall() + Math.min(60_000, 2 ** (count - 1) * 1000);
     return commit({ attempts: { count, retryAt } }, current)
-      .then(result => result === "ok" ? "incorrect" : result === "committed-locked" ? "interrupted" : result);
+      .then(result => result === "ok" ? reason : result === "committed-locked" ? "interrupted" : result);
   }
 
   async function matches(value) {
@@ -229,7 +229,8 @@ export function createApplicationLock({ store, device, crypto = globalThis.crypt
 
   function enrollment(data, recovering) {
     if (mode !== (recovering ? "locked" : "disabled")) return "invalid-state";
-    if (data.stored !== "on" || !validEntry(data) || !pendingCode || normalizeCode(data.code) !== pendingCode) return "invalid-secret";
+    if (!validEntry(data)) return "invalid-secret";
+    if (data.stored !== "on" || !pendingCode || normalizeCode(data.code) !== pendingCode) return "recovery-code-required";
     const code = pendingCode;
     pendingCode = undefined;
     return perform(async current => {
@@ -238,7 +239,7 @@ export function createApplicationLock({ store, device, crypto = globalThis.crypt
         previousCode = normalizeCode(data.previousCode);
         const { salt, digest } = record.recovery;
         if (previousCode.length !== 32 ||
-            !equalDigest(await recoveryDigest(crypto, previousCode, salt), digest)) return reject(current);
+            !equalDigest(await recoveryDigest(crypto, previousCode, salt), digest)) return reject(current, "incorrect-recovery-code");
       }
       const result = await issueCredential({ ...data, code }, current, previousCode);
       if (result === "ok") {

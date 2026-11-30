@@ -15,7 +15,7 @@ const expectedProductionHashes = {
   "index.html":
     "abfabdf4e36b75ddee617b71b37af18c0efa41eb48497da3d73754ecce46b499",
   "sw.js":
-    "404273fa94dd330fff5c310ffe01f64bba23d6e3dbd2a0d8d55820f47ed813c6",
+    "b0202fce22a32a379e671208b9c1c5b6732d49d72ee31358cbd32b01594374cc",
   "modules/adapter-interfaces.js":
     "af8ff0d53ef71fcc321f13bd30aecd4cb9f654789e6a1dd06e540bb676bdabe5",
   "modules/error-manager.js":
@@ -1304,7 +1304,7 @@ test(
 );
 
 test(
-  "Service Worker foundation-115 ve 155 dosyalık kabuk kullanıyor",
+  "Service Worker foundation-116 ve 155 dosyalık kabuk kullanıyor",
   () => {
     const sw = fs.readFileSync(
       "sw.js",
@@ -1316,7 +1316,7 @@ test(
 
     assert.ok(
       sw.includes(
-        'const VERSION = "today-v2-foundation-115"'
+        'const VERSION = "today-v2-foundation-116"'
       )
     );
     assert.ok(shellMatch);

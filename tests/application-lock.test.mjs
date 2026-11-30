@@ -52,7 +52,7 @@ await check("disabled first read does not create a database; acknowledgement and
   assert.deepEqual(await idb.databases(), []);
   assert.equal(session.snapshot().mode, "disabled");
   const data = enrollment(session);
-  assert.equal(await session.enable({ ...data, stored: undefined }), "invalid-secret");
+  assert.equal(await session.enable({ ...data, stored: undefined }), "recovery-code-required");
   assert.equal(await session.enable({ ...data, value: "12345" }), "invalid-secret");
   assert.equal(session.snapshot().mode, "disabled");
   assert.deepEqual(await idb.databases(), []);
@@ -171,7 +171,7 @@ await check("concurrent recovery consumes a code once, and only a fresh credenti
     session.recover({ ...enrollment(session, password), previousCode: data.code })));
   assert.equal(result.filter(value => value === "ok").length, 1);
   const third = await fixture({ idb: first.idb });
-  assert.equal(await third.session.recover({ ...enrollment(third.session), previousCode: data.code }), "incorrect");
+  assert.equal(await third.session.recover({ ...enrollment(third.session), previousCode: data.code }), "incorrect-recovery-code");
   third.advance(1000);
   assert.equal(await third.session.unlock(password.value), "ok");
 });

@@ -96,18 +96,22 @@ const lockMarkup = `
   <p role="status" data-lock-status></p>
   <details><summary>PIN’imi veya parolamı unuttum</summary>
     <form data-recover>
+      <p>İlk kurulumda veya son başarılı kurtarmada sakladığın kodu gir. Burada oluşturduğun yeni kod, PIN veya parola yenilendikten sonra geçerli olur.</p>
       <label>Mevcut kurtarma kodu<input name="previousCode" type="password" autocomplete="off" required maxlength="48"></label>
       <label>Yeni yöntem<select name="type"><option value="pin">PIN</option><option value="password">Parola</option></select></label>
       <label>Yeni PIN veya parola<input name="value" type="password" autocomplete="new-password" required maxlength="256"></label>
       <label>Yeni PIN veya parolayı yinele<input name="confirmation" type="password" autocomplete="new-password" required maxlength="256"></label>
       ${codeMarkup("recover")}
       <button type="submit">Kurtarma koduyla PIN veya parolayı yenile</button>
+      <p role="status" data-recovery-status></p>
     </form>
   </details>`;
 
 const messages = {
   "invalid-secret": "6–12 rakamlı PIN veya en az 12 karakterli parola gir. İki giriş aynı olmalı.",
   incorrect: "PIN veya parola yanlış.",
+  "incorrect-recovery-code": "Mevcut kurtarma kodu doğrulanamadı. Daha önce sakladığın kodu gir.",
+  "recovery-code-required": "Yeni kurtarma kodu oluştur ve sakladığını onayla.",
   "device-unverified": "Cihaz doğrulaması tamamlanmadı. PIN veya parolanı kullanabilirsin.",
   interrupted: "İşlem durduruldu. Yeniden dene.",
   unavailable: "Bu cihazda doğrulama şu anda kullanılamıyor.",
@@ -146,6 +150,7 @@ export function mountApplicationLock({ session, privateContent, settings, lockSc
   const deviceRemove = bind(deviceSettings, "[data-device-remove]");
   const deviceStatus = bind(deviceSettings, "[data-device-status]");
   const recover = bind(lockScreen, "[data-recover]");
+  const recoverStatus = bind(recover, "[data-recovery-status]");
   const settingsStatus = bind(settings, "[data-settings-status]");
   const lockStatus = bind(lockScreen, "[data-lock-status]");
   const currentField = bind(settings, "[data-current-secret]");
@@ -181,6 +186,7 @@ export function mountApplicationLock({ session, privateContent, settings, lockSc
       if (settingsStatus) settingsStatus.textContent = "";
       if (deviceStatus) deviceStatus.textContent = "";
       lockStatus.textContent = "";
+      recoverStatus.textContent = "";
       if (!visible && allowed(lastMode)) view.dispatchEvent(new view.Event("today:application-lock"));
       if (state.mode === "locked" && !document.hidden) unlock.elements.secret.focus();
     }
@@ -310,6 +316,7 @@ export function mountApplicationLock({ session, privateContent, settings, lockSc
   }
   on(recover, "submit", async event => {
     event.preventDefault();
+    recoverStatus.textContent = "";
     const data = Object.fromEntries(new view.FormData(recover));
     data.code = bind(recover, "[data-recovery-code]").textContent;
     recover.reset();
@@ -320,7 +327,8 @@ export function mountApplicationLock({ session, privateContent, settings, lockSc
       bind(lockScreen, "details").open = false;
       unlock.elements.secret.focus();
     }
-    report(lockStatus, result, "Yeni PIN veya parolanla kilidi aç.");
+    if (result === "incorrect-recovery-code") recoverStatus.textContent = messages[result];
+    else report(lockStatus, result, "Yeni PIN veya parolanla kilidi aç.");
   });
   if (autoLock) on(autoLock, "change", async () => {
     const result = await session.setAutoLock(Number(autoLock.value));
