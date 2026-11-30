@@ -29,6 +29,7 @@ export const PURPOSE =
 
 const MAX_EVENTS_PER_SOURCE = 31;
 const WINDOW_DAYS = 7;
+const PERMISSION_OPTION = "[data-ai-context-class], [data-ai-context-free-text]";
 let currentContext = null;
 let currentAnalysis = null;
 let currentAction = null;
@@ -104,9 +105,11 @@ function selectedClasses(root, source) {
   )].map(input => input.dataset.aiContextClass);
 }
 
-function showPermissionCount(root, count = 0) {
+function updatePermissionCount(root) {
   const output = root.querySelector("[data-ai-permission-count]");
-  if (output) output.textContent = `Bu işlem için onaylanan bilgi türü: ${count}`;
+  if (!output) return;
+  const count = [...root.querySelectorAll(PERMISSION_OPTION)].filter(input => input.checked).length;
+  output.textContent = `Seçili izin sayısı: ${count}`;
 }
 
 function wearableSelected(root) {
@@ -297,7 +300,6 @@ function clearPreview(root, options = {}) {
   wearableContextUsed = false;
   root.querySelector("#aiWindowOutput")?.replaceChildren();
   if (options.invalidate !== false) {
-    showPermissionCount(root);
     activeCollection?.abort();
     activeCollection = undefined;
     requestEpoch += 1;
@@ -991,7 +993,6 @@ async function handlePreview(root) {
     return;
   }
 
-  showPermissionCount(root, root.querySelectorAll("[data-ai-context-class]:checked").length);
   const requestId = consent.consentId.replace("consent:", "request:");
   const signal = beginCollection();
   const activeRequestEpoch = requestEpoch + 1;
@@ -1151,7 +1152,6 @@ function addWindowObservationControls(root) {
       output.textContent = "En az bir bilgi türü seç.";
       return;
     }
-    showPermissionCount(root, root.querySelectorAll("[data-ai-context-class]:checked").length);
     const signal = beginCollection();
     const epoch = ++requestEpoch;
     clearPreview(root, { keepStatus: true, invalidate: false });
@@ -1228,8 +1228,9 @@ export function initAIContextUI(documentRef = document) {
     }
   );
   root.querySelector("[data-ai-revoke]")?.addEventListener("click", () => {
-    root.querySelectorAll("[data-ai-context-class], [data-ai-context-free-text], #aiConsentConfirm")
+    root.querySelectorAll(`${PERMISSION_OPTION}, #aiConsentConfirm`)
       .forEach(input => { input.checked = false; });
+    updatePermissionCount(root);
     clearPreview(root);
     setStatus(root, "İzinler geri alındı ve önizleme temizlendi.", "idle");
   });
@@ -1270,15 +1271,14 @@ export function initAIContextUI(documentRef = document) {
       setDecisionStatus(root, "Değişiklik yapılmadı.");
     }
   );
-  root.querySelectorAll(
-    "[data-ai-context-class], [data-ai-context-free-text]"
-  ).forEach(input => input.addEventListener("change", () => {
+  root.querySelectorAll(PERMISSION_OPTION).forEach(input => input.addEventListener("change", () => {
     const hadContext = Boolean(currentContext);
     const requestWasBusy = Boolean(
       root.querySelector("#btnAiContextPreview")?.disabled
     );
     const confirmation = root.querySelector("#aiConsentConfirm");
     if (confirmation) confirmation.checked = false;
+    updatePermissionCount(root);
     clearPreview(root, { keepStatus: true });
     if (hadContext || requestWasBusy) {
       setStatus(
@@ -1289,6 +1289,7 @@ export function initAIContextUI(documentRef = document) {
     }
   }));
 
+  updatePermissionCount(root);
   initialized = true;
   return getStatus();
 }

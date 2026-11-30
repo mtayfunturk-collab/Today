@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "purpose": "Source-aligned preparation catalog; not loaded by Today. Raw occurrences are evidence, not DOM bindings or complete UI coverage.",
   "sourceRef": "080a18e1c76f7d2057f17764e2b260d7075c430f",
-  "sourceSha256": "c89ff7743742a87b01f49f8374cd04f821899110e42060d4a21d07c8d45b2cd9",
+  "sourceSha256": "d35cd1ec86a1ee4c4427b42bad1e6c2d4e71c62d7682be4b7d7e4c8f24294c3b",
   "sourceBranch": "task/t90-261101-po1-radio-mini",
   "completeEnglishRelease": false,
   "dictionaryModule": "modules/locales/core-tr.mjs",

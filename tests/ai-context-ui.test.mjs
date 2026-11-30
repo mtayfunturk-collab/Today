@@ -689,7 +689,7 @@ await test("Runtime dosyaları doğru sırayla yüklenir ve çevrimdışı kabu�
   await Promise.all(shellFiles.map(file =>
     access(new URL(`../${file.slice(2)}`, import.meta.url))
   ));
-  assert.match(swSource, /today-v2-foundation-119/);
+  assert.match(swSource, /today-v2-foundation-120/);
 });
 
 const watchInput = document.querySelector('[data-ai-context-class="wearable-steps"]');
@@ -746,6 +746,8 @@ await test("Kaynak adaptörü kayıt sınırı uyarısı gözlemde görünür ka
 });
 await test("İzin geri alınınca bekleyen toplama iptal olur ve sonuç geri gelmez", async () => {
   selectCoreHealthScopes();
+  document.querySelector('[data-ai-context-class="daily-choice"]')
+    .dispatchEvent(new window.Event("change", { bubbles: true }));
   holdNextRequest = true;
   document.querySelector("#aiConsentConfirm").checked = true;
   document.querySelector("#btnAiContextPreview").click();
