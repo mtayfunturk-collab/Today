@@ -38,13 +38,13 @@ P0 veri bütünlüğü, P1 güncel ürün kabulü, P2 bağımsız geliştirme/ta
 
 ### 30 Kasım — Birleşik ürün talimatı
 
-[Onaylı kapsam ve tasarım](TODAY-UNIFIED-PRODUCT.md). Worker 115 Staging doğrulaması tamamlandı. AUTH01 kurtarma bildirimi [PR #50](https://github.com/mtayfunturk-collab/Today/pull/50) ile izlenir. Diğer onaylı görevler ve yayın kapıları geçerlidir.
+[Onaylı kapsam ve tasarım](TODAY-UNIFIED-PRODUCT.md). Worker 115 Staging doğrulaması tamamlandı. AUTH01 kurtarma düzeltmesi [PR #50](https://github.com/mtayfunturk-collab/Today/pull/50) üzerinde. Worker 116 CI 4/4 geçti. [Staging ortam onayı](https://github.com/mtayfunturk-collab/Today/actions/runs/46389773837) bekleniyor. Diğer onaylı görevler ve yayın kapıları geçerlidir.
 
 | Görev | Sıra ve durum | Kabul |
 | --- | --- | --- |
 | UI-NAMING | Modül yüzeyleri [PR #53](https://github.com/mtayfunturk-collab/Today/pull/53) üzerinde. Genel marka metni takibi açık | Görünür adlar ve dil sözleşmesi, sabit teknik kimlikler |
-| UI-SETTINGS | Onaylandı, AUTH01 ayar bağlaması ve UI-NAMING tabanı | Dört kategori, geri dönüş/odak ve kalıcı ayarların korunması |
-| UI-DISCLOSURE | Onaylandı, UI-SETTINGS ve gerçek izin bağlamaları | Erişilebilir ayrıntılar, bağımsız kapalı izinler, geri çekme |
+| UI-SETTINGS | Dört kategori taslak [#54](https://github.com/mtayfunturk-collab/Today/pull/54) üzerinde. Yerel gezinme ve tema testi geçti | Dört kategori, geri dönüş/odak ve kalıcı ayarların korunması |
+| UI-DISCLOSURE | Kişisel Öneri ilk dilimi taslak [#55](https://github.com/mtayfunturk-collab/Today/pull/55) üzerinde. İzinler kapalı, geri çekme bekleyen toplamayı iptal eder | Erişilebilir ayrıntılar, bağımsız kapalı izinler, geri çekme |
 | ANA03 ve ANA05 | Şema, gizlilik ve rıza taslağı hazır. Sentetik sözleşme 12/12. [Teknik taslak](TODAY-ANALYTICS-DESIGN.md) | Sürüm, allowlist, tekilleştirme, veri ayrımı, izin ve silme kabulü |
 | ANA01 ve ANA02 | Onaylı kapsam, ANA03/05 ve Beta kimlik tasarımına bağlı | Kullanım/aktif süre hesapları, izinli ve minimizasyonlu kimlik |
 | ANA04 | Onaylı prototip, korunmuş veri kaynağı ve sunucu yetkisine bağlı | Staging/canlı ayrımı, yetki reddi, filtre/raporlama, görsel kabul |
