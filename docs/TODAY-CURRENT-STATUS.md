@@ -36,6 +36,19 @@ P0 veri bütünlüğü, P1 güncel ürün kabulü, P2 bağımsız geliştirme/ta
 | NUT-021 / P3 | Pazar doğrulaması için başlangıç kanıtı yok | Pilot çıktısı, tekrar kullanım ve değer, devam/daralt/değiştir kararı | [Faz 6](03_PHASES.md) planı |
 | NUT-022 / P3 | Mağaza dağıtımı için başlangıç kanıtı yok | Pilot/pazar kararı, imza, veri taşıma, kapalı test ve mağaza beyanları | [Faz 7](03_PHASES.md) planı, gönderim ayrı onay |
 
+### 30 Kasım — Birleşik ürün talimatı
+
+[Onaylı kapsam ve tasarım](TODAY-UNIFIED-PRODUCT.md). Worker 115 Staging doğrulaması tamamlandı. AUTH01 kurtarma bildirimi [PR #50](https://github.com/mtayfunturk-collab/Today/pull/50) ile izlenir. Diğer onaylı görevler ve yayın kapıları geçerlidir.
+
+| Görev | Sıra ve durum | Kabul |
+| --- | --- | --- |
+| UI-NAMING | Onaylandı, AUTH01 fiziksel kabulünden bağımsız | Görünür adlar ve dil sözleşmesi, sabit teknik kimlikler |
+| UI-SETTINGS | Onaylandı, AUTH01 ayar bağlaması ve UI-NAMING tabanı | Dört kategori, geri dönüş/odak ve kalıcı ayarların korunması |
+| UI-DISCLOSURE | Onaylandı, UI-SETTINGS ve gerçek izin bağlamaları | Erişilebilir ayrıntılar, bağımsız kapalı izinler, geri çekme |
+| ANA03 ve ANA05 | Şema, gizlilik ve rıza tasarımı onaylandı | Sürüm, allowlist, tekilleştirme, veri ayrımı, izin ve silme kabulü |
+| ANA01 ve ANA02 | Onaylı kapsam, ANA03/05 ve Beta kimlik tasarımına bağlı | Kullanım/aktif süre hesapları, izinli ve minimizasyonlu kimlik |
+| ANA04 | Onaylı prototip, korunmuş veri kaynağı ve sunucu yetkisine bağlı | Staging/canlı ayrımı, yetki reddi, filtre/raporlama, görsel kabul |
+
 ### 26 Kasım — Worker 115 Staging kaydı
 
 - **iPhone 15 Ana Ekran PWA çevrimdışı 2/2 geçti.** Arka plandan dönüşte kilit, iki kontrollü çevrimdışı yeniden açılışta kilit ekranı ve sentetik Core notu ürün sahibi tarafından doğrulandı. İlk uçak modu bulgusu tekrarlanmadı. Doğrudan Safari çevrimdışı kabulü, diğer fiziksel ölçütler ve yayın onayı açık. [PR #50 fiziksel kabul kaydı](https://github.com/mtayfunturk-collab/Today/pull/50).

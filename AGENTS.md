@@ -1,5 +1,11 @@
 # Today geliştirme kuralları
 
+## 30 Kasım 2026 — Birleşik ürün talimatı
+
+[Birleşik ürün talimatını](docs/TODAY-UNIFIED-PRODUCT.md), [ana envanteri](docs/TODAY-CURRENT-STATUS.md) ve [yol haritasını](docs/02_ROADMAP.md) birlikte kullan. AUTH01 ve AUTH01-BIO çalışmalarını PR #50 üzerinden sürdür. Sıradaki bağımsız arayüz dilimlerinde onaylı modül adı, Ayarlar kartları, kademeli açıklama ve gerçek izin bağlamalarını koru. ANA01–ANA05 ayrı yönetim/analitik katmanıdır. Kullanıcıya ait istatistikler cihazda hesaplanır. Analitik paylaşımı varsayılan kapalı ve AI izinlerinden ayrıdır. Hassas içerik ve kişi bağlantılı hassas modül olayları gönderilmez.
+
+Yeni servis, maliyet, veri aktarımı, güvenlik yetkisi, main merge, Staging onayı ve canlı yayın onaylarını ayrı tut. Worker 115 için başarıyla tamamlanan Staging doğrulaması geçerli kanıttır. Fiziksel kabul sonuçları PR ve envanterde ayrı izlenir.
+
 ## 26 Kasım 2026 — Kontrollü otonom geliştirme
 
 Ana envanterde onayı ve bağımlılıkları doğrulanmış görevleri sırayla yürüt. Bir görev için mevcut aktif dalı ve PR'yi kullan. Kodlama, test, başarısız CI kök neden analizi ve kapsam içi düzeltmeler bağımsız yürütülür. Görev tamamlanınca sıradaki uygun onaylı işe geç. Bir engel yalnız kendi bağımlı işlerini durdurur. Kök neden veya yeni kanıt olmadan aynı başarısız işlemi tekrarlama.
