@@ -38,11 +38,11 @@ P0 veri bütünlüğü, P1 güncel ürün kabulü, P2 bağımsız geliştirme/ta
 
 ### 30 Kasım — Ürün aşaması
 
-Faz 3’ün fiziksel kapanış koşulları sürerken Faz 4 ürün iyileştirmeleri aday dallarında ilerliyor. Canlı ürün Today 2.23.3 / `4061839`. Worker 116 Staging teknik kabulü tamamlandı. iPhone 15 çevrimdışı Safari ve Ana Ekran PWA kabulü önceki adayda kaydedildi. Kurtarma, otomatik kilit ve kalan cihaz ölçütleri açık. Faz 5 kontrollü pilotu için başlangıç onayı ve kullanıcı kanıtı yok. Üretim geri yükleme kapalı. [Faz kapıları](03_PHASES.md).
+Faz 3’ün fiziksel kapanış koşulları sürerken Faz 4 ürün iyileştirmeleri aday dallarında ilerliyor. Canlı ürün Today 2.23.3 / `4061839`. Worker 116 Staging teknik kabulü tamamlandı. iPhone 15 çevrimdışı Safari ve Ana Ekran PWA kabulü önceki adayda kaydedildi. Ürün sahibi Worker 116’da kayıtlı kodla PIN kurtarmasını, kilidin açılmasını ve sentetik Core notunun korunmasını doğruladı. Kullanılmış kodun yeniden reddi, bir dakikalık otomatik kilit ve diğer cihaz ölçütleri açık. Faz 5 kontrollü pilotu için başlangıç onayı ve kullanıcı kanıtı yok. Üretim geri yükleme kapalı. [Faz kapıları](03_PHASES.md).
 
 ### 30 Kasım — Birleşik ürün talimatı
 
-[Onaylı kapsam ve tasarım](TODAY-UNIFIED-PRODUCT.md). Worker 115 Staging doğrulaması tamamlandı. AUTH01 kurtarma düzeltmesi [PR #50](https://github.com/mtayfunturk-collab/Today/pull/50) üzerinde. Worker 116 CI 4/4 geçti. [Salt okunur Staging doğrulaması](https://github.com/mtayfunturk-collab/Today/actions/runs/46399680649) iki origin’de onaylı dosyaları doğruladı. iPhone 15 kurtarma ve zamanlayıcı kabulü açık. Diğer onaylı görevler ve yayın kapıları geçerlidir.
+[Onaylı kapsam ve tasarım](TODAY-UNIFIED-PRODUCT.md). Worker 115 Staging doğrulaması tamamlandı. AUTH01 kurtarma düzeltmesi ve iPhone 15 ürün sahibi kabulü [PR #50](https://github.com/mtayfunturk-collab/Today/pull/50) üzerinde. Worker 116 CI 4/4 geçti. [Salt okunur Staging doğrulaması](https://github.com/mtayfunturk-collab/Today/actions/runs/46399680649) iki origin’de onaylı dosyaları doğruladı. Sıradaki fiziksel kontrol ekranda bir dakikalık hareketsizlik kilididir. Diğer onaylı görevler ve yayın kapıları geçerlidir.
 
 | Görev | Sıra ve durum | Kabul |
 | --- | --- | --- |
