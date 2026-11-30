@@ -133,7 +133,7 @@ test("Health water persists in real IndexedDB and leaves Core records unchanged"
 
 test("AI observation windows use explicit consent and show sparse daily coverage", async ({ page }) => {
   await open(page); await saveCore(page);
-  await page.evaluate(() => window.TodayRouter.navigate("settings", { moveFocus: false }));
+  await page.evaluate(() => window.TodayRouter.navigate("settingsSuggestions", { moveFocus: false }));
   await expect(page.locator("#aiWindowDays")).toBeVisible();
   for (const days of [1, 7, 30, 90]) {
     await page.locator("#aiWindowDays").selectOption(String(days));
@@ -331,7 +331,7 @@ test("Consented wearable AI uses temporary steps and clears results when Health 
   await page.locator('#wearableReadConsent').check(); await page.locator('#btnWearableRead').click();
   await expect(page.locator('#wearableReadResults')).toContainText('1234 adım');
   const before = await page.evaluate(() => Object.fromEntries(Object.keys(localStorage).sort().map(key => [key, localStorage.getItem(key)])));
-  await page.evaluate(() => window.TodayRouter.navigate('settings', { moveFocus: false }));
+  await page.evaluate(() => window.TodayRouter.navigate('settingsSuggestions', { moveFocus: false }));
   const scope = page.locator('[data-ai-context-class="wearable-steps"]');
   await expect(scope).not.toBeChecked(); await scope.check();
   await page.locator('#aiWindowDays').selectOption('1');
@@ -343,7 +343,7 @@ test("Consented wearable AI uses temporary steps and clears results when Health 
   expect((await page.evaluate(() => window.__syntheticHealthCalls)).queries).toHaveLength(1);
   await page.evaluate(() => { window.TodayRouter.navigate('health', { moveFocus: false }); window.TodayHealthHub.showSection('wellness', { focus: false }); window.TodayHealthHub.showWellnessSection('personalData', { focus: false }); });
   await page.locator('#btnWearableClear').click();
-  await page.evaluate(() => window.TodayRouter.navigate('settings', { moveFocus: false }));
+  await page.evaluate(() => window.TodayRouter.navigate('settingsSuggestions', { moveFocus: false }));
   await expect(page.locator('#aiWindowOutput')).toBeEmpty();
   await expect(page.locator('#aiConsentConfirm')).not.toBeChecked();
   expect(await page.evaluate(() => Object.fromEntries(Object.keys(localStorage).sort().map(key => [key, localStorage.getItem(key)])))).toEqual(before);
@@ -351,7 +351,7 @@ test("Consented wearable AI uses temporary steps and clears results when Health 
 
 test('PWA notification preferences default off without creating an archive', async ({ page }) => {
   await open(page);
-  await page.evaluate(() => window.TodayRouter.navigate('settings', { moveFocus: false }));
+  await page.evaluate(() => window.TodayRouter.navigate('settingsGeneral', { moveFocus: false }));
   await expect(page.locator('#notificationAvailability')).toContainText('telefon bildirimi planlanamıyor');
   await expect(page.locator('#notificationAiEnabled')).not.toBeChecked();
   await expect(page.locator('#notificationAiEnabled')).toBeDisabled();
@@ -382,7 +382,7 @@ test('Synthetic notification bridge archives a consented observation, opens afte
     };
   });
   await open(page); await saveCore(page); const before = await coreDay(page);
-  await page.evaluate(() => { localStorage.setItem('__unrelatedSentinel','keep'); window.TodayRouter.navigate('settings', { moveFocus: false }); });
+  await page.evaluate(() => { localStorage.setItem('__unrelatedSentinel','keep'); window.TodayRouter.navigate('settingsGeneral', { moveFocus: false }); });
   await expect(page.locator('#notificationAvailability')).toContainText('kullanılabilir');
   expect(await page.evaluate(() => localStorage.getItem('today_ai_delivery_v1'))).toBeNull();
   expect(await page.evaluate(() => window.__permissionRequests)).toBe(0);
@@ -392,9 +392,11 @@ test('Synthetic notification bridge archives a consented observation, opens afte
   await page.locator('#btnNotificationApply').click();
   await expect(page.locator('#notificationStatus')).toContainText('Tercihler kaydedildi');
   expect(await page.evaluate(() => window.__permissionRequests)).toBe(1);
+  await page.evaluate(() => window.TodayRouter.navigate('settingsSuggestions'));
   await page.locator('#aiWindowDays').selectOption('1');
   await page.locator('#aiConsentConfirm').check();
   await page.locator('#btnAiWindowObserve').click();
+  await page.evaluate(() => window.TodayRouter.navigate('settingsGeneral'));
   await expect(page.locator('#notificationStatus')).toContainText('bildirim planlandı');
   const queue = await page.evaluate(() => JSON.parse(sessionStorage.getItem('__syntheticNotificationQueue')));
   expect(queue).toHaveLength(1);

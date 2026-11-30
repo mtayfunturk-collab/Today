@@ -13,9 +13,9 @@ const updatedHtml = fs.readFileSync(
 // Review the AUTH01 entry gate and worker changes; unrelated production hashes stay pinned.
 const expectedProductionHashes = {
   "index.html":
-    "a06019a88f976e74d619b2dbe41e90be30be186fff5afe067d94d6408ed59f88",
+    "8754cc683ae804d2538f54dd559fc5532364f9172a9ac751869f350793c1a627",
   "sw.js":
-    "74da7a8c189901cb89248b9f6962ba994c84725eb39fc7bc35ea094e7a528c09",
+    "3e0600854340292ea09a7a1db3facf120c584b6958af66970b714dffcc866821",
   "modules/adapter-interfaces.js":
     "af8ff0d53ef71fcc321f13bd30aecd4cb9f654789e6a1dd06e540bb676bdabe5",
   "modules/error-manager.js":
@@ -55,7 +55,7 @@ const expectedProductionHashes = {
   "state-manager.js":
     "e513c919ad4088f09a06d5890ce05578e955488254d6bf45af7ca54d5507d2d1",
   "router.js":
-    "1d9d4ff3b060745eacdc9b6f729553af7d5f00ab8bd904667e842636eab8b30e",
+    "bd534ad4667ceb93b0e2f42af48ffa12452cb62bdfca05f12f59d54202ae9273",
   "module-registry.js":
     "1f435b4aa5de02b055efad7026a5f9394ddfc5810564ea057470a6a6f8c4d416",
   "service-worker-manager.js":
@@ -297,6 +297,15 @@ const expectedHtmlIds = [
   "plansTitle",
   "radioPanel",
   "radioTitle",
+  "settingsCards",
+  "settingsGeneralPane",
+  "settingsGeneralTitle",
+  "settingsNotificationHost",
+  "settingsSecurityPane",
+  "settingsSecurityTitle",
+  "settingsStatisticsBack",
+  "settingsSuggestionsPane",
+  "settingsSuggestionsTitle",
   "skipToContent",
   "skyTitle",
   "statusHome",
@@ -409,14 +418,14 @@ test(
 );
 
 test(
-  "Güncel 244 HTML kimliği benzersiz",
+  "Güncel 253 HTML kimliği benzersiz",
   () => {
     const updatedIds = matches(
       updatedHtml,
       /\bid="([^"]+)"/g
     );
 
-    assert.equal(updatedIds.length, 244);
+    assert.equal(updatedIds.length, 253);
     assert.equal(
       new Set(updatedIds).size,
       updatedIds.length
@@ -1304,7 +1313,7 @@ test(
 );
 
 test(
-  "Service Worker foundation-117 ve 155 dosyalık kabuk kullanıyor",
+  "Service Worker foundation-118 ve 155 dosyalık kabuk kullanıyor",
   () => {
     const sw = fs.readFileSync(
       "sw.js",
@@ -1316,7 +1325,7 @@ test(
 
     assert.ok(
       sw.includes(
-        'const VERSION = "today-v2-foundation-117"'
+        'const VERSION = "today-v2-foundation-118"'
       )
     );
     assert.ok(shellMatch);

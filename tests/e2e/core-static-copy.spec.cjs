@@ -63,6 +63,7 @@ test('Dictionary load failure preserves Turkish fallback and working Core action
   await expect(page.locator('#moduleHealthDesc')).toHaveText('Beslenme, spor ve yaşam');
   await page.locator('#btnCoreFromModules').click();
   await page.locator('#btnCalendar').click(); await page.locator('#btnOpenSettings').click();
+  await page.locator('[data-settings-route="settingsGeneral"]').click();
   await expect(page.locator('label[for="themeSelect"]')).toHaveText('Tema');
   await page.locator('#themeSelect').selectOption('dark');
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
@@ -73,7 +74,7 @@ test('Offline reload runs the cached binding dependency chain and preserves save
   await page.evaluate(() => navigator.serviceWorker.ready);
   await expect.poll(() => page.evaluate(() => Boolean(navigator.serviceWorker.controller))).toBe(true);
   const cached = await page.evaluate(async () => {
-    const cache = await caches.open('today-cache-today-v2-foundation-117');
+    const cache = await caches.open('today-cache-today-v2-foundation-118');
     return Promise.all(['core-static-copy-ui.mjs', 'core-static-copy.mjs', 'date-presentation.mjs', 'locales/core-tr.mjs']
       .map(async name => Boolean(await cache.match(new URL('./modules/' + name, location.href)))));
   });

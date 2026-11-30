@@ -29,6 +29,7 @@ test('Shared dictionary bootstrap preserves actual module navigation and theme s
   await page.locator('#btnCalendar').click();
   await expect(page.locator('#calHint')).toHaveText('Sentetik takvim yönergesi');
   await page.locator('#btnOpenSettings').click();
+  await page.locator('[data-settings-route="settingsGeneral"]').click();
   await expect(page.locator('label[for="themeSelect"]')).toHaveText('Sentetik tema');
   await page.locator('#themeSelect').selectOption('contrast');
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'contrast');

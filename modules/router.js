@@ -84,6 +84,22 @@
       parent: "calendar",
       panel: "settings",
       focusSelector: "#accSettingsHead"
+    }),
+    settingsStatistics: Object.freeze({
+      name: "settingsStatistics", view: "calendar", parent: "settings",
+      panel: "statistics", focusSelector: "#accStatsHead"
+    }),
+    settingsGeneral: Object.freeze({
+      name: "settingsGeneral", view: "calendar", parent: "settings",
+      panel: "settings", focusSelector: "#settingsGeneralTitle"
+    }),
+    settingsSecurity: Object.freeze({
+      name: "settingsSecurity", view: "calendar", parent: "settings",
+      panel: "settings", focusSelector: "#settingsSecurityTitle"
+    }),
+    settingsSuggestions: Object.freeze({
+      name: "settingsSuggestions", view: "calendar", parent: "settings",
+      panel: "settings", focusSelector: "#settingsSuggestionsTitle"
     })
   });
 

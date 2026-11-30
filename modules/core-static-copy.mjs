@@ -59,7 +59,7 @@ const sharedTargets = [
   ...['system', 'light', 'dark', 'contrast'].map(theme => [
     `#themeSelect option[value="${theme}"]`, `theme.${theme}`, 'text'
   ]),
-  ['#accSettingsBody > .mini', 'settings.storage', 'text']
+  ['#settingsGeneralPane > .mini', 'settings.storage', 'text']
 ];
 
 export const SHARED_STATIC_BINDINGS = Object.freeze(sharedTargets.map(([selector, key, field]) =>
