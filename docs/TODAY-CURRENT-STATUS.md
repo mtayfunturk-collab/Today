@@ -50,7 +50,7 @@ Faz 3’ün fiziksel kapanış koşulları sürerken Faz 4 ürün iyileştirmele
 | --- | --- | --- |
 | UI-NAMING | Modül yüzeyleri [PR #53](https://github.com/mtayfunturk-collab/Today/pull/53) ve Worker 118 Staging’de. Genel marka metni takibi açık | Görünür adlar ve dil sözleşmesi, sabit teknik kimlikler |
 | UI-SETTINGS | Dört kategori taslak [#54](https://github.com/mtayfunturk-collab/Today/pull/54) ve Worker 118 Staging’de. Yerel gezinme ve tema testi geçti | Dört kategori, geri dönüş/odak ve kalıcı ayarların korunması |
-| UI-DISCLOSURE | Kişisel Öneri ilk dilimi taslak [#55](https://github.com/mtayfunturk-collab/Today/pull/55) üzerinde. İzinler kapalı, geri çekme bekleyen toplamayı iptal eder | Erişilebilir ayrıntılar, bağımsız kapalı izinler, geri çekme |
+| UI-DISCLOSURE | [Worker 119 Staging](https://github.com/mtayfunturk-collab/Today/actions/runs/46405087281) doğrulandı. Kullanıcı izin sayacının güncellenmediğini bildirdi. Worker 120 düzeltmesi [PR #55](https://github.com/mtayfunturk-collab/Today/pull/55) üzerinde. [Paketin CI kaydı](https://github.com/mtayfunturk-collab/Today/actions/runs/46411027394) | Seçim değişince artan veya azalan sayaç, geri almada sıfırlama, ayrı işlem onayı, fiziksel tekrar kabulü |
 | ANA03 ve ANA05 | Şema, gizlilik ve rıza taslağı hazır. Sentetik sözleşme 12/12. [Teknik taslak](TODAY-ANALYTICS-DESIGN.md) | Sürüm, allowlist, tekilleştirme, veri ayrımı, izin ve silme kabulü |
 | ANA01 ve ANA02 | Onaylı kapsam, ANA03/05 ve Beta kimlik tasarımına bağlı | Kullanım/aktif süre hesapları, izinli ve minimizasyonlu kimlik |
 | ANA04 | Onaylı prototip, korunmuş veri kaynağı ve sunucu yetkisine bağlı | Staging/canlı ayrımı, yetki reddi, filtre/raporlama, görsel kabul |
