@@ -47,15 +47,15 @@ class StagingVerification(unittest.TestCase):
     def response(self, url, headers, limit=0):
         self.urls.append(url)
         if not headers:
-            return 302, LOGIN, b""
+            return 302, {"Location": LOGIN}, b""
         self.assertIn("CF-Access-Client-Secret", headers)
         self.assertTrue(url.startswith((verify.STAGING + "/", OLD + "/", NEW + "/")))
-        return 200, None, MANIFEST if url.endswith("/candidate.json") else WORKER
+        return 200, {}, MANIFEST if url.endswith("/candidate.json") else WORKER
 
-    def run_phase(self, phase, pages, responder=None):
+    def run_phase(self, phase, pages, responder=None, url=NEW):
         with patch.dict(os.environ, self.env, clear=True), patch.object(
             sys, "argv", ["verify-staging.py", phase, "--state", str(self.state),
-                          "--site", str(self.root), "--commit", SHA]
+                          "--site", str(self.root), "--commit", SHA, "--deployment-url", url]
         ), patch.object(verify, "get_project", return_value=pages), patch.object(
             verify, "request", side_effect=responder or self.response
         ), patch.object(verify.time, "sleep"):
@@ -78,8 +78,8 @@ class StagingVerification(unittest.TestCase):
         self.assertEqual(self.urls, [])
 
     def test_public_generic_denial_and_wrong_login_cannot_count_as_access(self):
-        for response in ((200, None, b""), (403, None, b""),
-                         (302, "https://other.cloudflareaccess.com/", b"")):
+        for response in ((200, {}, b""), (403, {}, b""),
+                         (302, {"Location": "https://other.cloudflareaccess.com/"}, b"")):
             with self.subTest(response=response), patch.object(verify, "request", return_value=response):
                 with self.assertRaisesRegex(verify.VerificationError, "Expected Cloudflare Access"):
                     verify.check_protection(verify.STAGING)
@@ -101,10 +101,77 @@ class StagingVerification(unittest.TestCase):
         for asset in ("/candidate.json", "/sw.js"):
             def changed(url, headers, limit=0):
                 status, location, body = self.response(url, headers, limit)
-                return status, location, b" " + body[1:] if headers and url.endswith(asset) else body
+                return status, location, body.replace(b"115", b"114") if headers and url.endswith(asset) else body
 
-            with self.subTest(asset=asset), self.assertRaisesRegex(verify.VerificationError, "does not match"):
+            with self.subTest(asset=asset), self.assertRaisesRegex(verify.VerificationError, "do not match"):
                 self.run_phase("verify", project(NEW, "new-deployment"), changed)
+        self.assertFalse(self.summary.exists())
+
+    def test_verify_existing_checks_both_hosts_and_recovers_from_stale_stable_manifest(self):
+        requested = 0
+
+        def stale_then_current(url, headers, limit=0):
+            nonlocal requested
+            status, response_headers, body = self.response(url, headers, limit)
+            if headers and url == verify.STAGING + "/candidate.json":
+                requested += 1
+                if requested == 1:
+                    return status, {"CF-Cache-Status": "HIT", "Age": "2"}, MANIFEST.replace(b"115", b"114")
+            return status, response_headers, body
+
+        self.run_phase("verify-existing", project(NEW, "current"), stale_then_current)
+        self.assertEqual(requested, 2)
+        self.assertFalse(self.state.exists())
+        self.assertIn(NEW, self.summary.read_text())
+
+    def test_existing_mode_requires_the_canonical_hash_and_commit(self):
+        for candidate, url in [(project(OLD, "current"), NEW), (project(NEW, "current", "b" * 40), NEW),
+                               (project(NEW, "current"), "https://other.example")]:
+            with self.subTest(url=url), self.assertRaises(verify.VerificationError):
+                self.run_phase("verify-existing", candidate, url=url)
+        self.assertEqual(self.urls, [])
+        self.assertFalse(self.summary.exists())
+
+    def test_stable_mismatch_is_bounded_and_service_failure_is_not_retried(self):
+        def stale(url, headers, limit=0):
+            status, response_headers, body = self.response(url, headers, limit)
+            if headers and url == verify.STAGING + "/candidate.json":
+                return status, response_headers, body.replace(b"115", b"114")
+            return status, response_headers, body
+
+        with self.assertRaisesRegex(verify.VerificationError, "do not match"):
+            self.run_phase("verify-existing", project(NEW, "current"), stale)
+        self.assertEqual(self.urls.count(verify.STAGING + "/candidate.json"),
+                         1 + 2 * (len(verify.STABLE_RETRY_DELAYS) + 1))
+        self.urls.clear()
+
+        def forbidden(url, headers, limit=0):
+            if headers and url == verify.STAGING + "/candidate.json":
+                return 403, {}, b""
+            return self.response(url, headers, limit)
+
+        with self.assertRaisesRegex(verify.VerificationError, "HTTP 403"):
+            self.run_phase("verify-existing", project(NEW, "current"), forbidden)
+        self.assertEqual(self.urls.count(verify.STAGING + "/candidate.json"), 2)
+        self.assertFalse(self.summary.exists())
+
+    def test_public_stable_address_stops_before_any_service_credentials_are_used(self):
+        def public(url, headers, limit=0):
+            if url == verify.STAGING + "/":
+                self.assertEqual(headers, {})
+                return 200, {}, b""
+            return self.response(url, headers, limit)
+
+        with self.assertRaisesRegex(verify.VerificationError, "Expected Cloudflare Access"):
+            self.run_phase("verify-existing", project(NEW, "current"), public)
+        self.assertFalse(self.summary.exists())
+
+    def test_concurrent_canonical_change_cannot_produce_a_success(self):
+        new = verify.deployment(project(NEW, "current"))
+        superseded = verify.deployment(project(OLD, "superseded"))
+        with patch.object(verify, "check_protection"), patch.object(verify, "asset_matches", return_value=[]):
+            with self.assertRaisesRegex(verify.VerificationError, "changed during verification"):
+                verify.verify_release(new, lambda: superseded, self.env, {})
         self.assertFalse(self.summary.exists())
 
     def test_same_deployment_never_counts_as_a_new_deployment(self):
