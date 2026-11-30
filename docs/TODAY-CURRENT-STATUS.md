@@ -42,12 +42,14 @@ Faz 3’ün fiziksel kapanış koşulları sürerken Faz 4 ürün iyileştirmele
 
 ### 30 Kasım — Birleşik ürün talimatı
 
-[Onaylı kapsam ve tasarım](TODAY-UNIFIED-PRODUCT.md). Worker 115 Staging doğrulaması tamamlandı. AUTH01 kurtarma düzeltmesi ve iPhone 15 ürün sahibi kabulü [PR #50](https://github.com/mtayfunturk-collab/Today/pull/50) üzerinde. Worker 116 CI 4/4 geçti. [Salt okunur Staging doğrulaması](https://github.com/mtayfunturk-collab/Today/actions/runs/46399680649) iki origin’de onaylı dosyaları doğruladı. Sıradaki fiziksel kontrol ekranda bir dakikalık hareketsizlik kilididir. Diğer onaylı görevler ve yayın kapıları geçerlidir.
+[Onaylı kapsam ve tasarım](TODAY-UNIFIED-PRODUCT.md). Worker 115 Staging doğrulaması tamamlandı. AUTH01 kurtarma düzeltmesi ve iPhone 15 ürün sahibi kabulü [PR #50](https://github.com/mtayfunturk-collab/Today/pull/50) üzerinde. Worker 116 CI 4/4 geçti. [Salt okunur Staging doğrulaması](https://github.com/mtayfunturk-collab/Today/actions/runs/46399680649) iki origin’de onaylı dosyaları doğruladı. Sıradaki AUTH01 fiziksel kontrolü ekranda bir dakikalık hareketsizlik kilididir.
+
+[Worker 118 Staging dağıtımı](https://github.com/mtayfunturk-collab/Today/actions/runs/46402856635), `5781c204` için sabit ve dağıtıma özel adreste Access korumasını ve paket dosyalarının birebir eşleşmesini doğruladı. Ürün sahibi yeni Ayarlar ve modül ekranı güncellemesine olumlu dönüş verdi. Ayrıntılı fiziksel kabul ve yayın kapıları ayrı izlenir.
 
 | Görev | Sıra ve durum | Kabul |
 | --- | --- | --- |
-| UI-NAMING | Modül yüzeyleri [PR #53](https://github.com/mtayfunturk-collab/Today/pull/53) üzerinde. Genel marka metni takibi açık | Görünür adlar ve dil sözleşmesi, sabit teknik kimlikler |
-| UI-SETTINGS | Dört kategori taslak [#54](https://github.com/mtayfunturk-collab/Today/pull/54) üzerinde. Yerel gezinme ve tema testi geçti | Dört kategori, geri dönüş/odak ve kalıcı ayarların korunması |
+| UI-NAMING | Modül yüzeyleri [PR #53](https://github.com/mtayfunturk-collab/Today/pull/53) ve Worker 118 Staging’de. Genel marka metni takibi açık | Görünür adlar ve dil sözleşmesi, sabit teknik kimlikler |
+| UI-SETTINGS | Dört kategori taslak [#54](https://github.com/mtayfunturk-collab/Today/pull/54) ve Worker 118 Staging’de. Yerel gezinme ve tema testi geçti | Dört kategori, geri dönüş/odak ve kalıcı ayarların korunması |
 | UI-DISCLOSURE | Kişisel Öneri ilk dilimi taslak [#55](https://github.com/mtayfunturk-collab/Today/pull/55) üzerinde. İzinler kapalı, geri çekme bekleyen toplamayı iptal eder | Erişilebilir ayrıntılar, bağımsız kapalı izinler, geri çekme |
 | ANA03 ve ANA05 | Şema, gizlilik ve rıza taslağı hazır. Sentetik sözleşme 12/12. [Teknik taslak](TODAY-ANALYTICS-DESIGN.md) | Sürüm, allowlist, tekilleştirme, veri ayrımı, izin ve silme kabulü |
 | ANA01 ve ANA02 | Onaylı kapsam, ANA03/05 ve Beta kimlik tasarımına bağlı | Kullanım/aktif süre hesapları, izinli ve minimizasyonlu kimlik |
