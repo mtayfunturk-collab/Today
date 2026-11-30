@@ -89,6 +89,10 @@ Aşağıdaki eşikler pilot başlamadan gözden geçirilecek karar yardımcılar
 - Ücretli dijital özellikler ancak değer doğrulandıktan sonra değerlendirilir; o gün geçerli mağaza ödeme/abonelik koşulları uygulanır. Gizlilik politikası, App Privacy/Data Safety beyanı gerçek ağ/SDK davranışıyla uyumlu olmalıdır.
 - Main'e doğrudan yazılmaz, otomatik merge/yayın yapılmaz. Mağaza gönderimi, imzalama/hesap bağlantısı ve geri dönüşü zor değişiklikler ayrı açık onay gerektirir.
 
+## 30 Kasım 2026 — Onaylı birleşik ürün dilimi
+
+[Ürün talimatı ve tasarım standardı](TODAY-UNIFIED-PRODUCT.md) yürürlükte. Başarılı Staging doğrulamasını AUTH01/AUTH01-BIO, modül adlandırması, dört kategorili Ayarlar, kademeli açıklama ve modül izinleri izler. ANA03/ANA05 olay ve gizlilik sözleşmeleri ANA01/ANA02 ölçümlerinden ve ANA04 yönetim katmanından önce gelir. Beta raporlama, gerçek izinli veri ve kabul kanıtından sonra yürür. [Görev envanteri](TODAY-CURRENT-STATUS.md).
+
 ## Sıradaki öncelik
 
 Önce NUT-018.1–018.3 kanıtları kapanır. Sonra önerilen ilk ürün işi, mevcut veriyle normal/yeniden/çevrimdışı açılışın ve tüm-modül yedek/geri yükleme kapsamının doğrulandığı, kurucunun günlük kullanım sürtünmelerini kaydettiği **NUT-019 modüller arası ürün kabul envanteri** olur. Temel kabul sorusu, yeniden seçilecek ürün vaadine göre kullanıcıyla belirlenecek. Beslenme/hareket tek odak olarak dayatılmaz. Güncel teknik dilimler ve gerçek bağlantı sınırları NUT-019.1 uygulama raporunda izlenir. Bu envanterden yalnız bir küçük kullanıcı akışı seçilip uygulanır; kullanıcı gözlemi olmadan geniş özellik paketi başlatılmaz.

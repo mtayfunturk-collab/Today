@@ -1,0 +1,315 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Today Analytics v1 request event",
+  "description": "Inactive design contract. Subject and authorization are server-derived. Aggregate events accept no session or user identifiers.",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "version",
+        "eventId",
+        "lane",
+        "sessionId",
+        "appVersion",
+        "platform",
+        "event"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "eventId": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{32}$"
+        },
+        "lane": {
+          "const": "usage"
+        },
+        "sessionId": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{32}$"
+        },
+        "appVersion": {
+          "type": "string",
+          "pattern": "^[0-9]{1,4}\\.[0-9]{1,4}\\.[0-9]{1,4}$"
+        },
+        "platform": {
+          "enum": [
+            "web",
+            "pwa",
+            "ios",
+            "android"
+          ]
+        },
+        "event": {
+          "enum": [
+            "app_open",
+            "view",
+            "session_start"
+          ]
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "version",
+        "eventId",
+        "lane",
+        "sessionId",
+        "appVersion",
+        "platform",
+        "event",
+        "activeSeconds"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "eventId": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{32}$"
+        },
+        "lane": {
+          "const": "usage"
+        },
+        "sessionId": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{32}$"
+        },
+        "appVersion": {
+          "type": "string",
+          "pattern": "^[0-9]{1,4}\\.[0-9]{1,4}\\.[0-9]{1,4}$"
+        },
+        "platform": {
+          "enum": [
+            "web",
+            "pwa",
+            "ios",
+            "android"
+          ]
+        },
+        "event": {
+          "const": "active_interval"
+        },
+        "activeSeconds": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 300
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "version",
+        "eventId",
+        "lane",
+        "event",
+        "count"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "eventId": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{32}$"
+        },
+        "lane": {
+          "const": "aggregate"
+        },
+        "event": {
+          "enum": [
+            "note_created",
+            "task_created",
+            "task_completed",
+            "plan_created",
+            "plan_completed",
+            "radio_favorite_added",
+            "health_visit",
+            "health_records_created",
+            "sky_visit",
+            "sky_interaction",
+            "game_started",
+            "focus_started",
+            "focus_completed",
+            "place_created",
+            "ai_interaction",
+            "connect_used"
+          ]
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "version",
+        "eventId",
+        "lane",
+        "event",
+        "module",
+        "count"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "eventId": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{32}$"
+        },
+        "lane": {
+          "const": "aggregate"
+        },
+        "event": {
+          "const": "module_view"
+        },
+        "module": {
+          "enum": [
+            "core",
+            "health",
+            "sky",
+            "radio",
+            "game",
+            "focus",
+            "plans",
+            "places",
+            "ai",
+            "connect"
+          ]
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "version",
+        "eventId",
+        "lane",
+        "event",
+        "module",
+        "activeSeconds"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "eventId": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{32}$"
+        },
+        "lane": {
+          "const": "aggregate"
+        },
+        "event": {
+          "const": "module_active_interval"
+        },
+        "module": {
+          "enum": [
+            "core",
+            "health",
+            "sky",
+            "radio",
+            "game",
+            "focus",
+            "plans",
+            "places",
+            "ai",
+            "connect"
+          ]
+        },
+        "activeSeconds": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 300
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "version",
+        "eventId",
+        "lane",
+        "event",
+        "activeSeconds"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "eventId": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{32}$"
+        },
+        "lane": {
+          "const": "aggregate"
+        },
+        "event": {
+          "enum": [
+            "radio_listening_interval",
+            "game_play_interval"
+          ]
+        },
+        "activeSeconds": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 300
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "version",
+        "eventId",
+        "lane",
+        "event",
+        "stationId",
+        "count"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "eventId": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{32}$"
+        },
+        "lane": {
+          "const": "aggregate"
+        },
+        "event": {
+          "const": "radio_started"
+        },
+        "stationId": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$"
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        }
+      }
+    }
+  ]
+}
