@@ -1,3 +1,7 @@
+## 30 Kasım 2026 — Kişisel Öneri izin sayacı
+
+Ürün sahibinin Worker 119 Staging kabulünde bildirdiği sayaç hatası [PR #55](https://github.com/mtayfunturk-collab/Today/pull/55) üzerinde düzeltildi. Worker 120 seçim değiştikçe sayıyı günceller ve izinler geri alındığında sıfırlar. Cihaz içi okuma için işlem onayı ayrı kalır. Fiziksel kabul açık. [Worker 119 dağıtım kanıtı](https://github.com/mtayfunturk-collab/Today/actions/runs/46405087281).
+
 ### 2026-11-24 — Canlı kaynak için eksik yedek açılışı koruması adayı
 
 ## 25 Kasım 2026 — AUTH01 başlangıç hata ekranı

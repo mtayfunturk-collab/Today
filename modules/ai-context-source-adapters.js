@@ -408,6 +408,7 @@
   }
 
   async function collectEvents(options = {}) {
+    options.signal?.throwIfAborted();
     const consent = options.consent;
     const window = options.window;
     const requestedAt = options.requestedAt;
@@ -431,6 +432,7 @@
     );
     const wearable = collectWearableEvents(consent, window, requestedAt, warnings);
     const manualHealth = await collectHealthEvents(consent, window, requestedAt, warnings);
+    options.signal?.throwIfAborted();
     const stillCurrent = !wearable.session || wearable.session.getRevision() === wearable.revision;
     if (!stillCurrent) warnings.push({ source: "today-health", reason: "wearable-preview-changed" });
     const allHealth = [...manualHealth, ...(stillCurrent ? wearable.events : [])];

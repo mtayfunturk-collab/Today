@@ -29,6 +29,7 @@ export const PURPOSE =
 
 const MAX_EVENTS_PER_SOURCE = 31;
 const WINDOW_DAYS = 7;
+const PERMISSION_OPTION = "[data-ai-context-class], [data-ai-context-free-text]";
 let currentContext = null;
 let currentAnalysis = null;
 let currentAction = null;
@@ -102,6 +103,13 @@ function selectedClasses(root, source) {
   return [...root.querySelectorAll(
     `[data-ai-context-source="${source}"][data-ai-context-class]:checked`
   )].map(input => input.dataset.aiContextClass);
+}
+
+function updatePermissionCount(root) {
+  const output = root.querySelector("[data-ai-permission-count]");
+  if (!output) return;
+  const count = [...root.querySelectorAll(PERMISSION_OPTION)].filter(input => input.checked).length;
+  output.textContent = `Seçili izin sayısı: ${count}`;
 }
 
 function wearableSelected(root) {
@@ -281,10 +289,19 @@ function clearAnalysis(root) {
   if (output) output.hidden = true;
 }
 
+let activeCollection;
+function beginCollection() {
+  activeCollection?.abort();
+  activeCollection = new AbortController();
+  return activeCollection.signal;
+}
+
 function clearPreview(root, options = {}) {
   wearableContextUsed = false;
   root.querySelector("#aiWindowOutput")?.replaceChildren();
   if (options.invalidate !== false) {
+    activeCollection?.abort();
+    activeCollection = undefined;
     requestEpoch += 1;
   }
   currentContext = null;
@@ -977,6 +994,7 @@ async function handlePreview(root) {
   }
 
   const requestId = consent.consentId.replace("consent:", "request:");
+  const signal = beginCollection();
   const activeRequestEpoch = requestEpoch + 1;
   requestEpoch = activeRequestEpoch;
   clearPreview(root, { keepStatus: true, invalidate: false });
@@ -990,7 +1008,7 @@ async function handlePreview(root) {
       purpose: PURPOSE,
       requestedAt,
       window: contextWindowFor(root, new Date(requestedAt)),
-      consent
+      consent, signal
     });
 
     if (activeRequestEpoch !== requestEpoch) {
@@ -1130,6 +1148,11 @@ function addWindowObservationControls(root) {
     if (button.disabled) return;
     const requestedAt = new Date().toISOString();
     const consent = createConsent(root, requestedAt);
+    if (!Object.values(consent.permissions).some(entry => entry.allowed)) {
+      output.textContent = "En az bir bilgi türü seç.";
+      return;
+    }
+    const signal = beginCollection();
     const epoch = ++requestEpoch;
     clearPreview(root, { keepStatus: true, invalidate: false });
     wearableContextUsed = wearableSelected(root);
@@ -1137,7 +1160,7 @@ function addWindowObservationControls(root) {
     try {
       const built = await buildContextPreview({
         requestId: consent.consentId.replace("consent:", "request:"), purpose: PURPOSE,
-        requestedAt, window: contextWindowFor(root, new Date(requestedAt), Number(select.value)), consent
+        requestedAt, window: contextWindowFor(root, new Date(requestedAt), Number(select.value)), consent, signal
       });
       if (epoch !== requestEpoch) return;
       const result = built.success ? observeMultiWindow({ context: built.context, requestedAt }) : null;
@@ -1204,6 +1227,13 @@ export function initAIContextUI(documentRef = document) {
       clearPreview(root);
     }
   );
+  root.querySelector("[data-ai-revoke]")?.addEventListener("click", () => {
+    root.querySelectorAll(`${PERMISSION_OPTION}, #aiConsentConfirm`)
+      .forEach(input => { input.checked = false; });
+    updatePermissionCount(root);
+    clearPreview(root);
+    setStatus(root, "İzinler geri alındı ve önizleme temizlendi.", "idle");
+  });
   root.querySelector("#btnAiAnalysis")?.addEventListener(
     "click",
     () => handleAnalysis(root)
@@ -1241,15 +1271,14 @@ export function initAIContextUI(documentRef = document) {
       setDecisionStatus(root, "Değişiklik yapılmadı.");
     }
   );
-  root.querySelectorAll(
-    "[data-ai-context-class], [data-ai-context-free-text]"
-  ).forEach(input => input.addEventListener("change", () => {
+  root.querySelectorAll(PERMISSION_OPTION).forEach(input => input.addEventListener("change", () => {
     const hadContext = Boolean(currentContext);
     const requestWasBusy = Boolean(
       root.querySelector("#btnAiContextPreview")?.disabled
     );
     const confirmation = root.querySelector("#aiConsentConfirm");
     if (confirmation) confirmation.checked = false;
+    updatePermissionCount(root);
     clearPreview(root, { keepStatus: true });
     if (hadContext || requestWasBusy) {
       setStatus(
@@ -1260,6 +1289,7 @@ export function initAIContextUI(documentRef = document) {
     }
   }));
 
+  updatePermissionCount(root);
   initialized = true;
   return getStatus();
 }

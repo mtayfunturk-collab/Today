@@ -13,9 +13,9 @@ const updatedHtml = fs.readFileSync(
 // Review the AUTH01 entry gate and worker changes; unrelated production hashes stay pinned.
 const expectedProductionHashes = {
   "index.html":
-    "8754cc683ae804d2538f54dd559fc5532364f9172a9ac751869f350793c1a627",
+    "d35cd1ec86a1ee4c4427b42bad1e6c2d4e71c62d7682be4b7d7e4c8f24294c3b",
   "sw.js":
-    "3e0600854340292ea09a7a1db3facf120c584b6958af66970b714dffcc866821",
+    "2048e227add63368566a67138296d118135ca5f0100d7c5bdc7b8ba1e2c7de3d",
   "modules/adapter-interfaces.js":
     "af8ff0d53ef71fcc321f13bd30aecd4cb9f654789e6a1dd06e540bb676bdabe5",
   "modules/error-manager.js":
@@ -1313,7 +1313,7 @@ test(
 );
 
 test(
-  "Service Worker foundation-118 ve 155 dosyalık kabuk kullanıyor",
+  "Service Worker foundation-120 ve 155 dosyalık kabuk kullanıyor",
   () => {
     const sw = fs.readFileSync(
       "sw.js",
@@ -1325,7 +1325,7 @@ test(
 
     assert.ok(
       sw.includes(
-        'const VERSION = "today-v2-foundation-118"'
+        'const VERSION = "today-v2-foundation-120"'
       )
     );
     assert.ok(shellMatch);

@@ -56,6 +56,7 @@ export function getStatus(dependencies = {}) {
 }
 
 export async function buildContextPreview(options = {}, dependencies = {}) {
+  if (options.signal?.aborted) return failure("TODAY-AI-CONTEXT-CANCELLED");
   const consentResult = evaluateDataUsageConsent(options.consent, {
     purpose: options.purpose,
     at: options.requestedAt
@@ -77,7 +78,8 @@ export async function buildContextPreview(options = {}, dependencies = {}) {
     collected = await sourceApi.collectEvents({
       consent: consentResult.consent,
       window: options.window,
-      requestedAt: options.requestedAt
+      requestedAt: options.requestedAt,
+      ...(options.signal ? { signal: options.signal } : {})
     });
   } catch (error) {
     return failure("TODAY-AI-CONTEXT-COLLECT", {
@@ -85,6 +87,7 @@ export async function buildContextPreview(options = {}, dependencies = {}) {
     });
   }
 
+  if (options.signal?.aborted) return failure("TODAY-AI-CONTEXT-CANCELLED");
   if (!collected || !Array.isArray(collected.events)) {
     return failure("TODAY-AI-CONTEXT-EVENTS");
   }
