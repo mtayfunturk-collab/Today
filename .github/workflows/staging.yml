@@ -11,6 +11,14 @@ on:
       - "tests/staging-verification.test.py"
   workflow_dispatch:
     inputs:
+      mode:
+        description: Deploy a candidate or verify the current deployment without uploading
+        type: choice
+        options: [deploy, verify-existing]
+        default: deploy
+      deployment_url:
+        description: Current immutable Staging hash URL, required in verify-existing mode
+        type: string
       candidate_sha:
         description: Full 40-character SHA of the approved candidate
         required: true
@@ -100,6 +108,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: actions/setup-node@v6
+        if: inputs.mode == 'deploy'
         with:
           node-version: "24"
       - uses: actions/download-artifact@v8
@@ -116,6 +125,7 @@ jobs:
               source.extractall("staging/site")
           PYTHON
       - name: Check existing Staging and service access before upload
+        if: inputs.mode == 'deploy'
         id: preflight
         env:
           CANDIDATE: ${{ inputs.candidate_sha }}
@@ -125,17 +135,27 @@ jobs:
           STAGING_ACCESS_CLIENT_SECRET: ${{ secrets.CLOUDFLARE_STAGING_ACCESS_CLIENT_SECRET }}
         run: python3 scripts/verify-staging.py preflight --state staging/previous.json --site staging/site --commit "$CANDIDATE"
       - name: Deploy only to the stable Today Staging project
+        if: inputs.mode == 'deploy'
+        working-directory: ${{ runner.temp }}
         env:
           CANDIDATE: ${{ inputs.candidate_sha }}
           BRANCH: ${{ steps.preflight.outputs.branch }}
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_STAGING_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_STAGING_API_TOKEN }}
-        run: npx --yes wrangler@4.168.0 pages deploy staging/site --project-name=today-ai-staging --branch="$BRANCH" --commit-hash="$CANDIDATE"
+        run: npx --yes wrangler@4.168.0 pages deploy "$GITHUB_WORKSPACE/staging/site" --project-name=today-ai-staging --branch="$BRANCH" --commit-hash="$CANDIDATE" --commit-message="Today Staging candidate $CANDIDATE" --commit-dirty=false
       - name: Verify deployed addresses and exact candidate bytes
         env:
+          MODE: ${{ inputs.mode }}
+          DEPLOYMENT_URL: ${{ inputs.deployment_url }}
           CANDIDATE: ${{ inputs.candidate_sha }}
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_STAGING_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_STAGING_API_TOKEN }}
           STAGING_ACCESS_CLIENT_ID: ${{ secrets.CLOUDFLARE_STAGING_ACCESS_CLIENT_ID }}
           STAGING_ACCESS_CLIENT_SECRET: ${{ secrets.CLOUDFLARE_STAGING_ACCESS_CLIENT_SECRET }}
-        run: python3 scripts/verify-staging.py verify --state staging/previous.json --site staging/site --commit "$CANDIDATE"
+        run: |
+          case "$MODE" in
+            deploy) phase=verify ;;
+            verify-existing) phase=verify-existing ;;
+            *) exit 1 ;;
+          esac
+          python3 scripts/verify-staging.py "$phase" --state staging/previous.json --site staging/site --commit "$CANDIDATE" --deployment-url "$DEPLOYMENT_URL"

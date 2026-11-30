@@ -1,5 +1,6 @@
 """Verify Today Staging via Cloudflare Pages metadata and protected HTTP responses."""
 import argparse
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -14,8 +15,10 @@ PROJECT = "today-ai-staging"
 LOGIN_HOST = "today-ai-staging-pages.cloudflareaccess.com"
 ROUTES = ("/", "/index.html", "/sw.js", "/candidate.json")
 SHA = r"[a-f0-9]{40}"
-WORKER = r"foundation-\d+"
+WORKER = r"foundation-[0-9]{1,6}"
 HASH_URL = r"https://[a-f0-9]{8}\.today-ai-staging\.pages\.dev/?"
+STABLE_RETRY_DELAYS = (5, 10, 15, 20, 25)
+CACHE_STATE = {"HIT", "MISS", "EXPIRED", "STALE", "BYPASS", "REVALIDATED", "UPDATING", "DYNAMIC", "NONE"}
 
 
 class VerificationError(ValueError):
@@ -32,10 +35,10 @@ def request(url, headers, limit=0):
     req = Request(url, headers={"User-Agent": "Today-Staging-CI/1.0", **headers})
     try:
         with build_opener(NoRedirect()).open(req, timeout=15) as response:
-            return response.status, response.headers.get("Location"), response.read(limit + 1) if limit else b""
+            return response.status, response.headers, response.read(limit + 1) if limit else b""
     except HTTPError as error:
         with error:
-            return error.code, error.headers.get("Location"), b""
+            return error.code, error.headers, b""
     except (URLError, TimeoutError, OSError):
         raise VerificationError("HTTP request did not complete") from None
 
@@ -70,8 +73,8 @@ def deployment(project):
 
 def check_protection(origin):
     for route in ROUTES:
-        status, location, _ = request(origin + route, {})
-        login = urlsplit(location or "")
+        status, headers, _ = request(origin + route, {})
+        login = urlsplit(headers.get("Location") or "")
         if status not in {302, 303, 307, 308} or login.scheme != "https" or login.netloc != LOGIN_HOST:
             raise VerificationError(f"Expected Cloudflare Access redirect at {origin}{route} (HTTP {status})")
 
@@ -79,10 +82,10 @@ def check_protection(origin):
 def get_protected(origin, route, headers, limit):
     if origin != STAGING and not re.fullmatch(HASH_URL, origin):
         raise VerificationError("Blocked a request outside Today Staging")
-    status, _, body = request(origin + route, {**headers, "Cache-Control": "no-cache"}, limit)
+    status, response_headers, body = request(origin + route, {**headers, "Cache-Control": "no-cache"}, limit)
     if status != 200 or len(body) > limit:
         raise VerificationError(f"Authorized request failed at {origin}{route} (HTTP {status})")
-    return body
+    return body, response_headers
 
 
 def manifest(raw):
@@ -94,19 +97,60 @@ def manifest(raw):
     return value
 
 
-def verify_assets(origin, headers, expected_manifest, expected_worker):
-    if get_protected(origin, "/candidate.json", headers, 4096) != expected_manifest:
-        raise VerificationError(f"Published candidate.json does not match the package at {origin}")
-    if get_protected(origin, "/sw.js", headers, len(expected_worker)) != expected_worker:
-        raise VerificationError(f"Published Service Worker does not match the package at {origin}")
+def cache_evidence(headers):
+    cache = headers.get("CF-Cache-Status", "")
+    age = headers.get("Age", "")
+    return f"CF-Cache-Status={cache if cache in CACHE_STATE else '-'} Age={age if re.fullmatch(r'[0-9]{1,10}', age) else '-'}"
+
+
+def asset_matches(origin, headers, expected_files):
+    mismatches = []
+    for route, expected in expected_files.items():
+        # Permit an older, moderately larger worker to be described during alias propagation.
+        limit = 4096 if route == "/candidate.json" else max(len(expected), 262_144)
+        body, response_headers = get_protected(origin, route, headers, limit)
+        digest = hashlib.sha256(body).hexdigest()
+        expected_digest = hashlib.sha256(expected).hexdigest()
+        marker = ""
+        if route == "/candidate.json":
+            # An authenticated 200 with a sign-in or error page is not a propagation retry.
+            observed = manifest(body)
+            marker = f" commit={observed['commit']} worker={observed['worker']}"
+        print(f"{origin}{route}: sha256={digest} expected={expected_digest}{marker} {cache_evidence(response_headers)}")
+        if body != expected:
+            mismatches.append(route)
+    return mismatches
+
+
+def verify_release(current, current_deployment, headers, expected_files):
+    for origin in (current["url"], STAGING):
+        check_protection(origin)
+
+    immutable_mismatches = asset_matches(current["url"], headers, expected_files)
+    for delay in (*STABLE_RETRY_DELAYS, None):
+        if current_deployment() != current:
+            raise VerificationError("Canonical Staging deployment changed during verification")
+        check_protection(STAGING)
+        mismatches = asset_matches(STAGING, headers, expected_files)
+        if immutable_mismatches:
+            raise VerificationError(f"Published files do not match the package at {current['url']}: {', '.join(immutable_mismatches)}")
+        if not mismatches:
+            if current_deployment() != current:
+                raise VerificationError("Canonical Staging deployment changed during verification")
+            return
+        if delay is None:
+            raise VerificationError(f"Published files do not match the package at {STAGING}: {', '.join(mismatches)}")
+        print(f"Stable address is serving different bytes. Checking it again in {delay}s.")
+        time.sleep(delay)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("phase", choices=("preflight", "verify"))
+    parser.add_argument("phase", choices=("preflight", "verify", "verify-existing"))
     parser.add_argument("--state", required=True, type=Path)
     parser.add_argument("--site", required=True, type=Path)
     parser.add_argument("--commit", required=True)
+    parser.add_argument("--deployment-url")
     args = parser.parse_args()
 
     client_id = os.getenv("STAGING_ACCESS_CLIENT_ID", "")
@@ -116,6 +160,9 @@ def main():
     headers = {"CF-Access-Client-Id": client_id, "CF-Access-Client-Secret": client_secret}
     account = os.getenv("CLOUDFLARE_ACCOUNT_ID", "")
     api_token = os.getenv("CLOUDFLARE_API_TOKEN", "")
+    def current_deployment():
+        return deployment(get_project(account, api_token))
+
     raw = (args.site / "candidate.json").read_bytes()
     worker = (args.site / "sw.js").read_bytes()
     expected = manifest(raw)
@@ -124,30 +171,37 @@ def main():
         raise VerificationError("Packaged candidate SHA or Worker version differs from the requested candidate")
 
     if args.phase == "preflight":
-        current = deployment(get_project(account, api_token))
+        current = current_deployment()
         for origin in (STAGING, current["url"]):
             check_protection(origin)
-            manifest(get_protected(origin, "/candidate.json", headers, 4096))
+            body, _ = get_protected(origin, "/candidate.json", headers, 4096)
+            manifest(body)
         args.state.write_text(json.dumps(current), encoding="utf-8")
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
             print(f'branch={current["branch"]}', file=output)
         print("Existing Staging addresses are protected and accessible to the Staging service token")
         return
 
-    previous = json.loads(args.state.read_text(encoding="utf-8"))
-    for attempt in range(10):
-        current = deployment(get_project(account, api_token))
-        if current["id"] != previous["id"]:
-            break
-        if attempt < 9:
-            time.sleep(5)
+    if args.phase == "verify-existing":
+        if not args.deployment_url or not re.fullmatch(HASH_URL, args.deployment_url):
+            raise VerificationError("Provide the exact Today Staging deployment hash URL")
+        current = current_deployment()
+        if current["url"] != args.deployment_url.rstrip("/") or current["commit"] != args.commit:
+            raise VerificationError("Requested Staging hash URL or commit is not the canonical deployment")
     else:
-        raise VerificationError("Cloudflare Pages did not report a new Staging deployment")
-    if current["branch"] != previous["branch"] or current["commit"] != args.commit:
-        raise VerificationError("Cloudflare Pages reported a different branch or commit")
-    for origin in (STAGING, current["url"]):
-        check_protection(origin)
-        verify_assets(origin, headers, raw, worker)
+        previous = json.loads(args.state.read_text(encoding="utf-8"))
+        for attempt in range(10):
+            current = current_deployment()
+            if current["id"] != previous["id"]:
+                break
+            if attempt < 9:
+                time.sleep(5)
+        else:
+            raise VerificationError("Cloudflare Pages did not report a new Staging deployment")
+        if current["branch"] != previous["branch"] or current["commit"] != args.commit:
+            raise VerificationError("Cloudflare Pages reported a different branch or commit")
+
+    verify_release(current, current_deployment, headers, {"/candidate.json": raw, "/sw.js": worker})
 
     summary = (f'Verified Today Staging: [{current["url"]}]({current["url"]})\n\n'
                f'Commit: `{expected["commit"]}` · Worker: `{expected["worker"]}`\n\n'
