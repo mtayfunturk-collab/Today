@@ -42,10 +42,10 @@ P0 veri bütünlüğü, P1 güncel ürün kabulü, P2 bağımsız geliştirme/ta
 
 | Görev | Sıra ve durum | Kabul |
 | --- | --- | --- |
-| UI-NAMING | Onaylandı, AUTH01 fiziksel kabulünden bağımsız | Görünür adlar ve dil sözleşmesi, sabit teknik kimlikler |
+| UI-NAMING | Modül yüzeyleri [PR #53](https://github.com/mtayfunturk-collab/Today/pull/53) üzerinde. Genel marka metni takibi açık | Görünür adlar ve dil sözleşmesi, sabit teknik kimlikler |
 | UI-SETTINGS | Onaylandı, AUTH01 ayar bağlaması ve UI-NAMING tabanı | Dört kategori, geri dönüş/odak ve kalıcı ayarların korunması |
 | UI-DISCLOSURE | Onaylandı, UI-SETTINGS ve gerçek izin bağlamaları | Erişilebilir ayrıntılar, bağımsız kapalı izinler, geri çekme |
-| ANA03 ve ANA05 | Şema, gizlilik ve rıza taslağı hazır. [Teknik taslak](TODAY-ANALYTICS-DESIGN.md) | Sürüm, allowlist, tekilleştirme, veri ayrımı, izin ve silme kabulü |
+| ANA03 ve ANA05 | Şema, gizlilik ve rıza taslağı hazır. Sentetik sözleşme 12/12. [Teknik taslak](TODAY-ANALYTICS-DESIGN.md) | Sürüm, allowlist, tekilleştirme, veri ayrımı, izin ve silme kabulü |
 | ANA01 ve ANA02 | Onaylı kapsam, ANA03/05 ve Beta kimlik tasarımına bağlı | Kullanım/aktif süre hesapları, izinli ve minimizasyonlu kimlik |
 | ANA04 | Onaylı prototip, korunmuş veri kaynağı ve sunucu yetkisine bağlı | Staging/canlı ayrımı, yetki reddi, filtre/raporlama, görsel kabul |
 

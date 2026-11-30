@@ -4,7 +4,9 @@
 
 ## Olay sözleşmesi v1
 
-Sunucu, izinli olay adı ve sürümü için kesin alan listesi doğrular. Bilinmeyen ad, alan, tür, boyut ve süre aralığı reddedilir. Gövde URL, sorgu dizesi, metin veya serbest biçimli metadata içermez. Tarayıcının verdiği kimlik veya rol yetkili sayılmaz. Sürüm uygulama yapım etiketi, platform sınırlı enum olarak gönderilir. Yüksek entropili tarayıcı/cihaz özellikleri ve ham kullanıcı ajanı toplanmaz.
+[Makinece doğrulanabilir v1 şeması](../contracts/analytics/events-v1.schema.json). Şema, gönderme yetkisi vermez. Sunucudaki rıza ve kimlik kontrolleri ayrı kapıdır.
+
+Genel ve toplu olaylar ayrı alan kümeleridir. Sunucu, izinli olay adı ve sürümü için kesin alan listesi doğrular. Bilinmeyen ad, alan, tür, boyut ve süre aralığı reddedilir. Gövde URL, sorgu dizesi, metin veya serbest biçimli metadata içermez. Tarayıcının verdiği kimlik veya rol yetkili sayılmaz. Sürüm uygulama yapım etiketi, platform sınırlı enum olarak gönderilir. Yüksek entropili tarayıcı/cihaz özellikleri ve ham kullanıcı ajanı toplanmaz.
 
 | Akış | İzinli olaylar | İzinli ek alan ve sınır |
 | --- | --- | --- |
@@ -19,7 +21,7 @@ Genel kullanıcı etkinliği ile kimliksiz modül toplamları ayrı işlem yolla
 
 ## Sayım ve tekrar koruması
 
-Bir mantıksal eylem bir kez sayılır. Yeniden gönderimde aynı olay kimliği kullanılır ve ortamla birlikte benzersiz kayıt sınırı uygulanır. Kullanıcı kimliği olmayan toplularda tekilleştirme anahtarının saklama süresi sınırlıdır. Başarısız kayıt, reddedilen istek, şema hatası ve render tekrarları olay üretmez. Oturum açılışı ön plan geçişini tekrar saymaz. Uygulama açılışı gerçek açılış, görüntüleme başarılı rota sunumu, tekil görüntüleme rapor dönemi içindeki onaylı kimlik ve rota çiftidir. Aktif aralık görünür ve etkin durumda birikir, arka plan veya boşta kalma ile kapanır. Radio yalnız gerçek oynatma sırasında birikir ve uygulama etkin süresinden ayrı raporlanır.
+Bir mantıksal eylem bir kez sayılır. Yeniden gönderimde aynı olay kimliği kullanılır ve ortamla birlikte benzersiz kayıt sınırı uygulanır. Kullanıcı kimliği olmayan toplularda tekilleştirme anahtarının saklama süresi sınırlıdır. Başarısız kayıt, reddedilen istek, şema hatası ve render tekrarları olay üretmez. Oturum açılışı ön plan geçişini tekrar saymaz. Uygulama açılışı gerçek açılış, görüntüleme başarılı rota sunumu, tekil görüntüleme rapor dönemi içinde genel görüntüleme olayı olan izinli Beta kullanıcılarının sayısıdır. Kimliğe bağlı genel olay modül adı taşımaz. Aktif aralık görünür ve etkin durumda birikir, arka plan veya boşta kalma ile kapanır. Radio yalnız gerçek oynatma sırasında birikir ve uygulama etkin süresinden ayrı raporlanır.
 
 DAU/WAU/MAU, dönem içinde ölçüme izin vermiş doğrulanmış kullanıcıların tekilleştirilmiş sayısıdır. Oturum sürelerinde toplam ve oturum başına ortalama raporlanır. Tekrar kullanım için ilk ziyaret dönemine göre kohort oluşturulur ve sonraki dönemde dönen izinli kimlik oranı hesaplanır. Zaman dilimi ve dönem sınırları raporda görünür. Kullanıcıya ait yerel istatistikler aynı tanımları cihazda uygulayabilir ve analitik paylaşımı gerektirmez.
 
@@ -41,6 +43,8 @@ Analitik paylaşımı başlangıçta kapalı. Ayrı rıza etkinleşmeden veri to
 **Aydınlatma taslağı.** Kullanım analitiği isteğe bağlıdır. Açarsan uygulamanın kullanım sıklığı, süreleri ve izinli etkileşim sayıları Beta’yı değerlendirmek için işlenir. Notlar, sağlık veya konum verisi, AI konuşmaları ve kişisel içerik paylaşılmaz. İzinini Güvenlik ve Gizlilik ekranından geri alabilir, veri işlemeni ve silme seçeneklerini burada görebilirsin. Veri sorumlusu, iletişim kanalı, alıcılar, saklama süreleri, haklar ve varsa sınır ötesi aktarım ayrı metinde tamamlanır.
 
 **Rıza taslağı.** İsteğe bağlı kullanım analitiği paylaşımını açmayı kabul ediyorum. Ayarlar’dan dilediğim zaman kapatabilirim. Rıza vermek temel uygulamayı kullanmak için gerekli değildir. Metin hukuk incelemesinden geçmeden kesin uygunluk beyanı verilmez.
+
+Önerilen Beta başlangıç değerleri ham izinli olay ve tekrar anahtarı için 30 gün, kimliksiz dönem raporları için 90 gündür. Kimlik eşlemesi Beta üyeliği ve rıza süresinde tutulur. Güvenlik kayıtlarının süresi erişim sağlayıcısından ayrı doğrulanır. Süreler ve silme işlemleri devreye almadan önce ürün ve hukuk açısından gözden geçirilir.
 
 ## Kabul
 
