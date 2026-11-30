@@ -21,6 +21,8 @@ Ortak tasarım modern, minimalist ve iOS esintilidir. Yuvarlatılmış kartlar, 
 
 ## ANA01–ANA05 · Yönetim ve analitik
 
+[Olay sözleşmesi ve gizlilik teknik taslağı](TODAY-ANALYTICS-DESIGN.md).
+
 | Görev | Çıktı ve kapsam |
 | --- | --- |
 | ANA01 | Açılış, toplam ve tekil görüntüleme, DAU/WAU/MAU, oturum, toplam/ortalama aktif süre, tekrar kullanım, modül süresi. Ön plan ile arka planı ayır. Radio dinlemesini bağımsız metrik tut. Olay tekrarını tekilleştir. |
@@ -34,3 +36,9 @@ Başarılı ve rızaya uygun işlemler izinli şemaya girer. Analitik akışına
 ## Kabul ve yayın
 
 Bağımlılığı çözülen onaylı işte geliştirme, test, CI hata analizi, düzeltme ve teknik doğrulama bağımsız yürütülür. Mevcut görev dalı ve PR yeniden kullanılır. Fiziksel kabul, yeni maliyet veya güvenlik yetkisi, kapsam değişikliği, kritik engel, main merge, Staging onayı ve canlı yayın ayrı kullanıcı müdahalesi gerektirir. İlerleme önemli kilometre taşlarında tamamlanan iş, test, açık risk ve sıradaki iş ile kaydedilir.
+
+## Ayarlar uygulama notu
+
+Takvimden açılan mevcut Ayarlar ve İstatistik girişleri korunur. Yeni kategori ekranlarının gezinme durumu ile tarayıcı geri/ileri davranışı aynı yönlendiriciye bağlanır. Eski tema, yedek, güvenlik ve öneri kontrolleri taşınırken aynı DOM kimlikleri ve bağlayıcılar kullanılır. İstatistik kademeli geliştirilir. Önce mevcut cihaz içi log/grafik görünümü korunur, yeni süre ve modül ölçümü hazır olduğunda ayrı veri sözleşmesiyle eklenir.
+
+Kişisel Öneri görünümünde seçim ve rıza ayrı durumlar olarak ele alınır. Kapsam seçim kutusu tek başına veri okuma yetkisi vermez. Testler, açılmamış kapsamların veri sağlayıcılarını çağırmadığını, geri çekmenin bekleyen erişim ve önizlemeyi iptal ettiğini, seçimlerin Analytics rızasına dokunmadığını doğrulamalı. Kurulum ve kurtarma gibi güvenlik metinlerinin gerekli bilgileri işlem öncesinde erişilebilir olmalı.
