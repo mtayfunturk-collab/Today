@@ -88,6 +88,12 @@ async function offerUpdate(page, request) {
   )).toBe(true);
 }
 
+async function selectCoreHealthScopes(page) {
+  for (const field of ["daily-choice", "color", "sleep", "energy", "activity", "hydration"]) {
+    await page.locator(`[data-ai-context-class="${field}"]`).check();
+  }
+}
+
 test("Core choice, color and note survive a real browser reload", async ({ page, context }) => {
   const errors = [];
   const outbound = [];
@@ -134,6 +140,8 @@ test("Health water persists in real IndexedDB and leaves Core records unchanged"
 test("AI observation windows use explicit consent and show sparse daily coverage", async ({ page }) => {
   await open(page); await saveCore(page);
   await page.evaluate(() => window.TodayRouter.navigate("settingsSuggestions", { moveFocus: false }));
+
+  await selectCoreHealthScopes(page);
   await expect(page.locator("#aiWindowDays")).toBeVisible();
   for (const days of [1, 7, 30, 90]) {
     await page.locator("#aiWindowDays").selectOption(String(days));
@@ -332,6 +340,8 @@ test("Consented wearable AI uses temporary steps and clears results when Health 
   await expect(page.locator('#wearableReadResults')).toContainText('1234 adım');
   const before = await page.evaluate(() => Object.fromEntries(Object.keys(localStorage).sort().map(key => [key, localStorage.getItem(key)])));
   await page.evaluate(() => window.TodayRouter.navigate('settingsSuggestions', { moveFocus: false }));
+
+  await selectCoreHealthScopes(page);
   const scope = page.locator('[data-ai-context-class="wearable-steps"]');
   await expect(scope).not.toBeChecked(); await scope.check();
   await page.locator('#aiWindowDays').selectOption('1');
@@ -393,6 +403,7 @@ test('Synthetic notification bridge archives a consented observation, opens afte
   await expect(page.locator('#notificationStatus')).toContainText('Tercihler kaydedildi');
   expect(await page.evaluate(() => window.__permissionRequests)).toBe(1);
   await page.evaluate(() => window.TodayRouter.navigate('settingsSuggestions'));
+  await selectCoreHealthScopes(page);
   await page.locator('#aiWindowDays').selectOption('1');
   await page.locator('#aiConsentConfirm').check();
   await page.locator('#btnAiWindowObserve').click();

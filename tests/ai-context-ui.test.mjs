@@ -170,6 +170,12 @@ const settle = async () => {
   await new Promise(resolve => setTimeout(resolve, 0));
 };
 
+const selectCoreHealthScopes = () => {
+  for (const field of ["daily-choice", "color", "sleep", "energy", "activity", "hydration"]) {
+    document.querySelector(`[data-ai-context-class="${field}"]`).checked = true;
+  }
+};
+
 const buildMatchingAnalysis = async () => {
   observedSleepMinutes = 330;
   observedEnergy = "balanced";
@@ -197,14 +203,14 @@ await test("Ayarlar içinde erişilebilir AI bağlam yüzeyi bulunur", () => {
   assert.equal(document.querySelector("#aiPatternFeedbackControls").hidden, true);
 });
 
-await test("Varsayılan kapsam veri-minimum Core ve temel Health seçimidir", () => {
+await test("Tüm modül izinleri varsayılan kapalıdır", () => {
   assert.equal(
     document.querySelectorAll('[data-ai-context-source="core"]:checked').length,
-    2
+    0
   );
   assert.equal(
     document.querySelectorAll('[data-ai-context-source="health"]:checked').length,
-    4
+    0
   );
   assert.equal(
     document.querySelectorAll('[data-ai-context-source="sky"]:checked').length,
@@ -226,9 +232,16 @@ await test("Açık istek onayı olmadan kaynak veya Engine çağrılmaz", async 
   assert.equal(observed.length, 0);
   assert.match(document.querySelector("#aiContextStatus").textContent, /kullanımını onayla/);
   assert.equal(document.querySelector("#aiContextPreview").hidden, true);
+  document.querySelector("#aiConsentConfirm").checked = true;
+  document.querySelector("#btnAiContextPreview").click();
+  await settle();
+  assert.equal(observed.length, 0);
+  assert.match(document.querySelector("#aiContextStatus").textContent, /En az bir bilgi türü seç/);
+  document.querySelector("#aiConsentConfirm").checked = false;
 });
 
 await test("Onay, cihaz-içi ve tek istekli politika ile kaynaklara iletilir", async () => {
+  selectCoreHealthScopes();
   document.querySelector("#aiConsentConfirm").checked = true;
   document.querySelector("#btnAiContextPreview").click();
   await settle();
@@ -676,7 +689,7 @@ await test("Runtime dosyaları doğru sırayla yüklenir ve çevrimdışı kabu�
   await Promise.all(shellFiles.map(file =>
     access(new URL(`../${file.slice(2)}`, import.meta.url))
   ));
-  assert.match(swSource, /today-v2-foundation-118/);
+  assert.match(swSource, /today-v2-foundation-119/);
 });
 
 const watchInput = document.querySelector('[data-ai-context-class="wearable-steps"]');
@@ -730,6 +743,24 @@ await test("Kaynak adaptörü kayıt sınırı uyarısı gözlemde görünür ka
   document.querySelector('#btnAiWindowObserve').click(); await settle();
   assert.match(document.querySelector('#aiWindowOutput').textContent, /bütün kayıtların eksiksiz özeti olmayabilir/);
   includeSourceWarning = false;
+});
+await test("İzin geri alınınca bekleyen toplama iptal olur ve sonuç geri gelmez", async () => {
+  selectCoreHealthScopes();
+  holdNextRequest = true;
+  document.querySelector("#aiConsentConfirm").checked = true;
+  document.querySelector("#btnAiContextPreview").click();
+  await settle();
+  const { signal } = observed.at(-1);
+  assert.equal(signal.aborted, false);
+  assert.match(document.querySelector("[data-ai-permission-count]").textContent, /: 6$/);
+  document.querySelector("[data-ai-revoke]").click();
+  assert.equal(signal.aborted, true);
+  releaseHeldRequest();
+  await settle();
+  assert.equal(document.querySelectorAll("[data-ai-context-class]:checked").length, 0);
+  assert.equal(document.querySelector("#aiConsentConfirm").checked, false);
+  assert.equal(ui.getStatus().hasRequestScopedContext, false);
+  assert.match(document.querySelector("[data-ai-permission-count]").textContent, /: 0$/);
 });
 const failures = results.filter(result => !result.success);
 failures.forEach(result => {

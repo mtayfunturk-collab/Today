@@ -3056,20 +3056,22 @@ body[data-route^="settings"]:not([data-route="settings"]) .settingsQuickNav { ma
               aria-labelledby="aiContextTitle"
             >
               <h3 id="aiContextTitle">Kişisel öneri</h3>
-              <p class="aiContextPurpose">
-                Amaç: <span id="aiConsentPurpose">—</span>. Hangi bilgilerin
-                kullanılacağını sen seçersin; seçimlerin kaydedilmez.
-              </p>
+              <p class="aiContextPurpose">Öneriler için paylaşmak istediğin bilgileri seç.</p>
+              <details class="aiAnalysisDetails">
+                <summary>Verilerim nasıl kullanılıyor?</summary>
+                <p>Amaç <span id="aiConsentPurpose">—</span>. Seçilen bilgiler yalnız bu işlem için cihazda okunur. Seçimlerin kaydedilmez ve dilediğinde izinleri geri alabilirsin.</p>
+              </details>
+              <p data-ai-permission-count role="status">Bu işlem için onaylanan bilgi türü: 0</p>
 
               <div class="aiContextScopes">
                 <fieldset class="aiContextScopeGroup">
-                  <legend>Günlük kayıtlar</legend>
+                  <legend><span aria-hidden="true">◇</span> Core</legend>
+                  <p>Günlük seçim, renk ve isteğe bağlı not.</p>
                   <label class="aiContextScope">
                     <input
                       type="checkbox"
                       data-ai-context-source="core"
                       data-ai-context-class="daily-choice"
-                      checked
                     />
                     Günlük seçim
                   </label>
@@ -3078,7 +3080,6 @@ body[data-route^="settings"]:not([data-route="settings"]) .settingsQuickNav { ma
                       type="checkbox"
                       data-ai-context-source="core"
                       data-ai-context-class="color"
-                      checked
                     />
                     Günlük renk
                   </label>
@@ -3093,13 +3094,13 @@ body[data-route^="settings"]:not([data-route="settings"]) .settingsQuickNav { ma
                 </fieldset>
 
                 <fieldset class="aiContextScopeGroup">
-                  <legend>Sağlık kayıtları</legend>
+                  <legend><span aria-hidden="true">♡</span> Health</legend>
+                  <p>Seçtiğin sağlık kayıtlarından özet.</p>
                   <label class="aiContextScope">
                     <input
                       type="checkbox"
                       data-ai-context-source="health"
                       data-ai-context-class="sleep"
-                      checked
                     />
                     Uyku
                   </label>
@@ -3108,7 +3109,6 @@ body[data-route^="settings"]:not([data-route="settings"]) .settingsQuickNav { ma
                       type="checkbox"
                       data-ai-context-source="health"
                       data-ai-context-class="energy"
-                      checked
                     />
                     Enerji
                   </label>
@@ -3117,7 +3117,6 @@ body[data-route^="settings"]:not([data-route="settings"]) .settingsQuickNav { ma
                       type="checkbox"
                       data-ai-context-source="health"
                       data-ai-context-class="activity"
-                      checked
                     />
                     Aktivite
                   </label>
@@ -3126,7 +3125,6 @@ body[data-route^="settings"]:not([data-route="settings"]) .settingsQuickNav { ma
                       type="checkbox"
                       data-ai-context-source="health"
                       data-ai-context-class="hydration"
-                      checked
                     />
                     Su kayıtları
                   </label>
@@ -3161,7 +3159,7 @@ body[data-route^="settings"]:not([data-route="settings"]) .settingsQuickNav { ma
                 </fieldset>
 
                 <fieldset class="aiContextScopeGroup">
-                  <legend>Sky (sembolik)</legend>
+                  <legend><span aria-hidden="true">✧</span> Sky</legend>
                   <label class="aiContextScope">
                     <input
                       type="checkbox"
@@ -3191,6 +3189,7 @@ body[data-route^="settings"]:not([data-route="settings"]) .settingsQuickNav { ma
                 <button class="ghost" id="btnAiContextClear" type="button">
                   Temizle
                 </button>
+                <button class="ghost" type="button" data-ai-revoke>İzinleri geri al</button>
               </div>
 
               <div

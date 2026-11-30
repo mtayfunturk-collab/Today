@@ -9,6 +9,12 @@ async function measure(page,selector,name,issues){
  await page.evaluate(()=>{document.documentElement.style.fontSize='100%';document.documentElement.dataset.theme='dark';});
 }
 async function core(page){return page.evaluate(()=>JSON.stringify(JSON.parse(localStorage.getItem('today_store_v2')).days));}
+async function selectCoreHealthScopes(page) {
+  for (const field of ["daily-choice", "color", "sleep", "energy", "activity", "hydration"]) {
+    await page.locator(`[data-ai-context-class="${field}"]`).check();
+  }
+}
+
 test.describe('Isolated Radio layout',()=>{
  test.use({serviceWorkers:'block'});
  test('Radio catalog playback and shared mini-player remain usable with narrow large text layouts',async({page,context},info)=>{
@@ -32,6 +38,7 @@ test('AI consent preview real explanation and edit controls fit narrow large tex
  await open(page);await page.evaluate(()=>{TodayRouter.navigate('health');TodayHealthHub.showSection('wellness');TodayHealthHub.showWellnessSection('energy');});
  await page.getByRole('button',{name:'Düşük',exact:true}).click();await page.getByRole('button',{name:'Fazla',exact:true}).click();await page.getByRole('button',{name:'Normal',exact:true}).click();await page.locator('.energySave').click();
  const before=await core(page);await page.evaluate(()=>TodayRouter.navigate('settingsSuggestions'));await expect(page.locator('#aiContextPanel')).toBeVisible();await expect(page.locator('#aiConsentConfirm')).not.toBeChecked();await measure(page,'#aiContextPanel','ai-consent',issues);
+ await selectCoreHealthScopes(page);
  await page.locator('#aiConsentConfirm').check();await page.locator('#btnAiContextPreview').click();await expect(page.locator('#aiContextPreview')).toBeVisible();await measure(page,'#aiContextPanel','ai-preview',issues);
  await page.locator('#btnAiAnalysis').click();await expect(page.locator('#aiAnalysisOutput')).toBeVisible();await measure(page,'#aiContextPanel','ai-explanation',issues);await page.locator('#btnAiEdit').click();await expect(page.locator('#aiEditPanel')).toBeVisible();await measure(page,'#aiContextPanel','ai-edit',issues);await page.locator('#btnAiEditCancel').click();
  await page.locator('#aiWindowDays').selectOption('1');await page.locator('#aiConsentConfirm').check();await page.locator('#btnAiWindowObserve').click();await expect(page.locator('#aiWindowOutput')).not.toHaveText('');await measure(page,'#aiContextPanel','ai-daily',issues);await page.screenshot({path:info.outputPath('ai.png'),fullPage:true});

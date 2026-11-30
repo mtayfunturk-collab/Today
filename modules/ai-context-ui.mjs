@@ -104,6 +104,11 @@ function selectedClasses(root, source) {
   )].map(input => input.dataset.aiContextClass);
 }
 
+function showPermissionCount(root, count = 0) {
+  const output = root.querySelector("[data-ai-permission-count]");
+  if (output) output.textContent = `Bu işlem için onaylanan bilgi türü: ${count}`;
+}
+
 function wearableSelected(root) {
   return selectedClasses(root, "health").some(dataClass => WEARABLE_CLASSES.includes(dataClass));
 }
@@ -281,10 +286,20 @@ function clearAnalysis(root) {
   if (output) output.hidden = true;
 }
 
+let activeCollection;
+function beginCollection() {
+  activeCollection?.abort();
+  activeCollection = new AbortController();
+  return activeCollection.signal;
+}
+
 function clearPreview(root, options = {}) {
   wearableContextUsed = false;
   root.querySelector("#aiWindowOutput")?.replaceChildren();
   if (options.invalidate !== false) {
+    showPermissionCount(root);
+    activeCollection?.abort();
+    activeCollection = undefined;
     requestEpoch += 1;
   }
   currentContext = null;
@@ -976,7 +991,9 @@ async function handlePreview(root) {
     return;
   }
 
+  showPermissionCount(root, root.querySelectorAll("[data-ai-context-class]:checked").length);
   const requestId = consent.consentId.replace("consent:", "request:");
+  const signal = beginCollection();
   const activeRequestEpoch = requestEpoch + 1;
   requestEpoch = activeRequestEpoch;
   clearPreview(root, { keepStatus: true, invalidate: false });
@@ -990,7 +1007,7 @@ async function handlePreview(root) {
       purpose: PURPOSE,
       requestedAt,
       window: contextWindowFor(root, new Date(requestedAt)),
-      consent
+      consent, signal
     });
 
     if (activeRequestEpoch !== requestEpoch) {
@@ -1130,6 +1147,12 @@ function addWindowObservationControls(root) {
     if (button.disabled) return;
     const requestedAt = new Date().toISOString();
     const consent = createConsent(root, requestedAt);
+    if (!Object.values(consent.permissions).some(entry => entry.allowed)) {
+      output.textContent = "En az bir bilgi türü seç.";
+      return;
+    }
+    showPermissionCount(root, root.querySelectorAll("[data-ai-context-class]:checked").length);
+    const signal = beginCollection();
     const epoch = ++requestEpoch;
     clearPreview(root, { keepStatus: true, invalidate: false });
     wearableContextUsed = wearableSelected(root);
@@ -1137,7 +1160,7 @@ function addWindowObservationControls(root) {
     try {
       const built = await buildContextPreview({
         requestId: consent.consentId.replace("consent:", "request:"), purpose: PURPOSE,
-        requestedAt, window: contextWindowFor(root, new Date(requestedAt), Number(select.value)), consent
+        requestedAt, window: contextWindowFor(root, new Date(requestedAt), Number(select.value)), consent, signal
       });
       if (epoch !== requestEpoch) return;
       const result = built.success ? observeMultiWindow({ context: built.context, requestedAt }) : null;
@@ -1204,6 +1227,12 @@ export function initAIContextUI(documentRef = document) {
       clearPreview(root);
     }
   );
+  root.querySelector("[data-ai-revoke]")?.addEventListener("click", () => {
+    root.querySelectorAll("[data-ai-context-class], [data-ai-context-free-text], #aiConsentConfirm")
+      .forEach(input => { input.checked = false; });
+    clearPreview(root);
+    setStatus(root, "İzinler geri alındı ve önizleme temizlendi.", "idle");
+  });
   root.querySelector("#btnAiAnalysis")?.addEventListener(
     "click",
     () => handleAnalysis(root)
