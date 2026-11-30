@@ -11,7 +11,7 @@ P0 veri bütünlüğü, P1 güncel ürün kabulü, P2 bağımsız geliştirme/ta
 | Kimlik / öncelik | Kapsam ve durum | Bağımlılık / kabul kriteri | Yetki, PR ve yayın |
 |---|---|---|---|
 | GOV-01 / P1 | Ana görev ve yayın uzlaştırması, belge teslimi | Açık PR başları yayın geçmişiyle eşleşir; mevcut kayıtlar korunur; belge farkı incelenir | 26 Kasım kontrollü otonomi protokolü, dal `task/today-master-inventory`, [taslak #49](https://github.com/mtayfunturk-collab/Today/pull/49), yayın bekliyor |
-| STG-01 / P1 | Dağıtım sonrası Staging doğrulaması | API ile yeni adres, Access kontrolleri, paket ile yayımlanan aday ve Worker eşleşmesi | [Taslak #52](https://github.com/mtayfunturk-collab/Today/pull/52); servis erişimi, main merge ve Staging dağıtımı ürün sahibi onayına bağlı |
+| STG-01 / P1 | Dağıtım sonrası Staging doğrulaması | API ile yeni adres, Access kontrolleri, paket ile yayımlanan aday ve Worker eşleşmesi | [#52](https://github.com/mtayfunturk-collab/Today/pull/52) ve [#56](https://github.com/mtayfunturk-collab/Today/pull/56) main’e alındı. [Worker 116 doğrulaması](https://github.com/mtayfunturk-collab/Today/actions/runs/46399680649) geçti. Sonraki çalışmalarda ayrı ortam onayı geçerli |
 | CORE-01 / P1 | Core, Health, Sky, Alanlarım ve ortak gezinme canlıda | Günlük kayıt, not, sağlık kayıtları ve Sky akışları korunur; bütün yüzeylerin fiziksel regresyonu ACC-01 | Mevcut kapsam; [#1](https://github.com/mtayfunturk-collab/Today/pull/1), [#42](https://github.com/mtayfunturk-collab/Today/pull/42), 4061839 |
 | RAD-01 / P1 | İzinli arama, oynatma ve ortak mini oynatıcı canlıda | Tek ses, ayrı dış yayın izni; iPhone Safari/PWA mini oynatıcı kabulü kayıtlı | Mevcut kapsam; [#2](https://github.com/mtayfunturk-collab/Today/pull/2), [#45](https://github.com/mtayfunturk-collab/Today/pull/45) |
 | AI-019.1 / P2 | İzinli cihaz içi kurallar ve 1/7/30/90 günlük gözlemler canlıda | Dayanak, belirsizlik ve açık onay; sağlayıcı ve yeni dış aktarım yok | Mevcut kapsam; [AI Engine](../Today-AI-Engine/README.md), 4061839 |
@@ -36,9 +36,13 @@ P0 veri bütünlüğü, P1 güncel ürün kabulü, P2 bağımsız geliştirme/ta
 | NUT-021 / P3 | Pazar doğrulaması için başlangıç kanıtı yok | Pilot çıktısı, tekrar kullanım ve değer, devam/daralt/değiştir kararı | [Faz 6](03_PHASES.md) planı |
 | NUT-022 / P3 | Mağaza dağıtımı için başlangıç kanıtı yok | Pilot/pazar kararı, imza, veri taşıma, kapalı test ve mağaza beyanları | [Faz 7](03_PHASES.md) planı, gönderim ayrı onay |
 
+### 30 Kasım — Ürün aşaması
+
+Faz 3’ün fiziksel kapanış koşulları sürerken Faz 4 ürün iyileştirmeleri aday dallarında ilerliyor. Canlı ürün Today 2.23.3 / `4061839`. Worker 116 Staging teknik kabulü tamamlandı. iPhone 15 çevrimdışı Safari ve Ana Ekran PWA kabulü önceki adayda kaydedildi. Kurtarma, otomatik kilit ve kalan cihaz ölçütleri açık. Faz 5 kontrollü pilotu için başlangıç onayı ve kullanıcı kanıtı yok. Üretim geri yükleme kapalı. [Faz kapıları](03_PHASES.md).
+
 ### 30 Kasım — Birleşik ürün talimatı
 
-[Onaylı kapsam ve tasarım](TODAY-UNIFIED-PRODUCT.md). Worker 115 Staging doğrulaması tamamlandı. AUTH01 kurtarma düzeltmesi [PR #50](https://github.com/mtayfunturk-collab/Today/pull/50) üzerinde. Worker 116 CI 4/4 geçti. [Staging ortam onayı](https://github.com/mtayfunturk-collab/Today/actions/runs/46389773837) bekleniyor. Diğer onaylı görevler ve yayın kapıları geçerlidir.
+[Onaylı kapsam ve tasarım](TODAY-UNIFIED-PRODUCT.md). Worker 115 Staging doğrulaması tamamlandı. AUTH01 kurtarma düzeltmesi [PR #50](https://github.com/mtayfunturk-collab/Today/pull/50) üzerinde. Worker 116 CI 4/4 geçti. [Salt okunur Staging doğrulaması](https://github.com/mtayfunturk-collab/Today/actions/runs/46399680649) iki origin’de onaylı dosyaları doğruladı. iPhone 15 kurtarma ve zamanlayıcı kabulü açık. Diğer onaylı görevler ve yayın kapıları geçerlidir.
 
 | Görev | Sıra ve durum | Kabul |
 | --- | --- | --- |
