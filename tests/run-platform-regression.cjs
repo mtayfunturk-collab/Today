@@ -202,6 +202,11 @@ const TEST_GROUPS = Object.freeze([
     count: 38
   },
   {
+    file: "tests/synthetic-session-usage.test.cjs",
+    nodeTest: true,
+    count: 6
+  },
+  {
     file:
       "tests/automation-contract.test.cjs",
     count: 8
@@ -219,7 +224,7 @@ const failures = [];
 TEST_GROUPS.forEach(group => {
   const result = spawnSync(
     process.execPath,
-    [group.file],
+    group.nodeTest ? ["--test", "--test-reporter=tap", group.file] : [group.file],
     {
       cwd: ROOT,
       env: {
@@ -243,12 +248,15 @@ TEST_GROUPS.forEach(group => {
   );
   process.stdout.write(output);
 
+  const countMatches = group.nodeTest
+    ? output.split(/\r?\n/).includes(`# pass ${group.count}`) &&
+      output.split(/\r?\n/).includes(`# tests ${group.count}`)
+    : output.includes(`${group.count}/${group.count}`);
+
   if (
     result.error ||
     result.status !== 0 ||
-    !output.includes(
-      `${group.count}/${group.count}`
-    )
+    !countMatches
   ) {
     failures.push({
       file: group.file,
