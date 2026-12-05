@@ -80,6 +80,14 @@ Aşağıdaki eşikler pilot başlamadan gözden geçirilecek karar yardımcılar
 
 Ölçüm için gizli telemetri eklenmez. İlk pilot, katılımcının gönüllü paylaştığı kullanım özeti ve görüşmeleriyle yürütülebilir; not/sağlık/doğum ham verisi istenmez. Otomatik analitik gerekirse amaç, alan, alıcı, saklama ve çıkış yolu önceden açıklanır, açık onay alınır. Kullanıcılarla iletişime geçmek bu yol haritasıyla yetkilendirilmiş sayılmaz.
 
+## Güvenlik yol haritası
+
+| Aşama | Kapsam | Kapı |
+|---|---|---|
+| AUTH01 | İsteğe bağlı cihaz içi PIN/parola kilidi, çevrimdışı açma, otomatik/manuel kilit ve desteklenen platform doğrulaması | [Kalıcı ilk dilim](TODAY-AUTH01-DESIGN.md) taslak #50’de. Fiziksel cihaz ve yayın kabulü açık. AUTH01-BIO taslağı #50’de; fiziksel biyometri kabulü açık. |
+| AUTH02 | Şifreli yerel kayıt, güvenli anahtar yönetimi, unutma/kurtarma, v5 yedek uyumu ve kayıpsız geçiş | AUTH01 oturum modeli ve T90-08 veri güveni kabulü. Ayrı ürün/veri onayı gerekir. |
+| AUTH03 | İsteğe bağlı hesap ve passkey, hesap olmadan çevrimdışı kullanım, Today Connect ve ileride cihazlar arası senkronizasyon | AUTH01, AUTH02 anahtar/kurtarma kararları ve Connect veri sınırı. Kullanıcının açık onayı olmadan harici kişisel veri aktarımı yok. |
+
 ## Gizlilik, veri kaybı ve yayımlama sınırları
 
 - Tarayıcı verisini temizleme, özel gezinme, cihaz kaybı ve işletim sistemi depolama tahliyesi yerel veriyi kaybettirebilir. PWA kurulumu veya Service Worker cache'i veri yedeği değildir; farklı origin/cihaza otomatik taşınma varsayılmaz.

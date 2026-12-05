@@ -77,6 +77,50 @@ Faz 3’ün fiziksel kapanış koşulları sürerken Faz 4 ürün iyileştirmele
 - **Kalan kabul:** Windows 10'da URL, tarayıcı/sürüm ve açılış sonucu; indirilen sentetik v5 dosyasının yeniden açılması ve bütünlük kontrolü. iPhone Safari ve kurulu PWA'da aynı iki dosya işlemi ayrı kaydedilmeli. Yalnız sonuç veya sınırlı tanı kodu kaydedilir; parola, dosya ve kişisel veri paylaşılmaz. Eski iPhone güncelleme sorunu yeniden üretilmedikçe tarihsel kalır.
 - **25 Kasım tarihli sonraki adım:** AUTH01 tasarım ve kabul ölçütlerini belgele. Bu adımın güncel durumu ana envanterde yer alır.
 
+### Yürütme kaydı — AUTH01 fiziksel kabulü ve AUTH01-BIO
+
+- **Ürün sahibi kabulü:** Fiziksel iPhone’da Ana Ekrana kurulu Today AI Beta’da PIN ile giriş ve parola ile giriş geçti. Test commit’i ve iPhone modeli bildirilmedi. [Fiziksel kabul listesi](TODAY-AUTH01-DEVICE-ACCEPTANCE.md).
+- #50 taslağında v1 doğrulayıcı, ana uygulama ve doğrudan yedek girişinde kilit, atomik kurtarma ve Anında/1/5/15/30 dakika seçenekleri bulunur. Varsayılan 5 dakikadır.
+- 26 Kasım, iPhone 15: aynı Ana Ekran simgesinde Wi‑Fi kapalı iki çevrimdışı açılışta kilit ekranı ve sentetik Core notu göründü (2/2). Safari’de Access girişinden sonraki çevrimdışı ekran kontrolü ayrıca olumlu bildirildi.
+- 30 Kasım, Worker 116: ürün sahibi kayıtlı kurtarma koduyla yeni PIN oluşturdu, kilidi açtı ve sentetik notun korunduğunu doğruladı. Ana Ekran PWA’da bir dakikalık hareketsizlik kilidinden sonra PIN ile açınca not yeniden göründü. Kullanılmış kodun tekrar reddi, diğer süreler, v5, BFCache ve fiziksel biyometri ayrı kabul bekliyor. [Cihaz bildirimleri](https://github.com/mtayfunturk-collab/Today/pull/50).
+- **AUTH01-BIO / PR #50:** Native iOS Face ID/Touch ID, native Android güçlü parmak izi ve uygun Windows tarayıcısında cihaz bağlı WebAuthn yolu. iPhone ve Android web sürümünde PIN/parola ve kurtarma kullanılır. v5 arşiv kapsamı korunur. [Uygulama ve platform sınırları](TODAY-AUTH01-DESIGN.md).
+- **Sıradaki uygun iş:** Erişim korumalı Staging’de iPhone 15 Safari ve PWA kabulünün kalan adımları. Native ve Windows cihaz kabulü ayrı açık maddelerdir. Birleştirme ve canlı yayın ayrı onay gerektirir.
+
+### Yürütme kaydı — Worker 115 ve bağımsız Staging
+
+- Worker 114 CI 3/4. WebKit izinde başlangıç yöneticisi yüklenmediğinde, AUTH01 yetkilendirmesi belge yüklendikten sonra ulaşıyordu. Kullanılamayan Service Worker nesnesine kayıt çağrısı hata ekranını kesiyordu. Worker 115 hata ekranını önce gösterir ve kayıt API'sini çağrılabilirlik açısından denetler. [Worker 114 CI](https://github.com/mtayfunturk-collab/Today/actions/runs/45684649534).
+- Staging ana adresi ve güncel dağıtım adresi oturumsuz sekiz kontrolde Access’e yönlendi. Otomasyonun `main`e alınması ayrı altyapı değişikliğidir ve [taslak #51](https://github.com/mtayfunturk-collab/Today/pull/51) üzerinden onaylanır. Adayın dört CI işi ve Staging ortam onayı gerekir. iPhone fiziksel kabulünün kalan maddeleri açık.
+
+### Yürütme kaydı — AUTH01 sonrası sözlük sırası
+
+- AUTH01 klasik başlangıcı ertelediğinde varsayılan sürüm etiketi sözlük etiketini ezebiliyordu. Varsayılan yazı ilk yer tutucu ile sınırlandı; Worker 113. [PR #50](https://github.com/mtayfunturk-collab/Today/pull/50).
+- Canlıdan ayrı HTTPS adayı için [fiziksel Safari ve PWA kabulü](TODAY-AUTH01-DEVICE-ACCEPTANCE.md) hazır. Fiziksel kabul ve ayrı yayın kararı açık.
+
+### Yürütme kaydı — AUTH01 kalıcı ilk dilim
+
+- **Tamamlanan:** Onaylı IndexedDB v1 cihaz kaydı, çevrimdışı PIN/parola, manuel/otomatik/arka plan kilidi, varsayılan 5 dakika, kalıcı bekleme, parola değiştirme ve atomik tek kullanımlık kurtarma. Ana uygulama ve doğrudan yedek sayfası aynı kilidi kullanır. Eski kişisel kayıt ve v5 biçimi korunur.
+- **Doğrulama:** Birim 12/12, birleşik platform 1543/1543, hedefli Chromium ve WebKit 14/14’er. Native varlık birim 15/15 ve web paketi başarılı. PBKDF2 600.000 bağımsız türetim ve masaüstü ölçümleri [AUTH01 belgesinde](TODAY-AUTH01-DESIGN.md).
+- **PR ve kalanlar:** Aynı [taslak #50](https://github.com/mtayfunturk-collab/Today/pull/50). Fiziksel iPhone Safari ve kurulu PWA, Android/Windows, eski Worker ve BFCache, uygulama değiştirici, v5 fiziksel akış ve cihaz performansı bekliyor. Merge/yayın ayrı ürün sahibi onayı ister. AUTH01-BIO, AUTH02 ve AUTH03 kapsamı korunur.
+
+### Tarihsel yürütme kaydı — AUTH01 oturumluk dilim
+
+- **Tamamlanan:** Ürün girişi ve v5'ten ayrılmış oturumluk PIN/parola denetleyicisi ve arayüz. Manuel kilit, 0/1/5/15/30 dakika, dönüşte kilit, parola değiştirme, artan bekleme ve geç kalan doğrulamanın kilidi açmaması sentetik verilerle sınandı.
+- **Doğrulama:** Birim 7/7. Sistem Chromium 2/2, bunlar gerçek Core/yedek rotası veya fiziksel cihaz kabulü değil. Birleşik platform 1538/1538. Yerel WebKit eksik sistem kütüphaneleri nedeniyle çalıştırılmadı.
+- **Kayıt / sonraki adım:** [Mevcut taslak #50](https://github.com/mtayfunturk-collab/Today/pull/50). Depolama sözleşmesi, kurtarma ve güvenlik sınırı onaylanınca kalıcı profil ve başlangıç entegrasyonu ayrı kabul ile hazırlanır. Biyometri aynı AUTH01'in sonraki dilimidir.
+
+### Yürütme kaydı — AUTH01 fizibilitesi
+
+- **Tamamlanan:** Cihaz içi uygulama kilidi kapsamı teyit edildi. PWA ve Capacitor kaynaklarından entegrasyon noktaları, platform matrisi, unutma/kurtarma, arayüz ve kabul [tasarımda](TODAY-AUTH01-DESIGN.md) belgelendi.
+- **Doğrulama:** Kaynak ve resmi platform belgeleri incelendi. Fiziksel cihaz, kayıt ve çalışma zamanı testi yapılmadı. [Mevcut taslak #50](https://github.com/mtayfunturk-collab/Today/pull/50) kullanıldı.
+- **Bekleyen karar:** İlk uygulama dilimi için ürün sahibi onayı. AUTH02 ve AUTH03 bağımlı yol haritası işleri. Fiziksel ACC-01 ve T90-08 ayrı kabul kayıtlarıyla sürer.
+
+### Yürütme kaydı — AUTH01 (önceki karar taslağı)
+
+- **Tamamlanan dilim:** Yerel ekran kilidi, şifreli veri alanı ve hesap/passkey kararları belgelendi. Cihaz, oturum, parola/kurtarma ve veri kabulü [tasarımda](TODAY-AUTH01-DESIGN.md).
+- **Commit ve takip:** Tasarım commit'i `2eda6dd`, [taslak #50](https://github.com/mtayfunturk-collab/Today/pull/50).
+- **Doğrulama:** Depo kapsamı ve mevcut iş kayıtları tarandı; aynı tasarım için açık PR veya referans ağaçta eşdeğer bir dosya bulunmadı. Belge incelemesi yapıldı; çalışma zamanı değişikliği ve test koşusu yok.
+- **Kalan karar:** Ürün sahibi koruma hedefini seçer. ACC-01 fiziksel kanıt, T90-08 veri güvenliği protokol kararı bekliyor. Bu bağımlılıklardan biri çözülürse ilgili onaylı görev kaldığı yerden ilerler.
+
 ## 24 Kasım 2026 — Yerler yerel kayıt ve v5 tam yedek (T90-261101-PO1-YER03)
 
 Durum: **Yerelde doğrulandı; uzak CI ve fiziksel kabul açık.** Taban Planlar PR #44 / `d0ea037` (PR #43 yedek hazırlığına, o da canlı kaynak `360deae`ye bağımlı); görev dalı `task/t90-261101-po1-yer03-places`. Amaç boş Yerler kartını kullanıcı girişli “Gitmek istiyorum / Gittim” kaydıyla işlevsel yapmak. Hedef `index.html`, Yerler UI/yeni store, v5 şifreli yedek dışa aktarım ve salt okunur önizleme, SW/test/katalog ve görev kaydıdır; tahmini boyut orta. İlk kullanıcı kaydı yeni `today.places.v1` anahtarını oluşturur; mevcut anahtarlar, IndexedDB, şema/migration ve diğer modül kayıtları değişmez. Ad, şehir, isteğe bağlı not/adres/HTTP(S) bağlantı kullanıcı eylemiyle girilir; GPS, otomatik ağ/AI, harita açılışı, bildirim ve üretim restore yoktur. v5 dosya 28 yerel anahtar + Nutrition veritabanını kapsar; v1–v4 eksik Yerler alanını açıkça bildirir. Bozuk/eski veri ve kota reddinde mevcut ham kayıt korunur. Kabul: ekle/düzenle/durum/sil/yeniden açılış, izin istememe, dar ekranda taşmama ve şifreli dosyada Planlar ile Yerler. Store 6/6, yedek portu 23/23, önizleme 48/48, yedek UI 42/42, statik 30/30, SW 38/38, Core katalog 12/12, otomasyon 8/8, tam platform 1531/1531, AI/Radio 336/336, benchmark 16/16 ve sentetik Chromium Yerler+yedek 10/10 PASS. Yerel WebKit bağımlılıkları eksik; uzak CI, fiziksel iPhone Safari/PWA/Windows ve canlı yayın açık. Çok sekmeli eşzamanlı düzenleme son yazan kazanır riski, üretim restore BFCache engeli ve PWA origin verilerinin otomatik taşınmaması açık. PR bağımlılık sırası #43 → #44 → bu dilim; merge/deploy ayrı onay ister. Sonraki bağımsız iş fiziksel kabul ve veri güveni kararları; yeni görünür modül işi ancak mevcut yedek/restore sınırı göz önünde tutularak açılır.
