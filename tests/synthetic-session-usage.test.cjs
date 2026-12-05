@@ -105,3 +105,24 @@ test("revoking consent drops pending totals and stops new observations", () => {
   inFlight();
   assert.deepEqual(f.summary(), { sessions: 1, activeMs: 0 });
 });
+
+test("foreground and background transitions at one clock tick add no time or session", () => {
+  const f = fixture({ permitted: true });
+  f.openSession(first);
+  const before = f.observe(first, foreground);
+  f.advance(5);
+  before();
+
+  const background = { visible: false, active: true };
+  f.observe(first, background)();
+  f.openSession(first);
+  f.observe(first, foreground)();
+  f.observe(first, background)();
+  f.openSession(first);
+  assert.deepEqual(f.summary(), { sessions: 1, activeMs: 5000 });
+
+  const after = f.observe(first, foreground);
+  f.advance(7);
+  after();
+  assert.deepEqual(f.summary(), { sessions: 1, activeMs: 12000 });
+});

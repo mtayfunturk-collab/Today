@@ -204,7 +204,7 @@ const TEST_GROUPS = Object.freeze([
   {
     file: "tests/synthetic-session-usage.test.cjs",
     nodeTest: true,
-    count: 6
+    count: 7
   },
   {
     file:
