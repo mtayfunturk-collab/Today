@@ -101,11 +101,17 @@ test('Existing backup barrier rejects a second Today tab before synthetic recove
   });
   expect(blocked).toEqual({code:'other-client',entered:false});
   await other.close();
-  const solo=await page.evaluate(async()=>{
-    const {browserBarrier}=await import('./modules/backup-export.mjs');
-    return browserBarrier(window)(async()=>42);
-  });
-  expect(solo).toBe(42);
+  // Tab close can resolve before WebKit removes its Service Worker client.
+  // The same production barrier must keep rejecting until the worker sees one client.
+  await expect.poll(() => page.evaluate(async () => {
+    const { browserBarrier } = await import('./modules/backup-export.mjs');
+    try {
+      return await browserBarrier(window)(async () => 42);
+    } catch (error) {
+      if (error.code !== 'other-client') throw error;
+      return error.code;
+    }
+  })).toBe(42);
 });
 
 test('Exclusive backup barrier holds a new Today navigation until work releases it',async({page,context})=>{

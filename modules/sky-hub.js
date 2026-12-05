@@ -784,7 +784,7 @@
       createElement("h1", {
         className: "skyHubTitle",
         id: "skyTitle",
-        text: "Today Sky",
+        text: "Sky",
         attributes: {
           "data-view-title": "",
           tabindex: "-1"
@@ -799,7 +799,7 @@
     const cards = createElement("div", {
       className: "skyHubCards",
       attributes: {
-        "aria-label": "Today Sky alanları"
+        "aria-label": "Sky alanları"
       }
     });
 
@@ -886,7 +886,7 @@
       }),
       createElement("h2", {
         id: "skyPanelTitle",
-        text: "Today Sky",
+        text: "Sky",
         attributes: { tabindex: "-1" }
       }),
       createElement("p", {
@@ -1547,7 +1547,7 @@
       "aria-labelledby",
       "skyTitle"
     );
-    updateNavigationIdentity("Today Sky");
+    updateNavigationIdentity("Sky");
     resetScroll();
 
     if (options.focus !== false) {
