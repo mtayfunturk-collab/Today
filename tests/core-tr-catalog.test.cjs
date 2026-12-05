@@ -136,7 +136,10 @@ const { JSDOM } = require('jsdom');
       if (entry.englishStatus === 'untranslated') assert.equal(entry.en, null);
       else {
         assert.ok(typeof entry.en === 'string' && entry.en.trim(), entry.key);
-        assert.deepEqual([...new Set([...entry.en.matchAll(/\{([A-Za-z]+)\}/g)].map(match => match[1]))].sort(), [...entry.parameters].sort(), entry.key);
+        const occurrences = text => [...text.matchAll(/\{([A-Za-z]+)\}/g)].map(match => match[1]).sort();
+        const english = occurrences(entry.en);
+        assert.deepEqual([...new Set(english)], [...entry.parameters].sort(), entry.key);
+        assert.deepEqual(english, occurrences(entry.tr), entry.key);
       }
     }
     assert.equal(document.documentElement.lang, 'tr');
