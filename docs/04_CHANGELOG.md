@@ -1,3 +1,7 @@
+## 4 Aralık 2026 — ANA01/02 sentetik oturum ve aktif süre
+
+Sahte saatle bellek içinde oturum sayısı, görünür ve aktif süre, çakışan aralıklar ve rızanın verilmesi/geri çekilmesi doğrulandı. Geri çekme bekleyen test toplamlarını bırakır; yeniden izin eski aralıkları canlandırmaz. Altı test platform koşucusuna eklendi. Yerel sonuçlar: hedefli 6/6, platform 1537/1537, AI/Radio 336/336, sentetik benchmark 16/16. Ürün entegrasyonu için oturum ve pasiflik sınırları, Beta kimliği ve izin bağlaması açık. Gerçek veri veya gönderim kuyruğu kullanılmadı.
+
 ## 30 Kasım 2026 — Birleşik ürün talimatı
 
 Onaylanmış ANA01–ANA05, modül isimlendirme, Ayarlar ve izin tasarımları görev envanteri ve yol haritasıyla eşleştirildi. Canlı yayın, kişisel veri ve güvenlik kapıları korundu. [Birleşik talimat](TODAY-UNIFIED-PRODUCT.md).
