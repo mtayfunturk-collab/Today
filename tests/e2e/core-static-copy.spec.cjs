@@ -106,6 +106,11 @@ test('module cards, navigation and rendered module views use the approved names'
   await page.evaluate(() => TodayRouter.navigate('modules'));
   const cards = page.locator('[data-view="modules"] [data-module] strong');
   await expect(cards).toHaveText(['Core', 'Health', 'Sky', 'Radio', 'Odak', 'Planlar', 'Yerler']);
+  await page.locator('#btnModuleRadio').click();
+  const radioBack = page.locator('#btnRadioBack');
+  await expect(radioBack).toHaveAccessibleName('Alanlarım');
+  await radioBack.click();
+  await expect(page.getByRole('heading', { name: 'Alanlarım', exact: true })).toBeVisible();
   await page.evaluate(() => TodayRouter.navigate('pick'));
   const nav = page.locator('[data-view="pick"] nav[aria-label="Ana modüller"]');
   for (const name of ['Core', 'Health', 'Sky', 'Radio']) {
