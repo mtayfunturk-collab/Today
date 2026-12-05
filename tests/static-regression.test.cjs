@@ -13,7 +13,7 @@ const updatedHtml = fs.readFileSync(
 // Review the AUTH01 entry gate and worker changes; unrelated production hashes stay pinned.
 const expectedProductionHashes = {
   "index.html":
-    "d35cd1ec86a1ee4c4427b42bad1e6c2d4e71c62d7682be4b7d7e4c8f24294c3b",
+    "40965e2e70ad1091bbb6c0b5fb3b8fb38c8e2e10589f1d3e866224d56aab2d0f",
   "sw.js":
     "2048e227add63368566a67138296d118135ca5f0100d7c5bdc7b8ba1e2c7de3d",
   "modules/adapter-interfaces.js":
