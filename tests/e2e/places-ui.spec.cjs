@@ -10,7 +10,15 @@ test('Yerler saves, edits, moves and deletes a manual place without requesting l
   const scope=randomBytes(12).toString('hex');await page.setViewportSize({width:320,height:640});
   await page.addInitScript(()=>{Object.defineProperty(navigator,'geolocation',{get(){window.__geoReads=(window.__geoReads||0)+1;throw Error('unexpected geolocation');}});});
   await open(page,scope);
-  await page.locator('#placeName').fill('Müze');await page.locator('#placeCity').fill('İstanbul');await page.locator('#placeSave').click();
+  const placeName = page.locator('#placeName');
+  const placeCity = page.locator('#placeCity');
+  await placeName.scrollIntoViewIfNeeded();
+  await placeName.fill('Müze');
+  await placeCity.scrollIntoViewIfNeeded();
+  await placeCity.fill('İstanbul');
+  await expect(placeName).toHaveValue('Müze');
+  await expect(placeCity).toHaveValue('İstanbul');
+  await page.locator('#placeSave').click();
   await expect(page.locator('#placesWant .placeItem')).toContainText('Müze');
   await page.locator('#placesWant .placeItem button').filter({hasText:'Düzenle'}).click();
   await page.locator('#placeNote').fill('Cumartesi');await page.locator('#placeUrl').fill('https://example.test/place');await page.locator('#placeSave').click();
