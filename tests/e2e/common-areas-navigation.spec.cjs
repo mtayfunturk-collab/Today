@@ -65,3 +65,17 @@ test('settings has four separate categories with working back and persistent pre
   await menu.locator('[data-settings-route="settingsGeneral"]').click();
   await expect(page.locator('#themeSelect')).toHaveValue('dark');
 });
+
+test('browser Back returns keyboard focus to the settings menu after opening general settings', async ({ page }) => {
+  const scope = randomBytes(12).toString('hex');
+  await page.goto(`/runs/${scope}/index.html`);
+  await expect.poll(() => page.evaluate(() => TodayStartup.getStatus().phase)).toBe('ready');
+  await page.locator('#btnStart').press('Enter');
+  await page.locator('#btnSettingsFromPick').press('Enter');
+  await page.locator('#settingsCards [data-settings-route="settingsGeneral"]').press('Enter');
+  await expect(page.locator('#settingsGeneralTitle')).toBeFocused();
+
+  await page.goBack();
+  await expect(page.locator('#settingsCards')).toBeVisible();
+  await expect(page.locator('#accSettingsHead')).toBeFocused();
+});
