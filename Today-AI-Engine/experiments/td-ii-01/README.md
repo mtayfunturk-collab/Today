@@ -25,3 +25,6 @@ Mevcut kurallar ve çok dönemli gözlem farklı çıktı amaçlarına sahiptir.
 
 ## v0.2 — Değişim duyarlı referans (28 Aralık)
 10/30 günlük yalıtılmış deney eklendi. Eski 86 vaka regresyon ve yeni 137 vaka sentetik değerlendirme; 31/31 hedefli test PASS. [Değişim benchmark raporu](CHANGE-BENCHMARK.md). Gelişim hipotezleri ve 27 yeni yön hatası açıkça kaydedildi. v0.1, üretim ve kullanıcı verileri değişmedi.
+
+## v0.3 — Eğilim ve belirsizlik (28 Aralık)
+41/41 hedefli yerel test; yeni sentetik küme 133/137, önceki v0.2 kümesi 100/137 (önceki 110/137; çekimserlik ödünleşimi). [Eğilim benchmark raporu](TREND-BENCHMARK.md). Üretim bağlantısı yok.
