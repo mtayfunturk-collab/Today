@@ -1,0 +1,21 @@
+# TD-II-01 — Kişisel referans deneyi (v0.1)
+
+28 Aralık 2026. Today II hazırlık görevi #64. Taban: yayımlanmış sürümün envanter referansı `4061839b4dfdba7c8493d9f80dc1ecb82256cbac` (Today 2.23.3). Bu klasör ayrı bir araştırma dilimidir; üretim import'u, manifest/service worker, şema, depolama, UI, mevcut iki kural ve çok dönemli gözlem motoru değişmez.
+
+## Hipotez
+Aynı sayısal gözlem farklı kişisel geçmişlerde farklı betimleyici anlam taşıyabilir. Gözlemden önceki izinli sayısal günleri temsil eden sentetik girdilerden medyan ve medyan mutlak sapma (MAD) kullanılır. Bunlar bilinen matematiksel yöntemlerdir, özgün algoritma iddiası değildir.
+
+## Sınırlar
+- Tek sayısal metrik, tek gün için betimleyici çıktı. Klinik skor, teşhis, nedensellik, tahmin, öneri veya otomatik eylem yok.
+- Varsayılan pencere 30 gün, deneysel 7–90 gün. En az 7 gözlenen gün ve %25 pencere kapsamı; 3.5 sağlamlaştırılmış sapma eşiği. Bunlar doğrulanmamış deney parametreleridir.
+- Eksik gün impute edilmez. Sıfır MAD, eksik güncel değer ve yetersiz örneklemde çekimserlik; aynı/gelecek gün girdisi ve mükerrer tarih reddedilir.
+- Takvim günü açık `YYYY-MM-DD` olarak gelir; zaman dilimi çözümleme host sorumluluğudur. Kişisel veri, harici servis, dosya, sistem saati ve kalıcı öğrenme yoktur. Mevcut Context Package/onay kapısına bağlanmadığı için gerçek kullanıcı girdisiyle kullanılmaz.
+- Çok değişkenli analiz, belirsizlik kalibrasyonu, mobil CPU/batarya ölçümü ve gerçek kullanıcı faydası bu dilimde gösterilmedi.
+
+## Test ve değişiklik kaydı
+- 2026-12-28: saf prototip ve 15 sentetik birim testi eklendi. İlk koşu 13/14: aykırı değer testinde medyanın kesinlikle değişmemesi yanlış bir beklentiydi. Son kontrol merkezi değişimin 0.5 ile sınırlı olduğunu ve normal gözlemin sınıfının değişmediğini doğruladı; ayrıca bozuk istek reddi eklendi. Son yerel Node testi 15/15 PASS.
+- Test: `node --test Today-AI-Engine/experiments/td-ii-01/personal-baseline.test.mjs`
+- Bu kaynakların yerel eşdeğerleri bağımlılık kurmadan test edildi. Tüm platform/AI/CI kapıları yeniden yürütülmedi; üretimden bağımsız deney. Önceki native audit engeli #64'te ayrı kalır.
+
+## Sonraki araştırma adımı
+Mevcut kurallar ve çok dönemli gözlem farklı çıktı amaçlarına sahiptir. Onlarla güvenilir karşılaştırma için ortak hedef, sentetik referans doğruları ve eşit veri kapsamı tanımlanır; önceden kaydedilmiş hata/çekimserlik/performans ölçütleri kullanılır. Eksiklik mekanizması, değişen örüntü, aykırı değer ve kronolojik ayrım test edilir. Ölçüm sonucu iyileşme iddiası bu prototipten çıkarılmaz.
