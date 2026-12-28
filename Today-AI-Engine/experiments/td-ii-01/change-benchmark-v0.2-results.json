@@ -1,0 +1,2228 @@
+{
+  "suite": "td-ii-01-change-aware-v0.2",
+  "regression": {
+    "v01": {
+      "n": 86,
+      "matches": 81,
+      "directionMatches": 67,
+      "directionCases": 72,
+      "directionAbstentions": 0,
+      "guardMatches": 14,
+      "guardCases": 14
+    },
+    "v02": {
+      "n": 86,
+      "matches": 85,
+      "directionMatches": 71,
+      "directionCases": 72,
+      "directionAbstentions": 0,
+      "guardMatches": 14,
+      "guardCases": 14
+    },
+    "recentSelected": 12,
+    "byMode": [
+      {
+        "mode": "complete",
+        "n": 12,
+        "v01": 12,
+        "v02": 12,
+        "recentSelected": 0
+      },
+      {
+        "mode": "intermittent-missing",
+        "n": 12,
+        "v01": 11,
+        "v02": 11,
+        "recentSelected": 0
+      },
+      {
+        "mode": "recent-block-missing",
+        "n": 12,
+        "v01": 12,
+        "v02": 12,
+        "recentSelected": 0
+      },
+      {
+        "mode": "historical-outliers",
+        "n": 12,
+        "v01": 12,
+        "v02": 12,
+        "recentSelected": 0
+      },
+      {
+        "mode": "recent-shift",
+        "n": 12,
+        "v01": 8,
+        "v02": 12,
+        "recentSelected": 12
+      },
+      {
+        "mode": "value-dependent-missing",
+        "n": 12,
+        "v01": 12,
+        "v02": 12,
+        "recentSelected": 0
+      },
+      {
+        "mode": "missing-current",
+        "n": 4,
+        "v01": 4,
+        "v02": 4,
+        "recentSelected": 0
+      },
+      {
+        "mode": "sparse-baseline",
+        "n": 4,
+        "v01": 4,
+        "v02": 4,
+        "recentSelected": 0
+      },
+      {
+        "mode": "constant-baseline",
+        "n": 4,
+        "v01": 4,
+        "v02": 4,
+        "recentSelected": 0
+      },
+      {
+        "mode": "duplicate-day",
+        "n": 1,
+        "v01": 1,
+        "v02": 1,
+        "recentSelected": 0
+      },
+      {
+        "mode": "future-day",
+        "n": 1,
+        "v01": 1,
+        "v02": 1,
+        "recentSelected": 0
+      }
+    ],
+    "results": [
+      {
+        "id": "p1-complete-0",
+        "mode": "complete",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p1-complete-1",
+        "mode": "complete",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p1-complete-2",
+        "mode": "complete",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p1-intermittent-missing-0",
+        "mode": "intermittent-missing",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p1-intermittent-missing-1",
+        "mode": "intermittent-missing",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p1-intermittent-missing-2",
+        "mode": "intermittent-missing",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p1-recent-block-missing-0",
+        "mode": "recent-block-missing",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p1-recent-block-missing-1",
+        "mode": "recent-block-missing",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p1-recent-block-missing-2",
+        "mode": "recent-block-missing",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p1-historical-outliers-0",
+        "mode": "historical-outliers",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p1-historical-outliers-1",
+        "mode": "historical-outliers",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p1-historical-outliers-2",
+        "mode": "historical-outliers",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p1-recent-shift-0",
+        "mode": "recent-shift",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "p1-recent-shift-1",
+        "mode": "recent-shift",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "p1-recent-shift-2",
+        "mode": "recent-shift",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "p1-value-dependent-missing-0",
+        "mode": "value-dependent-missing",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p1-value-dependent-missing-1",
+        "mode": "value-dependent-missing",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p1-value-dependent-missing-2",
+        "mode": "value-dependent-missing",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p1-missing-current",
+        "mode": "missing-current",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "p1-sparse-baseline",
+        "mode": "sparse-baseline",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "p1-constant-baseline",
+        "mode": "constant-baseline",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "p2-complete-0",
+        "mode": "complete",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p2-complete-1",
+        "mode": "complete",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p2-complete-2",
+        "mode": "complete",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p2-intermittent-missing-0",
+        "mode": "intermittent-missing",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p2-intermittent-missing-1",
+        "mode": "intermittent-missing",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p2-intermittent-missing-2",
+        "mode": "intermittent-missing",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p2-recent-block-missing-0",
+        "mode": "recent-block-missing",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p2-recent-block-missing-1",
+        "mode": "recent-block-missing",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p2-recent-block-missing-2",
+        "mode": "recent-block-missing",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p2-historical-outliers-0",
+        "mode": "historical-outliers",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p2-historical-outliers-1",
+        "mode": "historical-outliers",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p2-historical-outliers-2",
+        "mode": "historical-outliers",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p2-recent-shift-0",
+        "mode": "recent-shift",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "p2-recent-shift-1",
+        "mode": "recent-shift",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "p2-recent-shift-2",
+        "mode": "recent-shift",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "p2-value-dependent-missing-0",
+        "mode": "value-dependent-missing",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p2-value-dependent-missing-1",
+        "mode": "value-dependent-missing",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p2-value-dependent-missing-2",
+        "mode": "value-dependent-missing",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p2-missing-current",
+        "mode": "missing-current",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "p2-sparse-baseline",
+        "mode": "sparse-baseline",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "p2-constant-baseline",
+        "mode": "constant-baseline",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "p3-complete-0",
+        "mode": "complete",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p3-complete-1",
+        "mode": "complete",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p3-complete-2",
+        "mode": "complete",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p3-intermittent-missing-0",
+        "mode": "intermittent-missing",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p3-intermittent-missing-1",
+        "mode": "intermittent-missing",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p3-intermittent-missing-2",
+        "mode": "intermittent-missing",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p3-recent-block-missing-0",
+        "mode": "recent-block-missing",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p3-recent-block-missing-1",
+        "mode": "recent-block-missing",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p3-recent-block-missing-2",
+        "mode": "recent-block-missing",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p3-historical-outliers-0",
+        "mode": "historical-outliers",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p3-historical-outliers-1",
+        "mode": "historical-outliers",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p3-historical-outliers-2",
+        "mode": "historical-outliers",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p3-recent-shift-0",
+        "mode": "recent-shift",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "p3-recent-shift-1",
+        "mode": "recent-shift",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "p3-recent-shift-2",
+        "mode": "recent-shift",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "p3-value-dependent-missing-0",
+        "mode": "value-dependent-missing",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p3-value-dependent-missing-1",
+        "mode": "value-dependent-missing",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p3-value-dependent-missing-2",
+        "mode": "value-dependent-missing",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p3-missing-current",
+        "mode": "missing-current",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "p3-sparse-baseline",
+        "mode": "sparse-baseline",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "p3-constant-baseline",
+        "mode": "constant-baseline",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "p4-complete-0",
+        "mode": "complete",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p4-complete-1",
+        "mode": "complete",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p4-complete-2",
+        "mode": "complete",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p4-intermittent-missing-0",
+        "mode": "intermittent-missing",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p4-intermittent-missing-1",
+        "mode": "intermittent-missing",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p4-intermittent-missing-2",
+        "mode": "intermittent-missing",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p4-recent-block-missing-0",
+        "mode": "recent-block-missing",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p4-recent-block-missing-1",
+        "mode": "recent-block-missing",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p4-recent-block-missing-2",
+        "mode": "recent-block-missing",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p4-historical-outliers-0",
+        "mode": "historical-outliers",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p4-historical-outliers-1",
+        "mode": "historical-outliers",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p4-historical-outliers-2",
+        "mode": "historical-outliers",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "p4-recent-shift-0",
+        "mode": "recent-shift",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "p4-recent-shift-1",
+        "mode": "recent-shift",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "p4-recent-shift-2",
+        "mode": "recent-shift",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "p4-value-dependent-missing-0",
+        "mode": "value-dependent-missing",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p4-value-dependent-missing-1",
+        "mode": "value-dependent-missing",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p4-value-dependent-missing-2",
+        "mode": "value-dependent-missing",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "p4-missing-current",
+        "mode": "missing-current",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "p4-sparse-baseline",
+        "mode": "sparse-baseline",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "p4-constant-baseline",
+        "mode": "constant-baseline",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "duplicate-day",
+        "mode": "duplicate-day",
+        "expected": "invalid-input",
+        "v01": "invalid-input",
+        "v02": "invalid-input",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "future-day",
+        "mode": "future-day",
+        "expected": "invalid-input",
+        "v01": "invalid-input",
+        "v02": "invalid-input",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      }
+    ]
+  },
+  "holdout": {
+    "v01": {
+      "n": 137,
+      "matches": 100,
+      "directionMatches": 83,
+      "directionCases": 120,
+      "directionAbstentions": 0,
+      "guardMatches": 17,
+      "guardCases": 17
+    },
+    "v02": {
+      "n": 137,
+      "matches": 110,
+      "directionMatches": 93,
+      "directionCases": 120,
+      "directionAbstentions": 0,
+      "guardMatches": 17,
+      "guardCases": 17
+    },
+    "recentSelected": 30,
+    "byMode": [
+      {
+        "mode": "stable",
+        "n": 15,
+        "v01": 15,
+        "v02": 15,
+        "recentSelected": 0
+      },
+      {
+        "mode": "persistent-up",
+        "n": 15,
+        "v01": 10,
+        "v02": 15,
+        "recentSelected": 15
+      },
+      {
+        "mode": "persistent-down",
+        "n": 15,
+        "v01": 10,
+        "v02": 15,
+        "recentSelected": 15
+      },
+      {
+        "mode": "gradual-up",
+        "n": 15,
+        "v01": 10,
+        "v02": 10,
+        "recentSelected": 0
+      },
+      {
+        "mode": "recent-single-outlier",
+        "n": 15,
+        "v01": 15,
+        "v02": 15,
+        "recentSelected": 0
+      },
+      {
+        "mode": "short-up",
+        "n": 15,
+        "v01": 8,
+        "v02": 8,
+        "recentSelected": 0
+      },
+      {
+        "mode": "recent-sparse-up",
+        "n": 15,
+        "v01": 5,
+        "v02": 5,
+        "recentSelected": 0
+      },
+      {
+        "mode": "small-shift",
+        "n": 15,
+        "v01": 10,
+        "v02": 10,
+        "recentSelected": 0
+      },
+      {
+        "mode": "missing-current",
+        "n": 5,
+        "v01": 5,
+        "v02": 5,
+        "recentSelected": 0
+      },
+      {
+        "mode": "sparse-history",
+        "n": 5,
+        "v01": 5,
+        "v02": 5,
+        "recentSelected": 0
+      },
+      {
+        "mode": "constant-history",
+        "n": 5,
+        "v01": 5,
+        "v02": 5,
+        "recentSelected": 0
+      },
+      {
+        "mode": "duplicate-day",
+        "n": 1,
+        "v01": 1,
+        "v02": 1,
+        "recentSelected": 0
+      },
+      {
+        "mode": "future-day",
+        "n": 1,
+        "v01": 1,
+        "v02": 1,
+        "recentSelected": 0
+      }
+    ],
+    "results": [
+      {
+        "id": "h1-stable-0",
+        "mode": "stable",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h1-stable-1",
+        "mode": "stable",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h1-stable-2",
+        "mode": "stable",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h1-persistent-up-0",
+        "mode": "persistent-up",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h1-persistent-up-1",
+        "mode": "persistent-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h1-persistent-up-2",
+        "mode": "persistent-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h1-persistent-down-0",
+        "mode": "persistent-down",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h1-persistent-down-1",
+        "mode": "persistent-down",
+        "expected": "above-baseline",
+        "v01": "within-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h1-persistent-down-2",
+        "mode": "persistent-down",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h1-gradual-up-0",
+        "mode": "gradual-up",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h1-gradual-up-1",
+        "mode": "gradual-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h1-gradual-up-2",
+        "mode": "gradual-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h1-recent-single-outlier-0",
+        "mode": "recent-single-outlier",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h1-recent-single-outlier-1",
+        "mode": "recent-single-outlier",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h1-recent-single-outlier-2",
+        "mode": "recent-single-outlier",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h1-short-up-0",
+        "mode": "short-up",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h1-short-up-1",
+        "mode": "short-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h1-short-up-2",
+        "mode": "short-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h1-recent-sparse-up-0",
+        "mode": "recent-sparse-up",
+        "expected": "within-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "h1-recent-sparse-up-1",
+        "mode": "recent-sparse-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "h1-recent-sparse-up-2",
+        "mode": "recent-sparse-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "h1-small-shift-0",
+        "mode": "small-shift",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h1-small-shift-1",
+        "mode": "small-shift",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h1-small-shift-2",
+        "mode": "small-shift",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h1-missing-current",
+        "mode": "missing-current",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "h1-sparse-history",
+        "mode": "sparse-history",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "h1-constant-history",
+        "mode": "constant-history",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "h2-stable-0",
+        "mode": "stable",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h2-stable-1",
+        "mode": "stable",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h2-stable-2",
+        "mode": "stable",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h2-persistent-up-0",
+        "mode": "persistent-up",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h2-persistent-up-1",
+        "mode": "persistent-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h2-persistent-up-2",
+        "mode": "persistent-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h2-persistent-down-0",
+        "mode": "persistent-down",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h2-persistent-down-1",
+        "mode": "persistent-down",
+        "expected": "above-baseline",
+        "v01": "within-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h2-persistent-down-2",
+        "mode": "persistent-down",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h2-gradual-up-0",
+        "mode": "gradual-up",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h2-gradual-up-1",
+        "mode": "gradual-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h2-gradual-up-2",
+        "mode": "gradual-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h2-recent-single-outlier-0",
+        "mode": "recent-single-outlier",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h2-recent-single-outlier-1",
+        "mode": "recent-single-outlier",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h2-recent-single-outlier-2",
+        "mode": "recent-single-outlier",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h2-short-up-0",
+        "mode": "short-up",
+        "expected": "within-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h2-short-up-1",
+        "mode": "short-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h2-short-up-2",
+        "mode": "short-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h2-recent-sparse-up-0",
+        "mode": "recent-sparse-up",
+        "expected": "within-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "h2-recent-sparse-up-1",
+        "mode": "recent-sparse-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "h2-recent-sparse-up-2",
+        "mode": "recent-sparse-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "h2-small-shift-0",
+        "mode": "small-shift",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h2-small-shift-1",
+        "mode": "small-shift",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h2-small-shift-2",
+        "mode": "small-shift",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h2-missing-current",
+        "mode": "missing-current",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "h2-sparse-history",
+        "mode": "sparse-history",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "h2-constant-history",
+        "mode": "constant-history",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "h3-stable-0",
+        "mode": "stable",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h3-stable-1",
+        "mode": "stable",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h3-stable-2",
+        "mode": "stable",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h3-persistent-up-0",
+        "mode": "persistent-up",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h3-persistent-up-1",
+        "mode": "persistent-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h3-persistent-up-2",
+        "mode": "persistent-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h3-persistent-down-0",
+        "mode": "persistent-down",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h3-persistent-down-1",
+        "mode": "persistent-down",
+        "expected": "above-baseline",
+        "v01": "within-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h3-persistent-down-2",
+        "mode": "persistent-down",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h3-gradual-up-0",
+        "mode": "gradual-up",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h3-gradual-up-1",
+        "mode": "gradual-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h3-gradual-up-2",
+        "mode": "gradual-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h3-recent-single-outlier-0",
+        "mode": "recent-single-outlier",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h3-recent-single-outlier-1",
+        "mode": "recent-single-outlier",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h3-recent-single-outlier-2",
+        "mode": "recent-single-outlier",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h3-short-up-0",
+        "mode": "short-up",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h3-short-up-1",
+        "mode": "short-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h3-short-up-2",
+        "mode": "short-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h3-recent-sparse-up-0",
+        "mode": "recent-sparse-up",
+        "expected": "within-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "h3-recent-sparse-up-1",
+        "mode": "recent-sparse-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "h3-recent-sparse-up-2",
+        "mode": "recent-sparse-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "h3-small-shift-0",
+        "mode": "small-shift",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h3-small-shift-1",
+        "mode": "small-shift",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h3-small-shift-2",
+        "mode": "small-shift",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h3-missing-current",
+        "mode": "missing-current",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "h3-sparse-history",
+        "mode": "sparse-history",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "h3-constant-history",
+        "mode": "constant-history",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "h4-stable-0",
+        "mode": "stable",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h4-stable-1",
+        "mode": "stable",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h4-stable-2",
+        "mode": "stable",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h4-persistent-up-0",
+        "mode": "persistent-up",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h4-persistent-up-1",
+        "mode": "persistent-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h4-persistent-up-2",
+        "mode": "persistent-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h4-persistent-down-0",
+        "mode": "persistent-down",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h4-persistent-down-1",
+        "mode": "persistent-down",
+        "expected": "above-baseline",
+        "v01": "within-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h4-persistent-down-2",
+        "mode": "persistent-down",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h4-gradual-up-0",
+        "mode": "gradual-up",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h4-gradual-up-1",
+        "mode": "gradual-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h4-gradual-up-2",
+        "mode": "gradual-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h4-recent-single-outlier-0",
+        "mode": "recent-single-outlier",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h4-recent-single-outlier-1",
+        "mode": "recent-single-outlier",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h4-recent-single-outlier-2",
+        "mode": "recent-single-outlier",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h4-short-up-0",
+        "mode": "short-up",
+        "expected": "within-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h4-short-up-1",
+        "mode": "short-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h4-short-up-2",
+        "mode": "short-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h4-recent-sparse-up-0",
+        "mode": "recent-sparse-up",
+        "expected": "within-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "h4-recent-sparse-up-1",
+        "mode": "recent-sparse-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "h4-recent-sparse-up-2",
+        "mode": "recent-sparse-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "h4-small-shift-0",
+        "mode": "small-shift",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h4-small-shift-1",
+        "mode": "small-shift",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h4-small-shift-2",
+        "mode": "small-shift",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h4-missing-current",
+        "mode": "missing-current",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "h4-sparse-history",
+        "mode": "sparse-history",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "h4-constant-history",
+        "mode": "constant-history",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "h5-stable-0",
+        "mode": "stable",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h5-stable-1",
+        "mode": "stable",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h5-stable-2",
+        "mode": "stable",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h5-persistent-up-0",
+        "mode": "persistent-up",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h5-persistent-up-1",
+        "mode": "persistent-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h5-persistent-up-2",
+        "mode": "persistent-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h5-persistent-down-0",
+        "mode": "persistent-down",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h5-persistent-down-1",
+        "mode": "persistent-down",
+        "expected": "above-baseline",
+        "v01": "within-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h5-persistent-down-2",
+        "mode": "persistent-down",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 10,
+        "changeStatus": "observed-shift"
+      },
+      {
+        "id": "h5-gradual-up-0",
+        "mode": "gradual-up",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h5-gradual-up-1",
+        "mode": "gradual-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h5-gradual-up-2",
+        "mode": "gradual-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h5-recent-single-outlier-0",
+        "mode": "recent-single-outlier",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h5-recent-single-outlier-1",
+        "mode": "recent-single-outlier",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h5-recent-single-outlier-2",
+        "mode": "recent-single-outlier",
+        "expected": "below-baseline",
+        "v01": "below-baseline",
+        "v02": "below-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h5-short-up-0",
+        "mode": "short-up",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h5-short-up-1",
+        "mode": "short-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h5-short-up-2",
+        "mode": "short-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h5-recent-sparse-up-0",
+        "mode": "recent-sparse-up",
+        "expected": "within-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "h5-recent-sparse-up-1",
+        "mode": "recent-sparse-up",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "h5-recent-sparse-up-2",
+        "mode": "recent-sparse-up",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "inconclusive"
+      },
+      {
+        "id": "h5-small-shift-0",
+        "mode": "small-shift",
+        "expected": "within-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h5-small-shift-1",
+        "mode": "small-shift",
+        "expected": "above-baseline",
+        "v01": "above-baseline",
+        "v02": "above-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h5-small-shift-2",
+        "mode": "small-shift",
+        "expected": "below-baseline",
+        "v01": "within-baseline",
+        "v02": "within-baseline",
+        "referenceWindowDays": 30,
+        "changeStatus": "no-clear-shift"
+      },
+      {
+        "id": "h5-missing-current",
+        "mode": "missing-current",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "h5-sparse-history",
+        "mode": "sparse-history",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "h5-constant-history",
+        "mode": "constant-history",
+        "expected": "abstain",
+        "v01": "abstain",
+        "v02": "abstain",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "duplicate-day",
+        "mode": "duplicate-day",
+        "expected": "invalid-input",
+        "v01": "invalid-input",
+        "v02": "invalid-input",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      },
+      {
+        "id": "future-day",
+        "mode": "future-day",
+        "expected": "invalid-input",
+        "v01": "invalid-input",
+        "v02": "invalid-input",
+        "referenceWindowDays": null,
+        "changeStatus": null
+      }
+    ]
+  }
+}
