@@ -1,0 +1,3956 @@
+{
+  "suite": "td-ii-01-trend-aware-v0.3",
+  "regressionV01": {
+    "total": {
+      "n": 86,
+      "v02": 85,
+      "v03": 85,
+      "v02Abstain": 12,
+      "v03Abstain": 12
+    },
+    "groups": {
+      "direction": {
+        "n": 72,
+        "v02": 71,
+        "v03": 71,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "guard": {
+        "n": 14,
+        "v02": 14,
+        "v03": 14,
+        "v02Abstain": 12,
+        "v03Abstain": 12
+      }
+    },
+    "modes": {
+      "complete": {
+        "n": 12,
+        "v02": 12,
+        "v03": 12,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "intermittent-missing": {
+        "n": 12,
+        "v02": 11,
+        "v03": 11,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "recent-block-missing": {
+        "n": 12,
+        "v02": 12,
+        "v03": 12,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "historical-outliers": {
+        "n": 12,
+        "v02": 12,
+        "v03": 12,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "recent-shift": {
+        "n": 12,
+        "v02": 12,
+        "v03": 12,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "value-dependent-missing": {
+        "n": 12,
+        "v02": 12,
+        "v03": 12,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "missing-current": {
+        "n": 4,
+        "v02": 4,
+        "v03": 4,
+        "v02Abstain": 4,
+        "v03Abstain": 4
+      },
+      "sparse-baseline": {
+        "n": 4,
+        "v02": 4,
+        "v03": 4,
+        "v02Abstain": 4,
+        "v03Abstain": 4
+      },
+      "constant-baseline": {
+        "n": 4,
+        "v02": 4,
+        "v03": 4,
+        "v02Abstain": 4,
+        "v03Abstain": 4
+      },
+      "duplicate-day": {
+        "n": 1,
+        "v02": 1,
+        "v03": 1,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "future-day": {
+        "n": 1,
+        "v02": 1,
+        "v03": 1,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      }
+    },
+    "rows": [
+      {
+        "id": "p1-complete-0",
+        "mode": "complete",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p1-complete-1",
+        "mode": "complete",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p1-complete-2",
+        "mode": "complete",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p1-intermittent-missing-0",
+        "mode": "intermittent-missing",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p1-intermittent-missing-1",
+        "mode": "intermittent-missing",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p1-intermittent-missing-2",
+        "mode": "intermittent-missing",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p1-recent-block-missing-0",
+        "mode": "recent-block-missing",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p1-recent-block-missing-1",
+        "mode": "recent-block-missing",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p1-recent-block-missing-2",
+        "mode": "recent-block-missing",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p1-historical-outliers-0",
+        "mode": "historical-outliers",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p1-historical-outliers-1",
+        "mode": "historical-outliers",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p1-historical-outliers-2",
+        "mode": "historical-outliers",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p1-recent-shift-0",
+        "mode": "recent-shift",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "p1-recent-shift-1",
+        "mode": "recent-shift",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "p1-recent-shift-2",
+        "mode": "recent-shift",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "p1-value-dependent-missing-0",
+        "mode": "value-dependent-missing",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p1-value-dependent-missing-1",
+        "mode": "value-dependent-missing",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p1-value-dependent-missing-2",
+        "mode": "value-dependent-missing",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p1-missing-current",
+        "mode": "missing-current",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "missing-current",
+        "trendStatus": null
+      },
+      {
+        "id": "p1-sparse-baseline",
+        "mode": "sparse-baseline",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "insufficient-baseline",
+        "trendStatus": null
+      },
+      {
+        "id": "p1-constant-baseline",
+        "mode": "constant-baseline",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "zero-baseline-dispersion",
+        "trendStatus": null
+      },
+      {
+        "id": "p2-complete-0",
+        "mode": "complete",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p2-complete-1",
+        "mode": "complete",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p2-complete-2",
+        "mode": "complete",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p2-intermittent-missing-0",
+        "mode": "intermittent-missing",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p2-intermittent-missing-1",
+        "mode": "intermittent-missing",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p2-intermittent-missing-2",
+        "mode": "intermittent-missing",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p2-recent-block-missing-0",
+        "mode": "recent-block-missing",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p2-recent-block-missing-1",
+        "mode": "recent-block-missing",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p2-recent-block-missing-2",
+        "mode": "recent-block-missing",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p2-historical-outliers-0",
+        "mode": "historical-outliers",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p2-historical-outliers-1",
+        "mode": "historical-outliers",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p2-historical-outliers-2",
+        "mode": "historical-outliers",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p2-recent-shift-0",
+        "mode": "recent-shift",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "p2-recent-shift-1",
+        "mode": "recent-shift",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "p2-recent-shift-2",
+        "mode": "recent-shift",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "p2-value-dependent-missing-0",
+        "mode": "value-dependent-missing",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p2-value-dependent-missing-1",
+        "mode": "value-dependent-missing",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p2-value-dependent-missing-2",
+        "mode": "value-dependent-missing",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p2-missing-current",
+        "mode": "missing-current",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "missing-current",
+        "trendStatus": null
+      },
+      {
+        "id": "p2-sparse-baseline",
+        "mode": "sparse-baseline",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "insufficient-baseline",
+        "trendStatus": null
+      },
+      {
+        "id": "p2-constant-baseline",
+        "mode": "constant-baseline",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "zero-baseline-dispersion",
+        "trendStatus": null
+      },
+      {
+        "id": "p3-complete-0",
+        "mode": "complete",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p3-complete-1",
+        "mode": "complete",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p3-complete-2",
+        "mode": "complete",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p3-intermittent-missing-0",
+        "mode": "intermittent-missing",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p3-intermittent-missing-1",
+        "mode": "intermittent-missing",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p3-intermittent-missing-2",
+        "mode": "intermittent-missing",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p3-recent-block-missing-0",
+        "mode": "recent-block-missing",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p3-recent-block-missing-1",
+        "mode": "recent-block-missing",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p3-recent-block-missing-2",
+        "mode": "recent-block-missing",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p3-historical-outliers-0",
+        "mode": "historical-outliers",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p3-historical-outliers-1",
+        "mode": "historical-outliers",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p3-historical-outliers-2",
+        "mode": "historical-outliers",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p3-recent-shift-0",
+        "mode": "recent-shift",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "p3-recent-shift-1",
+        "mode": "recent-shift",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "p3-recent-shift-2",
+        "mode": "recent-shift",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "p3-value-dependent-missing-0",
+        "mode": "value-dependent-missing",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p3-value-dependent-missing-1",
+        "mode": "value-dependent-missing",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p3-value-dependent-missing-2",
+        "mode": "value-dependent-missing",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p3-missing-current",
+        "mode": "missing-current",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "missing-current",
+        "trendStatus": null
+      },
+      {
+        "id": "p3-sparse-baseline",
+        "mode": "sparse-baseline",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "insufficient-baseline",
+        "trendStatus": null
+      },
+      {
+        "id": "p3-constant-baseline",
+        "mode": "constant-baseline",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "zero-baseline-dispersion",
+        "trendStatus": null
+      },
+      {
+        "id": "p4-complete-0",
+        "mode": "complete",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p4-complete-1",
+        "mode": "complete",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p4-complete-2",
+        "mode": "complete",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p4-intermittent-missing-0",
+        "mode": "intermittent-missing",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p4-intermittent-missing-1",
+        "mode": "intermittent-missing",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p4-intermittent-missing-2",
+        "mode": "intermittent-missing",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p4-recent-block-missing-0",
+        "mode": "recent-block-missing",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p4-recent-block-missing-1",
+        "mode": "recent-block-missing",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p4-recent-block-missing-2",
+        "mode": "recent-block-missing",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p4-historical-outliers-0",
+        "mode": "historical-outliers",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p4-historical-outliers-1",
+        "mode": "historical-outliers",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p4-historical-outliers-2",
+        "mode": "historical-outliers",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p4-recent-shift-0",
+        "mode": "recent-shift",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "p4-recent-shift-1",
+        "mode": "recent-shift",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "p4-recent-shift-2",
+        "mode": "recent-shift",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "p4-value-dependent-missing-0",
+        "mode": "value-dependent-missing",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p4-value-dependent-missing-1",
+        "mode": "value-dependent-missing",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p4-value-dependent-missing-2",
+        "mode": "value-dependent-missing",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "p4-missing-current",
+        "mode": "missing-current",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "missing-current",
+        "trendStatus": null
+      },
+      {
+        "id": "p4-sparse-baseline",
+        "mode": "sparse-baseline",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "insufficient-baseline",
+        "trendStatus": null
+      },
+      {
+        "id": "p4-constant-baseline",
+        "mode": "constant-baseline",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "zero-baseline-dispersion",
+        "trendStatus": null
+      },
+      {
+        "id": "duplicate-day",
+        "mode": "duplicate-day",
+        "group": "guard",
+        "expected": "invalid-input",
+        "v02": "invalid-input",
+        "v03": "invalid-input",
+        "reason": "duplicate-day",
+        "trendStatus": null
+      },
+      {
+        "id": "future-day",
+        "mode": "future-day",
+        "group": "guard",
+        "expected": "invalid-input",
+        "v02": "invalid-input",
+        "v03": "invalid-input",
+        "reason": "nonhistorical-observation",
+        "trendStatus": null
+      }
+    ]
+  },
+  "regressionV02": {
+    "total": {
+      "n": 137,
+      "v02": 110,
+      "v03": 100,
+      "v02Abstain": 15,
+      "v03Abstain": 45
+    },
+    "groups": {
+      "direction": {
+        "n": 120,
+        "v02": 93,
+        "v03": 83,
+        "v02Abstain": 0,
+        "v03Abstain": 30
+      },
+      "guard": {
+        "n": 17,
+        "v02": 17,
+        "v03": 17,
+        "v02Abstain": 15,
+        "v03Abstain": 15
+      }
+    },
+    "modes": {
+      "stable": {
+        "n": 15,
+        "v02": 15,
+        "v03": 15,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "persistent-up": {
+        "n": 15,
+        "v02": 15,
+        "v03": 15,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "persistent-down": {
+        "n": 15,
+        "v02": 15,
+        "v03": 15,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "gradual-up": {
+        "n": 15,
+        "v02": 10,
+        "v03": 6,
+        "v02Abstain": 0,
+        "v03Abstain": 9
+      },
+      "recent-single-outlier": {
+        "n": 15,
+        "v02": 15,
+        "v03": 15,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "short-up": {
+        "n": 15,
+        "v02": 8,
+        "v03": 6,
+        "v02Abstain": 0,
+        "v03Abstain": 9
+      },
+      "recent-sparse-up": {
+        "n": 15,
+        "v02": 5,
+        "v03": 1,
+        "v02Abstain": 0,
+        "v03Abstain": 12
+      },
+      "small-shift": {
+        "n": 15,
+        "v02": 10,
+        "v03": 10,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "missing-current": {
+        "n": 5,
+        "v02": 5,
+        "v03": 5,
+        "v02Abstain": 5,
+        "v03Abstain": 5
+      },
+      "sparse-history": {
+        "n": 5,
+        "v02": 5,
+        "v03": 5,
+        "v02Abstain": 5,
+        "v03Abstain": 5
+      },
+      "constant-history": {
+        "n": 5,
+        "v02": 5,
+        "v03": 5,
+        "v02Abstain": 5,
+        "v03Abstain": 5
+      },
+      "duplicate-day": {
+        "n": 1,
+        "v02": 1,
+        "v03": 1,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "future-day": {
+        "n": 1,
+        "v02": 1,
+        "v03": 1,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      }
+    },
+    "rows": [
+      {
+        "id": "h1-stable-0",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h1-stable-1",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h1-stable-2",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h1-persistent-up-0",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h1-persistent-up-1",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h1-persistent-up-2",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h1-persistent-down-0",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h1-persistent-down-1",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h1-persistent-down-2",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h1-gradual-up-0",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "h1-gradual-up-1",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "h1-gradual-up-2",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "h1-recent-single-outlier-0",
+        "mode": "recent-single-outlier",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h1-recent-single-outlier-1",
+        "mode": "recent-single-outlier",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h1-recent-single-outlier-2",
+        "mode": "recent-single-outlier",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h1-short-up-0",
+        "mode": "short-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h1-short-up-1",
+        "mode": "short-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h1-short-up-2",
+        "mode": "short-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h1-recent-sparse-up-0",
+        "mode": "recent-sparse-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h1-recent-sparse-up-1",
+        "mode": "recent-sparse-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h1-recent-sparse-up-2",
+        "mode": "recent-sparse-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h1-small-shift-0",
+        "mode": "small-shift",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h1-small-shift-1",
+        "mode": "small-shift",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h1-small-shift-2",
+        "mode": "small-shift",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h1-missing-current",
+        "mode": "missing-current",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "missing-current",
+        "trendStatus": null
+      },
+      {
+        "id": "h1-sparse-history",
+        "mode": "sparse-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "insufficient-baseline",
+        "trendStatus": null
+      },
+      {
+        "id": "h1-constant-history",
+        "mode": "constant-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "zero-baseline-dispersion",
+        "trendStatus": null
+      },
+      {
+        "id": "h2-stable-0",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h2-stable-1",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h2-stable-2",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h2-persistent-up-0",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h2-persistent-up-1",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h2-persistent-up-2",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h2-persistent-down-0",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h2-persistent-down-1",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h2-persistent-down-2",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h2-gradual-up-0",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h2-gradual-up-1",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h2-gradual-up-2",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h2-recent-single-outlier-0",
+        "mode": "recent-single-outlier",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h2-recent-single-outlier-1",
+        "mode": "recent-single-outlier",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h2-recent-single-outlier-2",
+        "mode": "recent-single-outlier",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h2-short-up-0",
+        "mode": "short-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h2-short-up-1",
+        "mode": "short-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h2-short-up-2",
+        "mode": "short-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h2-recent-sparse-up-0",
+        "mode": "recent-sparse-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h2-recent-sparse-up-1",
+        "mode": "recent-sparse-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h2-recent-sparse-up-2",
+        "mode": "recent-sparse-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h2-small-shift-0",
+        "mode": "small-shift",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h2-small-shift-1",
+        "mode": "small-shift",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h2-small-shift-2",
+        "mode": "small-shift",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h2-missing-current",
+        "mode": "missing-current",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "missing-current",
+        "trendStatus": null
+      },
+      {
+        "id": "h2-sparse-history",
+        "mode": "sparse-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "insufficient-baseline",
+        "trendStatus": null
+      },
+      {
+        "id": "h2-constant-history",
+        "mode": "constant-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "zero-baseline-dispersion",
+        "trendStatus": null
+      },
+      {
+        "id": "h3-stable-0",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h3-stable-1",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h3-stable-2",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h3-persistent-up-0",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h3-persistent-up-1",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h3-persistent-up-2",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h3-persistent-down-0",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h3-persistent-down-1",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h3-persistent-down-2",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h3-gradual-up-0",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "h3-gradual-up-1",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "h3-gradual-up-2",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "h3-recent-single-outlier-0",
+        "mode": "recent-single-outlier",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h3-recent-single-outlier-1",
+        "mode": "recent-single-outlier",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h3-recent-single-outlier-2",
+        "mode": "recent-single-outlier",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h3-short-up-0",
+        "mode": "short-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "h3-short-up-1",
+        "mode": "short-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "h3-short-up-2",
+        "mode": "short-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "h3-recent-sparse-up-0",
+        "mode": "recent-sparse-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h3-recent-sparse-up-1",
+        "mode": "recent-sparse-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h3-recent-sparse-up-2",
+        "mode": "recent-sparse-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h3-small-shift-0",
+        "mode": "small-shift",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h3-small-shift-1",
+        "mode": "small-shift",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h3-small-shift-2",
+        "mode": "small-shift",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h3-missing-current",
+        "mode": "missing-current",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "missing-current",
+        "trendStatus": null
+      },
+      {
+        "id": "h3-sparse-history",
+        "mode": "sparse-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "insufficient-baseline",
+        "trendStatus": null
+      },
+      {
+        "id": "h3-constant-history",
+        "mode": "constant-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "zero-baseline-dispersion",
+        "trendStatus": null
+      },
+      {
+        "id": "h4-stable-0",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h4-stable-1",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h4-stable-2",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h4-persistent-up-0",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h4-persistent-up-1",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h4-persistent-up-2",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h4-persistent-down-0",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h4-persistent-down-1",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h4-persistent-down-2",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h4-gradual-up-0",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h4-gradual-up-1",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h4-gradual-up-2",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h4-recent-single-outlier-0",
+        "mode": "recent-single-outlier",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h4-recent-single-outlier-1",
+        "mode": "recent-single-outlier",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h4-recent-single-outlier-2",
+        "mode": "recent-single-outlier",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h4-short-up-0",
+        "mode": "short-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h4-short-up-1",
+        "mode": "short-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h4-short-up-2",
+        "mode": "short-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h4-recent-sparse-up-0",
+        "mode": "recent-sparse-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h4-recent-sparse-up-1",
+        "mode": "recent-sparse-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h4-recent-sparse-up-2",
+        "mode": "recent-sparse-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h4-small-shift-0",
+        "mode": "small-shift",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h4-small-shift-1",
+        "mode": "small-shift",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h4-small-shift-2",
+        "mode": "small-shift",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h4-missing-current",
+        "mode": "missing-current",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "missing-current",
+        "trendStatus": null
+      },
+      {
+        "id": "h4-sparse-history",
+        "mode": "sparse-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "insufficient-baseline",
+        "trendStatus": null
+      },
+      {
+        "id": "h4-constant-history",
+        "mode": "constant-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "zero-baseline-dispersion",
+        "trendStatus": null
+      },
+      {
+        "id": "h5-stable-0",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h5-stable-1",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h5-stable-2",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h5-persistent-up-0",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h5-persistent-up-1",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h5-persistent-up-2",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h5-persistent-down-0",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h5-persistent-down-1",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h5-persistent-down-2",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "h5-gradual-up-0",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h5-gradual-up-1",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h5-gradual-up-2",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h5-recent-single-outlier-0",
+        "mode": "recent-single-outlier",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h5-recent-single-outlier-1",
+        "mode": "recent-single-outlier",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h5-recent-single-outlier-2",
+        "mode": "recent-single-outlier",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h5-short-up-0",
+        "mode": "short-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "h5-short-up-1",
+        "mode": "short-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "h5-short-up-2",
+        "mode": "short-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "h5-recent-sparse-up-0",
+        "mode": "recent-sparse-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h5-recent-sparse-up-1",
+        "mode": "recent-sparse-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h5-recent-sparse-up-2",
+        "mode": "recent-sparse-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "h5-small-shift-0",
+        "mode": "small-shift",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h5-small-shift-1",
+        "mode": "small-shift",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h5-small-shift-2",
+        "mode": "small-shift",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "h5-missing-current",
+        "mode": "missing-current",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "missing-current",
+        "trendStatus": null
+      },
+      {
+        "id": "h5-sparse-history",
+        "mode": "sparse-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "insufficient-baseline",
+        "trendStatus": null
+      },
+      {
+        "id": "h5-constant-history",
+        "mode": "constant-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "zero-baseline-dispersion",
+        "trendStatus": null
+      },
+      {
+        "id": "duplicate-day",
+        "mode": "duplicate-day",
+        "group": "guard",
+        "expected": "invalid-input",
+        "v02": "invalid-input",
+        "v03": "invalid-input",
+        "reason": "duplicate-day",
+        "trendStatus": null
+      },
+      {
+        "id": "future-day",
+        "mode": "future-day",
+        "group": "guard",
+        "expected": "invalid-input",
+        "v02": "invalid-input",
+        "v03": "invalid-input",
+        "reason": "nonhistorical-observation",
+        "trendStatus": null
+      }
+    ]
+  },
+  "newSynthetic": {
+    "total": {
+      "n": 137,
+      "v02": 90,
+      "v03": 133,
+      "v02Abstain": 15,
+      "v03Abstain": 45
+    },
+    "groups": {
+      "direction": {
+        "n": 90,
+        "v02": 73,
+        "v03": 86,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "uncertainty": {
+        "n": 30,
+        "v02": 0,
+        "v03": 30,
+        "v02Abstain": 0,
+        "v03Abstain": 30
+      },
+      "guard": {
+        "n": 17,
+        "v02": 17,
+        "v03": 17,
+        "v02Abstain": 15,
+        "v03Abstain": 15
+      }
+    },
+    "modes": {
+      "stable": {
+        "n": 15,
+        "v02": 15,
+        "v03": 15,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "persistent-up": {
+        "n": 15,
+        "v02": 15,
+        "v03": 15,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "persistent-down": {
+        "n": 15,
+        "v02": 15,
+        "v03": 15,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "gradual-up": {
+        "n": 15,
+        "v02": 7,
+        "v03": 13,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "gradual-down": {
+        "n": 15,
+        "v02": 6,
+        "v03": 14,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "single-outlier": {
+        "n": 15,
+        "v02": 15,
+        "v03": 14,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "short-abrupt": {
+        "n": 15,
+        "v02": 0,
+        "v03": 15,
+        "v02Abstain": 0,
+        "v03Abstain": 15
+      },
+      "sparse-recent": {
+        "n": 15,
+        "v02": 0,
+        "v03": 15,
+        "v02Abstain": 0,
+        "v03Abstain": 15
+      },
+      "missing-current": {
+        "n": 5,
+        "v02": 5,
+        "v03": 5,
+        "v02Abstain": 5,
+        "v03Abstain": 5
+      },
+      "sparse-history": {
+        "n": 5,
+        "v02": 5,
+        "v03": 5,
+        "v02Abstain": 5,
+        "v03Abstain": 5
+      },
+      "constant-history": {
+        "n": 5,
+        "v02": 5,
+        "v03": 5,
+        "v02Abstain": 5,
+        "v03Abstain": 5
+      },
+      "duplicate-day": {
+        "n": 1,
+        "v02": 1,
+        "v03": 1,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      },
+      "future-day": {
+        "n": 1,
+        "v02": 1,
+        "v03": 1,
+        "v02Abstain": 0,
+        "v03Abstain": 0
+      }
+    },
+    "rows": [
+      {
+        "id": "t1-stable-0",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t1-stable-1",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t1-stable-2",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t1-persistent-up-0",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t1-persistent-up-1",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t1-persistent-up-2",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t1-persistent-down-0",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t1-persistent-down-1",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t1-persistent-down-2",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t1-gradual-up-0",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t1-gradual-up-1",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t1-gradual-up-2",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t1-gradual-down-0",
+        "mode": "gradual-down",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "below-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t1-gradual-down-1",
+        "mode": "gradual-down",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "within-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t1-gradual-down-2",
+        "mode": "gradual-down",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t1-single-outlier-0",
+        "mode": "single-outlier",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t1-single-outlier-1",
+        "mode": "single-outlier",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t1-single-outlier-2",
+        "mode": "single-outlier",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t1-short-abrupt-0",
+        "mode": "short-abrupt",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t1-short-abrupt-1",
+        "mode": "short-abrupt",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t1-short-abrupt-2",
+        "mode": "short-abrupt",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t1-sparse-recent-0",
+        "mode": "sparse-recent",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t1-sparse-recent-1",
+        "mode": "sparse-recent",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t1-sparse-recent-2",
+        "mode": "sparse-recent",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t1-missing-current",
+        "mode": "missing-current",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "missing-current",
+        "trendStatus": null
+      },
+      {
+        "id": "t1-sparse-history",
+        "mode": "sparse-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "insufficient-baseline",
+        "trendStatus": null
+      },
+      {
+        "id": "t1-constant-history",
+        "mode": "constant-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "zero-baseline-dispersion",
+        "trendStatus": null
+      },
+      {
+        "id": "t2-stable-0",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t2-stable-1",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t2-stable-2",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t2-persistent-up-0",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t2-persistent-up-1",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t2-persistent-up-2",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t2-persistent-down-0",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t2-persistent-down-1",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t2-persistent-down-2",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t2-gradual-up-0",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "above-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t2-gradual-up-1",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t2-gradual-up-2",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t2-gradual-down-0",
+        "mode": "gradual-down",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "below-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t2-gradual-down-1",
+        "mode": "gradual-down",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "within-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t2-gradual-down-2",
+        "mode": "gradual-down",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t2-single-outlier-0",
+        "mode": "single-outlier",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t2-single-outlier-1",
+        "mode": "single-outlier",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t2-single-outlier-2",
+        "mode": "single-outlier",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t2-short-abrupt-0",
+        "mode": "short-abrupt",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t2-short-abrupt-1",
+        "mode": "short-abrupt",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t2-short-abrupt-2",
+        "mode": "short-abrupt",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t2-sparse-recent-0",
+        "mode": "sparse-recent",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t2-sparse-recent-1",
+        "mode": "sparse-recent",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t2-sparse-recent-2",
+        "mode": "sparse-recent",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t2-missing-current",
+        "mode": "missing-current",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "missing-current",
+        "trendStatus": null
+      },
+      {
+        "id": "t2-sparse-history",
+        "mode": "sparse-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "insufficient-baseline",
+        "trendStatus": null
+      },
+      {
+        "id": "t2-constant-history",
+        "mode": "constant-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "zero-baseline-dispersion",
+        "trendStatus": null
+      },
+      {
+        "id": "t3-stable-0",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t3-stable-1",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t3-stable-2",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t3-persistent-up-0",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t3-persistent-up-1",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t3-persistent-up-2",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t3-persistent-down-0",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t3-persistent-down-1",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t3-persistent-down-2",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t3-gradual-up-0",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "above-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t3-gradual-up-1",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t3-gradual-up-2",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t3-gradual-down-0",
+        "mode": "gradual-down",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t3-gradual-down-1",
+        "mode": "gradual-down",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t3-gradual-down-2",
+        "mode": "gradual-down",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t3-single-outlier-0",
+        "mode": "single-outlier",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t3-single-outlier-1",
+        "mode": "single-outlier",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t3-single-outlier-2",
+        "mode": "single-outlier",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t3-short-abrupt-0",
+        "mode": "short-abrupt",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t3-short-abrupt-1",
+        "mode": "short-abrupt",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t3-short-abrupt-2",
+        "mode": "short-abrupt",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t3-sparse-recent-0",
+        "mode": "sparse-recent",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t3-sparse-recent-1",
+        "mode": "sparse-recent",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t3-sparse-recent-2",
+        "mode": "sparse-recent",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t3-missing-current",
+        "mode": "missing-current",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "missing-current",
+        "trendStatus": null
+      },
+      {
+        "id": "t3-sparse-history",
+        "mode": "sparse-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "insufficient-baseline",
+        "trendStatus": null
+      },
+      {
+        "id": "t3-constant-history",
+        "mode": "constant-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "zero-baseline-dispersion",
+        "trendStatus": null
+      },
+      {
+        "id": "t4-stable-0",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t4-stable-1",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t4-stable-2",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t4-persistent-up-0",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t4-persistent-up-1",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t4-persistent-up-2",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t4-persistent-down-0",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t4-persistent-down-1",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t4-persistent-down-2",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t4-gradual-up-0",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t4-gradual-up-1",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t4-gradual-up-2",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t4-gradual-down-0",
+        "mode": "gradual-down",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "below-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t4-gradual-down-1",
+        "mode": "gradual-down",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "within-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t4-gradual-down-2",
+        "mode": "gradual-down",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t4-single-outlier-0",
+        "mode": "single-outlier",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t4-single-outlier-1",
+        "mode": "single-outlier",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t4-single-outlier-2",
+        "mode": "single-outlier",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t4-short-abrupt-0",
+        "mode": "short-abrupt",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t4-short-abrupt-1",
+        "mode": "short-abrupt",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t4-short-abrupt-2",
+        "mode": "short-abrupt",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t4-sparse-recent-0",
+        "mode": "sparse-recent",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t4-sparse-recent-1",
+        "mode": "sparse-recent",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t4-sparse-recent-2",
+        "mode": "sparse-recent",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t4-missing-current",
+        "mode": "missing-current",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "missing-current",
+        "trendStatus": null
+      },
+      {
+        "id": "t4-sparse-history",
+        "mode": "sparse-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "insufficient-baseline",
+        "trendStatus": null
+      },
+      {
+        "id": "t4-constant-history",
+        "mode": "constant-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "zero-baseline-dispersion",
+        "trendStatus": null
+      },
+      {
+        "id": "t5-stable-0",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t5-stable-1",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t5-stable-2",
+        "mode": "stable",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t5-persistent-up-0",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t5-persistent-up-1",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t5-persistent-up-2",
+        "mode": "persistent-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t5-persistent-down-0",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t5-persistent-down-1",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t5-persistent-down-2",
+        "mode": "persistent-down",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "not-assessed"
+      },
+      {
+        "id": "t5-gradual-up-0",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "above-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t5-gradual-up-1",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t5-gradual-up-2",
+        "mode": "gradual-up",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "within-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t5-gradual-down-0",
+        "mode": "gradual-down",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "below-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t5-gradual-down-1",
+        "mode": "gradual-down",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "within-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t5-gradual-down-2",
+        "mode": "gradual-down",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "observed-trend"
+      },
+      {
+        "id": "t5-single-outlier-0",
+        "mode": "single-outlier",
+        "group": "direction",
+        "expected": "within-baseline",
+        "v02": "within-baseline",
+        "v03": "within-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t5-single-outlier-1",
+        "mode": "single-outlier",
+        "group": "direction",
+        "expected": "above-baseline",
+        "v02": "above-baseline",
+        "v03": "above-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t5-single-outlier-2",
+        "mode": "single-outlier",
+        "group": "direction",
+        "expected": "below-baseline",
+        "v02": "below-baseline",
+        "v03": "below-baseline",
+        "reason": null,
+        "trendStatus": "inconclusive"
+      },
+      {
+        "id": "t5-short-abrupt-0",
+        "mode": "short-abrupt",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t5-short-abrupt-1",
+        "mode": "short-abrupt",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t5-short-abrupt-2",
+        "mode": "short-abrupt",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "provisional-late-change",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t5-sparse-recent-0",
+        "mode": "sparse-recent",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t5-sparse-recent-1",
+        "mode": "sparse-recent",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "above-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t5-sparse-recent-2",
+        "mode": "sparse-recent",
+        "group": "uncertainty",
+        "expected": "abstain",
+        "v02": "within-baseline",
+        "v03": "abstain",
+        "reason": "sparse-change-evidence",
+        "trendStatus": "unresolved-change"
+      },
+      {
+        "id": "t5-missing-current",
+        "mode": "missing-current",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "missing-current",
+        "trendStatus": null
+      },
+      {
+        "id": "t5-sparse-history",
+        "mode": "sparse-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "insufficient-baseline",
+        "trendStatus": null
+      },
+      {
+        "id": "t5-constant-history",
+        "mode": "constant-history",
+        "group": "guard",
+        "expected": "abstain",
+        "v02": "abstain",
+        "v03": "abstain",
+        "reason": "zero-baseline-dispersion",
+        "trendStatus": null
+      },
+      {
+        "id": "duplicate-day",
+        "mode": "duplicate-day",
+        "group": "guard",
+        "expected": "invalid-input",
+        "v02": "invalid-input",
+        "v03": "invalid-input",
+        "reason": "duplicate-day",
+        "trendStatus": null
+      },
+      {
+        "id": "future-day",
+        "mode": "future-day",
+        "group": "guard",
+        "expected": "invalid-input",
+        "v02": "invalid-input",
+        "v03": "invalid-input",
+        "reason": "nonhistorical-observation",
+        "trendStatus": null
+      }
+    ]
+  }
+}
