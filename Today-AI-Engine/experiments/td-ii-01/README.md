@@ -22,3 +22,6 @@ Mevcut kurallar ve çok dönemli gözlem farklı çıktı amaçlarına sahiptir.
 
 ## Ek çalışma — 28 Aralık
 İlk sabit sayısal kontrol karşılaştırması 86 vaka ile yürütüldü. Ayrıntı [BENCHMARK.md](BENCHMARK.md), vaka sonuçları [benchmark-v0.1-results.json](benchmark-v0.1-results.json). Mevcut üretim motoru ile ortak hedefli doğrudan karşılaştırma hâlâ açık. Toplam hedefli 19/19 test PASS.
+
+## v0.2 — Değişim duyarlı referans (28 Aralık)
+10/30 günlük yalıtılmış deney eklendi. Eski 86 vaka regresyon ve yeni 137 vaka sentetik değerlendirme; 31/31 hedefli test PASS. [Değişim benchmark raporu](CHANGE-BENCHMARK.md). Gelişim hipotezleri ve 27 yeni yön hatası açıkça kaydedildi. v0.1, üretim ve kullanıcı verileri değişmedi.
