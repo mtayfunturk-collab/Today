@@ -19,3 +19,6 @@ Aynı sayısal gözlem farklı kişisel geçmişlerde farklı betimleyici anlam 
 
 ## Sonraki araştırma adımı
 Mevcut kurallar ve çok dönemli gözlem farklı çıktı amaçlarına sahiptir. Onlarla güvenilir karşılaştırma için ortak hedef, sentetik referans doğruları ve eşit veri kapsamı tanımlanır; önceden kaydedilmiş hata/çekimserlik/performans ölçütleri kullanılır. Eksiklik mekanizması, değişen örüntü, aykırı değer ve kronolojik ayrım test edilir. Ölçüm sonucu iyileşme iddiası bu prototipten çıkarılmaz.
+
+## Ek çalışma — 28 Aralık
+İlk sabit sayısal kontrol karşılaştırması 86 vaka ile yürütüldü. Ayrıntı [BENCHMARK.md](BENCHMARK.md), vaka sonuçları [benchmark-v0.1-results.json](benchmark-v0.1-results.json). Mevcut üretim motoru ile ortak hedefli doğrudan karşılaştırma hâlâ açık. Toplam hedefli 19/19 test PASS.
