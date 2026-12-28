@@ -1,0 +1,700 @@
+{
+  "suite": "td-ii-01-synthetic-numeric-v0.1",
+  "fixedReference": {
+    "center": 10,
+    "mad": 10,
+    "threshold": 3.5
+  },
+  "adaptive": {
+    "total": 86,
+    "exactMatches": 81,
+    "directionalCases": 72,
+    "directionalCorrect": 67,
+    "directionalIncorrect": 5,
+    "directionalAbstained": 0,
+    "guardedCorrect": 14,
+    "guardedCases": 14
+  },
+  "fixed": {
+    "total": 86,
+    "exactMatches": 44,
+    "directionalCases": 72,
+    "directionalCorrect": 30,
+    "directionalIncorrect": 42,
+    "directionalAbstained": 0,
+    "guardedCorrect": 14,
+    "guardedCases": 14
+  },
+  "byMode": [
+    {
+      "mode": "complete",
+      "n": 12,
+      "adaptive": 12,
+      "fixed": 5
+    },
+    {
+      "mode": "intermittent-missing",
+      "n": 12,
+      "adaptive": 11,
+      "fixed": 5
+    },
+    {
+      "mode": "recent-block-missing",
+      "n": 12,
+      "adaptive": 12,
+      "fixed": 5
+    },
+    {
+      "mode": "historical-outliers",
+      "n": 12,
+      "adaptive": 12,
+      "fixed": 5
+    },
+    {
+      "mode": "recent-shift",
+      "n": 12,
+      "adaptive": 8,
+      "fixed": 5
+    },
+    {
+      "mode": "value-dependent-missing",
+      "n": 12,
+      "adaptive": 12,
+      "fixed": 5
+    },
+    {
+      "mode": "missing-current",
+      "n": 4,
+      "adaptive": 4,
+      "fixed": 4
+    },
+    {
+      "mode": "sparse-baseline",
+      "n": 4,
+      "adaptive": 4,
+      "fixed": 4
+    },
+    {
+      "mode": "constant-baseline",
+      "n": 4,
+      "adaptive": 4,
+      "fixed": 4
+    },
+    {
+      "mode": "duplicate-day",
+      "n": 1,
+      "adaptive": 1,
+      "fixed": 1
+    },
+    {
+      "mode": "future-day",
+      "n": 1,
+      "adaptive": 1,
+      "fixed": 1
+    }
+  ],
+  "results": [
+    {
+      "id": "p1-complete-0",
+      "mode": "complete",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p1-complete-1",
+      "mode": "complete",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p1-complete-2",
+      "mode": "complete",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p1-intermittent-missing-0",
+      "mode": "intermittent-missing",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p1-intermittent-missing-1",
+      "mode": "intermittent-missing",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p1-intermittent-missing-2",
+      "mode": "intermittent-missing",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p1-recent-block-missing-0",
+      "mode": "recent-block-missing",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p1-recent-block-missing-1",
+      "mode": "recent-block-missing",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p1-recent-block-missing-2",
+      "mode": "recent-block-missing",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p1-historical-outliers-0",
+      "mode": "historical-outliers",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p1-historical-outliers-1",
+      "mode": "historical-outliers",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p1-historical-outliers-2",
+      "mode": "historical-outliers",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p1-recent-shift-0",
+      "mode": "recent-shift",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p1-recent-shift-1",
+      "mode": "recent-shift",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p1-recent-shift-2",
+      "mode": "recent-shift",
+      "expected": "below-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p1-value-dependent-missing-0",
+      "mode": "value-dependent-missing",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p1-value-dependent-missing-1",
+      "mode": "value-dependent-missing",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p1-value-dependent-missing-2",
+      "mode": "value-dependent-missing",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p1-missing-current",
+      "mode": "missing-current",
+      "expected": "abstain",
+      "adaptive": "abstain",
+      "fixed": "abstain"
+    },
+    {
+      "id": "p1-sparse-baseline",
+      "mode": "sparse-baseline",
+      "expected": "abstain",
+      "adaptive": "abstain",
+      "fixed": "abstain"
+    },
+    {
+      "id": "p1-constant-baseline",
+      "mode": "constant-baseline",
+      "expected": "abstain",
+      "adaptive": "abstain",
+      "fixed": "abstain"
+    },
+    {
+      "id": "p2-complete-0",
+      "mode": "complete",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p2-complete-1",
+      "mode": "complete",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p2-complete-2",
+      "mode": "complete",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p2-intermittent-missing-0",
+      "mode": "intermittent-missing",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p2-intermittent-missing-1",
+      "mode": "intermittent-missing",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p2-intermittent-missing-2",
+      "mode": "intermittent-missing",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p2-recent-block-missing-0",
+      "mode": "recent-block-missing",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p2-recent-block-missing-1",
+      "mode": "recent-block-missing",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p2-recent-block-missing-2",
+      "mode": "recent-block-missing",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p2-historical-outliers-0",
+      "mode": "historical-outliers",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p2-historical-outliers-1",
+      "mode": "historical-outliers",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p2-historical-outliers-2",
+      "mode": "historical-outliers",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p2-recent-shift-0",
+      "mode": "recent-shift",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p2-recent-shift-1",
+      "mode": "recent-shift",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p2-recent-shift-2",
+      "mode": "recent-shift",
+      "expected": "below-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p2-value-dependent-missing-0",
+      "mode": "value-dependent-missing",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p2-value-dependent-missing-1",
+      "mode": "value-dependent-missing",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p2-value-dependent-missing-2",
+      "mode": "value-dependent-missing",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p2-missing-current",
+      "mode": "missing-current",
+      "expected": "abstain",
+      "adaptive": "abstain",
+      "fixed": "abstain"
+    },
+    {
+      "id": "p2-sparse-baseline",
+      "mode": "sparse-baseline",
+      "expected": "abstain",
+      "adaptive": "abstain",
+      "fixed": "abstain"
+    },
+    {
+      "id": "p2-constant-baseline",
+      "mode": "constant-baseline",
+      "expected": "abstain",
+      "adaptive": "abstain",
+      "fixed": "abstain"
+    },
+    {
+      "id": "p3-complete-0",
+      "mode": "complete",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p3-complete-1",
+      "mode": "complete",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p3-complete-2",
+      "mode": "complete",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p3-intermittent-missing-0",
+      "mode": "intermittent-missing",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p3-intermittent-missing-1",
+      "mode": "intermittent-missing",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p3-intermittent-missing-2",
+      "mode": "intermittent-missing",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p3-recent-block-missing-0",
+      "mode": "recent-block-missing",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p3-recent-block-missing-1",
+      "mode": "recent-block-missing",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p3-recent-block-missing-2",
+      "mode": "recent-block-missing",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p3-historical-outliers-0",
+      "mode": "historical-outliers",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p3-historical-outliers-1",
+      "mode": "historical-outliers",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p3-historical-outliers-2",
+      "mode": "historical-outliers",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p3-recent-shift-0",
+      "mode": "recent-shift",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p3-recent-shift-1",
+      "mode": "recent-shift",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p3-recent-shift-2",
+      "mode": "recent-shift",
+      "expected": "below-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p3-value-dependent-missing-0",
+      "mode": "value-dependent-missing",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p3-value-dependent-missing-1",
+      "mode": "value-dependent-missing",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p3-value-dependent-missing-2",
+      "mode": "value-dependent-missing",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p3-missing-current",
+      "mode": "missing-current",
+      "expected": "abstain",
+      "adaptive": "abstain",
+      "fixed": "abstain"
+    },
+    {
+      "id": "p3-sparse-baseline",
+      "mode": "sparse-baseline",
+      "expected": "abstain",
+      "adaptive": "abstain",
+      "fixed": "abstain"
+    },
+    {
+      "id": "p3-constant-baseline",
+      "mode": "constant-baseline",
+      "expected": "abstain",
+      "adaptive": "abstain",
+      "fixed": "abstain"
+    },
+    {
+      "id": "p4-complete-0",
+      "mode": "complete",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p4-complete-1",
+      "mode": "complete",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "above-baseline"
+    },
+    {
+      "id": "p4-complete-2",
+      "mode": "complete",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p4-intermittent-missing-0",
+      "mode": "intermittent-missing",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p4-intermittent-missing-1",
+      "mode": "intermittent-missing",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "above-baseline"
+    },
+    {
+      "id": "p4-intermittent-missing-2",
+      "mode": "intermittent-missing",
+      "expected": "below-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p4-recent-block-missing-0",
+      "mode": "recent-block-missing",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p4-recent-block-missing-1",
+      "mode": "recent-block-missing",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "above-baseline"
+    },
+    {
+      "id": "p4-recent-block-missing-2",
+      "mode": "recent-block-missing",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p4-historical-outliers-0",
+      "mode": "historical-outliers",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p4-historical-outliers-1",
+      "mode": "historical-outliers",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "above-baseline"
+    },
+    {
+      "id": "p4-historical-outliers-2",
+      "mode": "historical-outliers",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p4-recent-shift-0",
+      "mode": "recent-shift",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p4-recent-shift-1",
+      "mode": "recent-shift",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "above-baseline"
+    },
+    {
+      "id": "p4-recent-shift-2",
+      "mode": "recent-shift",
+      "expected": "below-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p4-value-dependent-missing-0",
+      "mode": "value-dependent-missing",
+      "expected": "within-baseline",
+      "adaptive": "within-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p4-value-dependent-missing-1",
+      "mode": "value-dependent-missing",
+      "expected": "above-baseline",
+      "adaptive": "above-baseline",
+      "fixed": "above-baseline"
+    },
+    {
+      "id": "p4-value-dependent-missing-2",
+      "mode": "value-dependent-missing",
+      "expected": "below-baseline",
+      "adaptive": "below-baseline",
+      "fixed": "within-baseline"
+    },
+    {
+      "id": "p4-missing-current",
+      "mode": "missing-current",
+      "expected": "abstain",
+      "adaptive": "abstain",
+      "fixed": "abstain"
+    },
+    {
+      "id": "p4-sparse-baseline",
+      "mode": "sparse-baseline",
+      "expected": "abstain",
+      "adaptive": "abstain",
+      "fixed": "abstain"
+    },
+    {
+      "id": "p4-constant-baseline",
+      "mode": "constant-baseline",
+      "expected": "abstain",
+      "adaptive": "abstain",
+      "fixed": "abstain"
+    },
+    {
+      "id": "duplicate-day",
+      "mode": "duplicate-day",
+      "expected": "invalid-input",
+      "adaptive": "invalid-input",
+      "fixed": "invalid-input"
+    },
+    {
+      "id": "future-day",
+      "mode": "future-day",
+      "expected": "invalid-input",
+      "adaptive": "invalid-input",
+      "fixed": "invalid-input"
+    }
+  ]
+}
