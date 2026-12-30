@@ -22,7 +22,7 @@ export function isPackagedPath(name) {
   if (typeof name !== 'string' || name.includes('\\') || name.split('/').some(part => part === '..' || part.startsWith('.'))) return false;
   if (researchRuntime.has(name)) return true;
   if (['index.html', 'backup.html', 'manifest.json', 'nutrition-unit-rules.json'].includes(name)) return true;
-  if (/^(?:today-icon-v9-(?:192|512)|apple-touch-icon-v9)\.png$/.test(name)) return true;
+  if (/^(?:today-icon-v9-(?:192|512)|apple-touch-icon-v9|today-ii-icon-(?:192|512)|apple-touch-icon-ii)\.png$/.test(name)) return true;
   return /^(?:modules\/[\w/-]+\.(?:m?js)|Today-AI-Engine\/src\/[\w/-]+\.mjs|vendor\/[\w/.-]+\.js|assets\/[\w/-]+\.(?:jpg|png|svg|webp)|data\/sky-cities-15000\.json)$/.test(name);
 }
 

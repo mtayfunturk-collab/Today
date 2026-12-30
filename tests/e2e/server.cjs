@@ -8,7 +8,8 @@ const revisions = new Map();
 const rootFiles = new Set([
   "index.html", "backup.html", "sw.js", "manifest.json", "storage.js", "version.js",
   "health-hub.js", "nutrition-unit-rules.json", "today-icon-v9-192.png",
-  "today-icon-v9-512.png", "apple-touch-icon-v9.png"
+  "today-icon-v9-512.png", "apple-touch-icon-v9.png",
+  "today-ii-icon-192.png", "today-ii-icon-512.png", "apple-touch-icon-ii.png"
 ]);
 const runtimeDirectories = /^(?:modules|assets|vendor|data|contracts|Today-AI-Engine\/src)\//;
 // Closed research demo dependencies; never serve the whole experiment directory.

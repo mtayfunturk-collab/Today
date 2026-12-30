@@ -10,12 +10,12 @@ const updatedHtml = fs.readFileSync(
   "utf8"
 );
 
-// Reviewed Alanlarım layout and shared navigation updates; other production hashes stay pinned.
+// Reviewed Today II home/manifest icon and shell changes; remaining 22 production hashes stay pinned.
 const expectedProductionHashes = {
   "index.html":
-    "acfa581ce1173d5af630dfbaffea3cafb5c1e8e1b309c9983dbd0bc08c0018dd",
+    "3a36427c2e37f403d1058d423a44a4f6b44cdd3e095f73a7d973604481a06d94",
   "sw.js":
-    "b2b582f51fb7b6edf29cd93f27df3b1fe76196d6bef13519d2d95fc3e5cac78c",
+    "fb540d27a9b516efbc97e479a2d5f3f5ebb28e9eed2e1ef14449f6b5eefaddd8",
   "modules/adapter-interfaces.js":
     "af8ff0d53ef71fcc321f13bd30aecd4cb9f654789e6a1dd06e540bb676bdabe5",
   "modules/error-manager.js":
@@ -166,6 +166,10 @@ const expectedHtmlIds = [
   "btnSettingsFromPick",
   "btnStart",
   "btnStats",
+  "btnTodayIIClose",
+  "btnTodayIIPreview",
+  "btnTodayIIRun",
+  "btnTodayIIStop",
   "buildTag",
   "calGrid",
   "calHint",
@@ -303,7 +307,16 @@ const expectedHtmlIds = [
   "statusModules",
   "statusPick",
   "summaryText",
-  "themeSelect"
+  "themeSelect",
+  "todayIIAssociation",
+  "todayIIBaseline",
+  "todayIICards",
+  "todayIIControls",
+  "todayIIDays",
+  "todayIIPreview",
+  "todayIIPreviewTitle",
+  "todayIIScenario",
+  "todayIIStatus"
 ];
 
 function sha256(path) {
@@ -406,14 +419,14 @@ test(
 );
 
 test(
-  "Güncel 241 HTML kimliği benzersiz",
+  "Güncel 254 HTML kimliği benzersiz",
   () => {
     const updatedIds = matches(
       updatedHtml,
       /\bid="([^"]+)"/g
     );
 
-    assert.equal(updatedIds.length, 241);
+    assert.equal(updatedIds.length, 254);
     assert.equal(
       new Set(updatedIds).size,
       updatedIds.length
@@ -510,6 +523,7 @@ test(
       "./modules/core-static-copy-ui.mjs",
       "./modules/backup-export-ui.mjs",
       "./modules/ai-context-ui.mjs",
+      "./modules/today-ii-preview-ui.mjs",
       "./modules/health-wearable-ui.mjs",
       "./modules/notification-ui.mjs",
       "./modules/radio-ui.mjs",
@@ -1300,7 +1314,7 @@ test(
 );
 
 test(
-  "Service Worker foundation-111 ve 150 dosyalık kabuk kullanıyor",
+  "Service Worker foundation-113 ve 160 dosyalık kabuk kullanıyor",
   () => {
     const sw = fs.readFileSync(
       "sw.js",
@@ -1312,7 +1326,7 @@ test(
 
     assert.ok(
       sw.includes(
-        'const VERSION = "today-v2-foundation-111"'
+        'const VERSION = "today-v2-foundation-113"'
       )
     );
     assert.ok(shellMatch);
@@ -1322,7 +1336,7 @@ test(
       /"([^"]+)"/g
     );
 
-    assert.equal(shellEntries.length, 150);
+    assert.equal(shellEntries.length, 160);
     assert.equal(new Set(shellEntries).size, shellEntries.length);
     shellEntries.forEach(entry => {
       assert.ok(fs.existsSync(entry), `Eksik çevrimdışı kabuk dosyası: ${entry}`);

@@ -89,3 +89,9 @@ TD-II-01 v0.9.3 — Kapalı sentetik ürün köprüsü: mevcut onay/context buil
 
 30 Aralık 2026 — TD-II-01 v0.9.7 — Mevcut ana ekran Today II adı ve sentetik gözlem dialogu; Başla, PWA id/scope/start_url, ikon, schema, app version aynı. Shell 111→112; 9 ayrı runtime modülü exact native allowlist. #66 üç bağımlılık dosyası kaynak blob birebir, merge yok. Önceki 52792867630 browser 208/208 (10 demo), research PASS, audit FAIL. 5 yeni hedefli test, 162/162 yerel deney, 24 zorunlu dosya, yeni iki proje browser senaryosu CI bekliyor. Gerçek veri, ikon, fiziksel cihaz, birleşik audit ve canlı onay açık. PWA-ENTRY-V097.md.
 [Entegrasyon kabulü](PWA-ENTRY-V097.md).
+
+
+## v0.9.8 — Onaylı ikon ve kabul envanteri
+
+30 Aralık 2026 — TD-II-01 v0.9.8 — Onaylı sağa açık yörüngeli PNG ikon 192/512/180; tarihsel ikonlar korunur, PWA identity/schema aynı, shell113/160. Önceki CI 52795155495 Android/iOS ve audit PASS; platform/AI eski pin FAIL, browser 208 PASS/2 eski cache FAIL. Tam 13 yeni ID/1 script, 2 hash ve 136 katalog kaynak adresi sürümle uyumlandı, 22 diğer hash birebir. 6/6 hedefli, 163/163 araştırma, 38/38 SW, 136/136 ham katalog; static 29/30 yerel kısmi checkout (backup.html eksik); tam CI ve fiziksel kabul açık. BRAND-AND-GATES-V098.md. Merge/deploy yok.
+[Detay](BRAND-AND-GATES-V098.md).

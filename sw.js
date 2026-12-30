@@ -17,7 +17,7 @@
  * Uygulama kabuğunda (özellikle index.html) değişiklik yapıldığında
  * bu sürüm mutlaka artırılmalıdır.
  */
-const VERSION = "today-v2-foundation-112";
+const VERSION = "today-v2-foundation-113";
 const CACHE_NAME = `today-cache-${VERSION}`;
 const ACTIVATE_MESSAGE =
   "TODAY_ACTIVATE_UPDATE";
@@ -183,9 +183,9 @@ const APP_SHELL = [
   "./modules/module-registry.js",
   "./modules/startup-manager.js",
 
-  "./today-icon-v9-192.png",
-  "./today-icon-v9-512.png",
-  "./apple-touch-icon-v9.png"
+  "./today-ii-icon-192.png",
+  "./today-ii-icon-512.png",
+  "./apple-touch-icon-ii.png"
 ];
 
 /**
