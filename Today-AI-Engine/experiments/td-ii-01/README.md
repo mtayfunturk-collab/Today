@@ -47,3 +47,6 @@ Yalıtılmış Core–Health sentetik çift analizi, ardışık farkların sıra
 
 ## v0.7.2 — Ölçek, bağlam ve geri bildirim koruması (30 Aralık)
 109/109 hedefli yerel test; yavaş örüntü keşif adayları, ek kapsam kapısı, ikinci bağlam dönüşümü, sentetik inceleme/onay/reset. Önceki kümelerin tekrarı; gizli etken, yanlış keşif ve onaylı yanıltıcı geri bildirim açık. [Rapor](GUARDED-V72-BENCHMARK.md).
+
+## v0.7.3 — Bağımsız tasarlanmış sentetik stres ve kabul (30 Aralık)
+111/111 hedefli test; 432 yeni senaryo, 48/48 güçlü ilişki, 0 bağlantısız kesin bildirim; bağlam ve geri bildirim sınırları sürüyor. 2.400 yerel ölçüm. [Kabul raporu](INDEPENDENT-V73-ACCEPTANCE.md). v1.0 hazır değil.
