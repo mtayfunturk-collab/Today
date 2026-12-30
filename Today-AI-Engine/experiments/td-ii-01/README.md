@@ -62,3 +62,6 @@ TD-II-01 v0.9.1 — 448 ilk geliştirme + 448 ayrık seed bağlam, 576 iki döne
 
 ## v0.9.2 — Dönem adresi ve yaşam döngüsü
 TD-II-01 v0.9.2 — 896 sentetik iki dönemli aile/16128 çift-dönem, 883/896 hedef etiket. 128/128 sabit, 64/64 yön değişimi, 64/64 yeni, 64/64 yeniden tespit yok, 58/64 zayıf katman ve 57/64 güçlü katman; 192 güncel eksik/eski hedefte 0 gösterim. 3 bağlantısız çift bildirimi, 13 hedef farkı açık. 130/130 yerel test. Dönem etiketi, kapsam/freshness ve 180 gün deneysel; üretim/gerçek cihaz/pilot/v1.0 açık. LIFECYCLE-V092.md. [Rapor](LIFECYCLE-V092.md).
+
+## v0.9.3 — Kapalı sentetik ürün köprüsü
+TD-II-01 v0.9.3 — Kapalı sentetik ürün köprüsü: mevcut onay/context builder ve multi-window, v0.3 kişisel referans + v0.9 ilişki. 256 nominal +128 politika kombinasyonu, 128/128 politika (32 kapalı,52 ret,44 preview); 64 belirgin yön,96 abstain,32 eksik gün,32 aykırı hedef. İlk matris tüm kaynaklar kapalıysa ret beklentisini düzeltir; 136/136 son yerel test. 53 kaynak blob eşit. 180 gün/bağlam/öğrenme/devreye alma, gerçek cihaz/pilot, #66 ve v1.0 açık. INTEGRATION-PREVIEW-V093.md. [Rapor](INTEGRATION-PREVIEW-V093.md).
