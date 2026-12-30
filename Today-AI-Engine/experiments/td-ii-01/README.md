@@ -41,3 +41,6 @@ Yalıtılmış Core–Health sentetik çift analizi, ardışık farkların sıra
 
 ## v0.7 — Birleşik deney envanteri (30 Aralık)
 89/89 hedefli yerel test; 192 yeni stres ailesi, 1.728 çift, 64/64 yerleştirilmiş ilişki, bir bağlantısız çift bildirimi. 4.800 yerel mikrobenchmark ölçümü; v1.0 kabul açık. [Rapor](WHOLE-SUITE-BENCHMARK.md).
+
+## v0.7.1 — İlişki sağlamlaştırması (30 Aralık)
+97/97 yerel test. Eski ve yeni etiketli ailelerde yerleştirilmiş ilişkiler korunurken bağlantısız bildirimler 1→0 ve 3→0; 128 ayrı stres ailesinde yavaş örüntü kaybı ve gizli/değere bağlı eksik etken sınırı açık. [Rapor](HARDENED-BENCHMARK.md). Nihai kabul yok.
