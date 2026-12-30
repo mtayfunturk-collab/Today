@@ -9,6 +9,7 @@ const required=[
  'change-benchmark.test.mjs',
  'context-replication-v091.test.mjs',
  'contextual-association.test.mjs',
+ 'daily-demo-v095.test.mjs',
  'feedback-adaptation.test.mjs',
  'guarded-v72.test.mjs',
  'hardened-association.test.mjs',
