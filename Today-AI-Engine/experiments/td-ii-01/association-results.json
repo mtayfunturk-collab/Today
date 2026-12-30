@@ -1,0 +1,2033 @@
+{
+  "suite": "fixed synthetic v0.4",
+  "total": {
+    "n": 108,
+    "control": 69,
+    "v04": 108,
+    "controlFalseAssociations": 39,
+    "v04FalseAssociations": 0
+  },
+  "byMode": {
+    "positive": {
+      "n": 12,
+      "control": 12,
+      "v04": 12,
+      "controlFalseAssociations": 0,
+      "v04FalseAssociations": 0
+    },
+    "negative": {
+      "n": 12,
+      "control": 12,
+      "v04": 12,
+      "controlFalseAssociations": 0,
+      "v04FalseAssociations": 0
+    },
+    "shared-trend": {
+      "n": 12,
+      "control": 0,
+      "v04": 12,
+      "controlFalseAssociations": 12,
+      "v04FalseAssociations": 0
+    },
+    "independent": {
+      "n": 12,
+      "control": 8,
+      "v04": 12,
+      "controlFalseAssociations": 4,
+      "v04FalseAssociations": 0
+    },
+    "reversal": {
+      "n": 12,
+      "control": 10,
+      "v04": 12,
+      "controlFalseAssociations": 2,
+      "v04FalseAssociations": 0
+    },
+    "sparse": {
+      "n": 12,
+      "control": 7,
+      "v04": 12,
+      "controlFalseAssociations": 5,
+      "v04FalseAssociations": 0
+    },
+    "constant": {
+      "n": 12,
+      "control": 12,
+      "v04": 12,
+      "controlFalseAssociations": 0,
+      "v04FalseAssociations": 0
+    },
+    "single-spike": {
+      "n": 12,
+      "control": 8,
+      "v04": 12,
+      "controlFalseAssociations": 4,
+      "v04FalseAssociations": 0
+    },
+    "lagged": {
+      "n": 12,
+      "control": 0,
+      "v04": 12,
+      "controlFalseAssociations": 12,
+      "v04FalseAssociations": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "91-positive",
+      "mode": "positive",
+      "expected": "positive",
+      "control": "positive",
+      "v04": "positive",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.9797779076563413,
+        "earlier": 0.9630541871921182,
+        "recent": 0.9728587319243605
+      }
+    },
+    {
+      "id": "91-negative",
+      "mode": "negative",
+      "expected": "negative",
+      "control": "negative",
+      "v04": "negative",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.9679135008766803,
+        "earlier": -0.9689655172413794,
+        "recent": -0.9523915461624026
+      }
+    },
+    {
+      "id": "91-shared-trend",
+      "mode": "shared-trend",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.1646990064289889,
+        "earlier": 0.06995073891625615,
+        "recent": 0.19510567296996664
+      }
+    },
+    {
+      "id": "91-independent",
+      "mode": "independent",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.1646990064289889,
+        "earlier": 0.06995073891625615,
+        "recent": 0.19510567296996664
+      }
+    },
+    {
+      "id": "91-reversal",
+      "mode": "reversal",
+      "expected": "abstain",
+      "control": "negative",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.037580362361192284,
+        "earlier": 1,
+        "recent": -1
+      }
+    },
+    {
+      "id": "91-sparse",
+      "mode": "sparse",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "insufficient-aligned-support",
+      "evidence": {
+        "pairedChanges": 0,
+        "possibleChanges": 59,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      },
+      "coefficients": null
+    },
+    {
+      "id": "91-constant",
+      "mode": "constant",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "constant-change-series",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": null
+    },
+    {
+      "id": "91-single-spike",
+      "mode": "single-spike",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.2513734658094681,
+        "earlier": 0.06995073891625615,
+        "recent": 0.3739710789766407
+      }
+    },
+    {
+      "id": "91-lagged",
+      "mode": "lagged",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.14599649327878433,
+        "earlier": 0.05862068965517241,
+        "recent": 0.17597330367074526
+      }
+    },
+    {
+      "id": "137-positive",
+      "mode": "positive",
+      "expected": "positive",
+      "control": "positive",
+      "v04": "positive",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.9745178258328463,
+        "earlier": 0.967487684729064,
+        "recent": 0.9724137931034482
+      }
+    },
+    {
+      "id": "137-negative",
+      "mode": "negative",
+      "expected": "negative",
+      "control": "negative",
+      "v04": "negative",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.9827001753360608,
+        "earlier": -0.9778325123152709,
+        "recent": -0.9830923248053393
+      }
+    },
+    {
+      "id": "137-shared-trend",
+      "mode": "shared-trend",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.08807714786674459,
+        "earlier": 0.16600985221674877,
+        "recent": -0.01846496106785317
+      }
+    },
+    {
+      "id": "137-independent",
+      "mode": "independent",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.08807714786674459,
+        "earlier": 0.16600985221674877,
+        "recent": -0.01846496106785317
+      }
+    },
+    {
+      "id": "137-reversal",
+      "mode": "reversal",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.09123319696084162,
+        "earlier": 1,
+        "recent": -1
+      }
+    },
+    {
+      "id": "137-sparse",
+      "mode": "sparse",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "insufficient-aligned-support",
+      "evidence": {
+        "pairedChanges": 0,
+        "possibleChanges": 59,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      },
+      "coefficients": null
+    },
+    {
+      "id": "137-constant",
+      "mode": "constant",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "constant-change-series",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": null
+    },
+    {
+      "id": "137-single-spike",
+      "mode": "single-spike",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.1750438340151958,
+        "earlier": 0.16600985221674877,
+        "recent": 0.14883203559510566
+      }
+    },
+    {
+      "id": "137-lagged",
+      "mode": "lagged",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.18457042665108123,
+        "earlier": -0.02315270935960591,
+        "recent": -0.32057842046718577
+      }
+    },
+    {
+      "id": "233-positive",
+      "mode": "positive",
+      "expected": "positive",
+      "control": "positive",
+      "v04": "positive",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.9755113968439509,
+        "earlier": 0.9630541871921182,
+        "recent": 0.9670745272525028
+      }
+    },
+    {
+      "id": "233-negative",
+      "mode": "negative",
+      "expected": "negative",
+      "control": "negative",
+      "v04": "negative",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.9786674459380479,
+        "earlier": -0.9758620689655172,
+        "recent": -0.9804226918798665
+      }
+    },
+    {
+      "id": "233-shared-trend",
+      "mode": "shared-trend",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.05850379894798364,
+        "earlier": -0.19458128078817735,
+        "recent": -0.007341490545050055
+      }
+    },
+    {
+      "id": "233-independent",
+      "mode": "independent",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.05850379894798364,
+        "earlier": -0.19458128078817735,
+        "recent": -0.007341490545050055
+      }
+    },
+    {
+      "id": "233-reversal",
+      "mode": "reversal",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.15189947399181766,
+        "earlier": 1,
+        "recent": -1
+      }
+    },
+    {
+      "id": "233-sparse",
+      "mode": "sparse",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "insufficient-aligned-support",
+      "evidence": {
+        "pairedChanges": 0,
+        "possibleChanges": 59,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      },
+      "coefficients": null
+    },
+    {
+      "id": "233-constant",
+      "mode": "constant",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "constant-change-series",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": null
+    },
+    {
+      "id": "233-single-spike",
+      "mode": "single-spike",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.029690239625949737,
+        "earlier": -0.19458128078817735,
+        "recent": 0.1599555061179088
+      }
+    },
+    {
+      "id": "233-lagged",
+      "mode": "lagged",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.054880187025131505,
+        "earlier": 0.25073891625615763,
+        "recent": -0.05494994438264739
+      }
+    },
+    {
+      "id": "359-positive",
+      "mode": "positive",
+      "expected": "positive",
+      "control": "positive",
+      "v04": "positive",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.965166569257744,
+        "earlier": 0.9448275862068966,
+        "recent": 0.9635150166852058
+      }
+    },
+    {
+      "id": "359-negative",
+      "mode": "negative",
+      "expected": "negative",
+      "control": "negative",
+      "v04": "negative",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.9751607247223846,
+        "earlier": -0.9596059113300492,
+        "recent": -0.9706340378197997
+      }
+    },
+    {
+      "id": "359-shared-trend",
+      "mode": "shared-trend",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.07422559906487435,
+        "earlier": 0.009852216748768473,
+        "recent": -0.03225806451612903
+      }
+    },
+    {
+      "id": "359-independent",
+      "mode": "independent",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.07422559906487435,
+        "earlier": 0.009852216748768473,
+        "recent": -0.03225806451612903
+      }
+    },
+    {
+      "id": "359-reversal",
+      "mode": "reversal",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.1586791350087668,
+        "earlier": 1,
+        "recent": -1
+      }
+    },
+    {
+      "id": "359-sparse",
+      "mode": "sparse",
+      "expected": "abstain",
+      "control": "negative",
+      "v04": "abstain",
+      "reason": "insufficient-aligned-support",
+      "evidence": {
+        "pairedChanges": 0,
+        "possibleChanges": 59,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      },
+      "coefficients": null
+    },
+    {
+      "id": "359-constant",
+      "mode": "constant",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "constant-change-series",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": null
+    },
+    {
+      "id": "359-single-spike",
+      "mode": "single-spike",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.032787843366452366,
+        "earlier": 0.009852216748768473,
+        "recent": 0.15951056729699667
+      }
+    },
+    {
+      "id": "359-lagged",
+      "mode": "lagged",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.06785505552308592,
+        "earlier": 0.22857142857142856,
+        "recent": -0.4745272525027809
+      }
+    },
+    {
+      "id": "503-positive",
+      "mode": "positive",
+      "expected": "positive",
+      "control": "positive",
+      "v04": "positive",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.9735242548217417,
+        "earlier": 0.9497536945812808,
+        "recent": 0.9590656284760846
+      }
+    },
+    {
+      "id": "503-negative",
+      "mode": "negative",
+      "expected": "negative",
+      "control": "negative",
+      "v04": "negative",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.975978959672706,
+        "earlier": -0.9891625615763546,
+        "recent": -0.9759733036707453
+      }
+    },
+    {
+      "id": "503-shared-trend",
+      "mode": "shared-trend",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.019871420222092345,
+        "earlier": 0.060098522167487685,
+        "recent": -0.08921023359288098
+      }
+    },
+    {
+      "id": "503-independent",
+      "mode": "independent",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.019871420222092345,
+        "earlier": 0.060098522167487685,
+        "recent": -0.08921023359288098
+      }
+    },
+    {
+      "id": "503-reversal",
+      "mode": "reversal",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.173874926943308,
+        "earlier": 1,
+        "recent": -1
+      }
+    },
+    {
+      "id": "503-sparse",
+      "mode": "sparse",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "insufficient-aligned-support",
+      "evidence": {
+        "pairedChanges": 0,
+        "possibleChanges": 59,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      },
+      "coefficients": null
+    },
+    {
+      "id": "503-constant",
+      "mode": "constant",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "constant-change-series",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": null
+    },
+    {
+      "id": "503-single-spike",
+      "mode": "single-spike",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.09526592635885447,
+        "earlier": 0.060098522167487685,
+        "recent": 0.08476084538375973
+      }
+    },
+    {
+      "id": "503-lagged",
+      "mode": "lagged",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.04161309175920514,
+        "earlier": 0.10246305418719212,
+        "recent": -0.0442714126807564
+      }
+    },
+    {
+      "id": "743-positive",
+      "mode": "positive",
+      "expected": "positive",
+      "control": "positive",
+      "v04": "positive",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.9810637054354179,
+        "earlier": 0.9758620689655172,
+        "recent": 0.9741935483870968
+      }
+    },
+    {
+      "id": "743-negative",
+      "mode": "negative",
+      "expected": "negative",
+      "control": "negative",
+      "v04": "negative",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.9783167738164816,
+        "earlier": -0.9669950738916256,
+        "recent": -0.9666295884315906
+      }
+    },
+    {
+      "id": "743-shared-trend",
+      "mode": "shared-trend",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.034307422559906486,
+        "earlier": -0.15911330049261083,
+        "recent": 0.05717463848720801
+      }
+    },
+    {
+      "id": "743-independent",
+      "mode": "independent",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.034307422559906486,
+        "earlier": -0.15911330049261083,
+        "recent": 0.05717463848720801
+      }
+    },
+    {
+      "id": "743-reversal",
+      "mode": "reversal",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.0657510227936879,
+        "earlier": 1,
+        "recent": -1
+      }
+    },
+    {
+      "id": "743-sparse",
+      "mode": "sparse",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "insufficient-aligned-support",
+      "evidence": {
+        "pairedChanges": 0,
+        "possibleChanges": 59,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      },
+      "coefficients": null
+    },
+    {
+      "id": "743-constant",
+      "mode": "constant",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "constant-change-series",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": null
+    },
+    {
+      "id": "743-single-spike",
+      "mode": "single-spike",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.025949736995908825,
+        "earlier": -0.15911330049261083,
+        "recent": 0.16618464961067853
+      }
+    },
+    {
+      "id": "743-lagged",
+      "mode": "lagged",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.09585037989479836,
+        "earlier": -0.1270935960591133,
+        "recent": -0.19021134593993325
+      }
+    },
+    {
+      "id": "907-positive",
+      "mode": "positive",
+      "expected": "positive",
+      "control": "positive",
+      "v04": "positive",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.975978959672706,
+        "earlier": 0.9635467980295567,
+        "recent": 0.9790878754171302
+      }
+    },
+    {
+      "id": "907-negative",
+      "mode": "negative",
+      "expected": "negative",
+      "control": "negative",
+      "v04": "negative",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.9748100526008182,
+        "earlier": -0.967487684729064,
+        "recent": -0.9492769744160178
+      }
+    },
+    {
+      "id": "907-shared-trend",
+      "mode": "shared-trend",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.015488018702513151,
+        "earlier": -0.1458128078817734,
+        "recent": 0.14171301446051168
+      }
+    },
+    {
+      "id": "907-independent",
+      "mode": "independent",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.015488018702513151,
+        "earlier": -0.1458128078817734,
+        "recent": 0.14171301446051168
+      }
+    },
+    {
+      "id": "907-reversal",
+      "mode": "reversal",
+      "expected": "abstain",
+      "control": "negative",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.1527177089421391,
+        "earlier": 1,
+        "recent": -1
+      }
+    },
+    {
+      "id": "907-sparse",
+      "mode": "sparse",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "insufficient-aligned-support",
+      "evidence": {
+        "pairedChanges": 0,
+        "possibleChanges": 59,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      },
+      "coefficients": null
+    },
+    {
+      "id": "907-constant",
+      "mode": "constant",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "constant-change-series",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": null
+    },
+    {
+      "id": "907-single-spike",
+      "mode": "single-spike",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.06236119228521333,
+        "earlier": -0.1458128078817734,
+        "recent": 0.2898776418242492
+      }
+    },
+    {
+      "id": "907-lagged",
+      "mode": "lagged",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.07866744593804792,
+        "earlier": -0.32068965517241377,
+        "recent": -0.007341490545050055
+      }
+    },
+    {
+      "id": "1009-positive",
+      "mode": "positive",
+      "expected": "positive",
+      "control": "positive",
+      "v04": "positive",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.9781998831092928,
+        "earlier": 0.970935960591133,
+        "recent": 0.9710789766407119
+      }
+    },
+    {
+      "id": "1009-negative",
+      "mode": "negative",
+      "expected": "negative",
+      "control": "negative",
+      "v04": "negative",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.9786674459380479,
+        "earlier": -0.9635467980295567,
+        "recent": -0.9773081201334817
+      }
+    },
+    {
+      "id": "1009-shared-trend",
+      "mode": "shared-trend",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.04658094681472823,
+        "earlier": 0.054187192118226604,
+        "recent": 0.06562847608453838
+      }
+    },
+    {
+      "id": "1009-independent",
+      "mode": "independent",
+      "expected": "abstain",
+      "control": "negative",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.04658094681472823,
+        "earlier": 0.054187192118226604,
+        "recent": 0.06562847608453838
+      }
+    },
+    {
+      "id": "1009-reversal",
+      "mode": "reversal",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.1451198129748685,
+        "earlier": 1,
+        "recent": -1
+      }
+    },
+    {
+      "id": "1009-sparse",
+      "mode": "sparse",
+      "expected": "abstain",
+      "control": "negative",
+      "v04": "abstain",
+      "reason": "insufficient-aligned-support",
+      "evidence": {
+        "pairedChanges": 0,
+        "possibleChanges": 59,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      },
+      "coefficients": null
+    },
+    {
+      "id": "1009-constant",
+      "mode": "constant",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "constant-change-series",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": null
+    },
+    {
+      "id": "1009-single-spike",
+      "mode": "single-spike",
+      "expected": "abstain",
+      "control": "negative",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.14102863822326125,
+        "earlier": 0.054187192118226604,
+        "recent": 0.2436040044493882
+      }
+    },
+    {
+      "id": "1009-lagged",
+      "mode": "lagged",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.17007597895967272,
+        "earlier": 0.041379310344827586,
+        "recent": 0.27474972191323693
+      }
+    },
+    {
+      "id": "1423-positive",
+      "mode": "positive",
+      "expected": "positive",
+      "control": "positive",
+      "v04": "positive",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.9735827001753361,
+        "earlier": 0.9684729064039409,
+        "recent": 0.9728587319243605
+      }
+    },
+    {
+      "id": "1423-negative",
+      "mode": "negative",
+      "expected": "negative",
+      "control": "negative",
+      "v04": "negative",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.9746347165400351,
+        "earlier": -0.9748768472906404,
+        "recent": -0.9688542825361512
+      }
+    },
+    {
+      "id": "1423-shared-trend",
+      "mode": "shared-trend",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.16814728229105785,
+        "earlier": 0.21674876847290642,
+        "recent": 0.16395995550611792
+      }
+    },
+    {
+      "id": "1423-independent",
+      "mode": "independent",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.16814728229105785,
+        "earlier": 0.21674876847290642,
+        "recent": 0.16395995550611792
+      }
+    },
+    {
+      "id": "1423-reversal",
+      "mode": "reversal",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.023728813559322035,
+        "earlier": 1,
+        "recent": -1
+      }
+    },
+    {
+      "id": "1423-sparse",
+      "mode": "sparse",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "insufficient-aligned-support",
+      "evidence": {
+        "pairedChanges": 0,
+        "possibleChanges": 59,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      },
+      "coefficients": null
+    },
+    {
+      "id": "1423-constant",
+      "mode": "constant",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "constant-change-series",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": null
+    },
+    {
+      "id": "1423-single-spike",
+      "mode": "single-spike",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.26674459380479254,
+        "earlier": 0.21674876847290642,
+        "recent": 0.3575083426028921
+      }
+    },
+    {
+      "id": "1423-lagged",
+      "mode": "lagged",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.02180011689070719,
+        "earlier": -0.06403940886699508,
+        "recent": 0.1399332591768632
+      }
+    },
+    {
+      "id": "2017-positive",
+      "mode": "positive",
+      "expected": "positive",
+      "control": "positive",
+      "v04": "positive",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.9684979544126242,
+        "earlier": 0.9635467980295567,
+        "recent": 0.9612903225806452
+      }
+    },
+    {
+      "id": "2017-negative",
+      "mode": "negative",
+      "expected": "negative",
+      "control": "negative",
+      "v04": "negative",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.977323202805377,
+        "earlier": -0.9842364532019704,
+        "recent": -0.9621802002224694
+      }
+    },
+    {
+      "id": "2017-shared-trend",
+      "mode": "shared-trend",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.05470485096434834,
+        "earlier": -0.08669950738916256,
+        "recent": -0.05583982202447164
+      }
+    },
+    {
+      "id": "2017-independent",
+      "mode": "independent",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.05470485096434834,
+        "earlier": -0.08669950738916256,
+        "recent": -0.05583982202447164
+      }
+    },
+    {
+      "id": "2017-reversal",
+      "mode": "reversal",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.20976037405026302,
+        "earlier": 1,
+        "recent": -1
+      }
+    },
+    {
+      "id": "2017-sparse",
+      "mode": "sparse",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "insufficient-aligned-support",
+      "evidence": {
+        "pairedChanges": 0,
+        "possibleChanges": 59,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      },
+      "coefficients": null
+    },
+    {
+      "id": "2017-constant",
+      "mode": "constant",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "constant-change-series",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": null
+    },
+    {
+      "id": "2017-single-spike",
+      "mode": "single-spike",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.056750438340151955,
+        "earlier": -0.08669950738916256,
+        "recent": 0.16662958843159065
+      }
+    },
+    {
+      "id": "2017-lagged",
+      "mode": "lagged",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.12144944476914085,
+        "earlier": 0.2,
+        "recent": 0.047830923248053395
+      }
+    },
+    {
+      "id": "2591-positive",
+      "mode": "positive",
+      "expected": "positive",
+      "control": "positive",
+      "v04": "positive",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.963822326125073,
+        "earlier": 0.9536945812807882,
+        "recent": 0.9612903225806452
+      }
+    },
+    {
+      "id": "2591-negative",
+      "mode": "negative",
+      "expected": "negative",
+      "control": "negative",
+      "v04": "negative",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.9739333722969024,
+        "earlier": -0.9733990147783251,
+        "recent": -0.9461624026696329
+      }
+    },
+    {
+      "id": "2591-shared-trend",
+      "mode": "shared-trend",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.17042665108123903,
+        "earlier": -0.15467980295566502,
+        "recent": -0.14260289210233593
+      }
+    },
+    {
+      "id": "2591-independent",
+      "mode": "independent",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.17042665108123903,
+        "earlier": -0.15467980295566502,
+        "recent": -0.14260289210233593
+      }
+    },
+    {
+      "id": "2591-reversal",
+      "mode": "reversal",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.13115137346580946,
+        "earlier": 1,
+        "recent": -1
+      }
+    },
+    {
+      "id": "2591-sparse",
+      "mode": "sparse",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "insufficient-aligned-support",
+      "evidence": {
+        "pairedChanges": 0,
+        "possibleChanges": 59,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      },
+      "coefficients": null
+    },
+    {
+      "id": "2591-constant",
+      "mode": "constant",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "constant-change-series",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": null
+    },
+    {
+      "id": "2591-single-spike",
+      "mode": "single-spike",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.07492694330800702,
+        "earlier": -0.15467980295566502,
+        "recent": 0.026473859844271412
+      }
+    },
+    {
+      "id": "2591-lagged",
+      "mode": "lagged",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.05254237288135593,
+        "earlier": -0.02019704433497537,
+        "recent": -0.07764182424916574
+      }
+    },
+    {
+      "id": "3001-positive",
+      "mode": "positive",
+      "expected": "positive",
+      "control": "positive",
+      "v04": "positive",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.9744009351256575,
+        "earlier": 0.9463054187192118,
+        "recent": 0.9768631813125696
+      }
+    },
+    {
+      "id": "3001-negative",
+      "mode": "negative",
+      "expected": "negative",
+      "control": "negative",
+      "v04": "negative",
+      "reason": null,
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.9758620689655172,
+        "earlier": -0.9660098522167487,
+        "recent": -0.9808676307007786
+      }
+    },
+    {
+      "id": "3001-shared-trend",
+      "mode": "shared-trend",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.002104032729398013,
+        "earlier": 0.0024630541871921183,
+        "recent": -0.009121245828698554
+      }
+    },
+    {
+      "id": "3001-independent",
+      "mode": "independent",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.002104032729398013,
+        "earlier": 0.0024630541871921183,
+        "recent": -0.009121245828698554
+      }
+    },
+    {
+      "id": "3001-reversal",
+      "mode": "reversal",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": -0.1597895967270602,
+        "earlier": 1,
+        "recent": -1
+      }
+    },
+    {
+      "id": "3001-sparse",
+      "mode": "sparse",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "insufficient-aligned-support",
+      "evidence": {
+        "pairedChanges": 0,
+        "possibleChanges": 59,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      },
+      "coefficients": null
+    },
+    {
+      "id": "3001-constant",
+      "mode": "constant",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "constant-change-series",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": null
+    },
+    {
+      "id": "3001-single-spike",
+      "mode": "single-spike",
+      "expected": "abstain",
+      "control": "abstain",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.05832846288720047,
+        "earlier": 0.0024630541871921183,
+        "recent": 0.0985539488320356
+      }
+    },
+    {
+      "id": "3001-lagged",
+      "mode": "lagged",
+      "expected": "abstain",
+      "control": "positive",
+      "v04": "abstain",
+      "reason": "no-replicated-association",
+      "evidence": {
+        "pairedChanges": 59,
+        "possibleChanges": 59,
+        "earlierChanges": 29,
+        "recentChanges": 30
+      },
+      "coefficients": {
+        "pooled": 0.07580362361192285,
+        "earlier": 0.14630541871921182,
+        "recent": 0.02825361512791991
+      }
+    }
+  ]
+}
