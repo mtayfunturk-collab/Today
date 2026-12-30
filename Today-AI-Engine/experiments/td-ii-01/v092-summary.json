@@ -1,0 +1,160 @@
+[
+  {
+    "mode": "stable-positive",
+    "n": 64,
+    "expected": "same-direction-same-tier",
+    "matched": 64,
+    "displays": 64,
+    "otherDisplays": 1,
+    "actual": {
+      "same-direction-same-tier": 64
+    }
+  },
+  {
+    "mode": "stable-negative",
+    "n": 64,
+    "expected": "same-direction-same-tier",
+    "matched": 64,
+    "displays": 64,
+    "otherDisplays": 0,
+    "actual": {
+      "same-direction-same-tier": 64
+    }
+  },
+  {
+    "mode": "reversal",
+    "n": 64,
+    "expected": "direction-changed",
+    "matched": 64,
+    "displays": 64,
+    "otherDisplays": 0,
+    "actual": {
+      "direction-changed": 64
+    }
+  },
+  {
+    "mode": "emergence",
+    "n": 64,
+    "expected": "newly-detected",
+    "matched": 64,
+    "displays": 64,
+    "otherDisplays": 0,
+    "actual": {
+      "newly-detected": 64
+    }
+  },
+  {
+    "mode": "not-redetected",
+    "n": 64,
+    "expected": "not-redetected",
+    "matched": 64,
+    "displays": 0,
+    "otherDisplays": 0,
+    "actual": {
+      "not-redetected": 64
+    }
+  },
+  {
+    "mode": "weaker",
+    "n": 64,
+    "expected": "weaker-evidence-tier",
+    "matched": 58,
+    "displays": 59,
+    "otherDisplays": 0,
+    "actual": {
+      "not-redetected": 5,
+      "same-direction-same-tier": 1,
+      "weaker-evidence-tier": 58
+    }
+  },
+  {
+    "mode": "stronger",
+    "n": 64,
+    "expected": "stronger-evidence-tier",
+    "matched": 57,
+    "displays": 64,
+    "otherDisplays": 0,
+    "actual": {
+      "newly-detected": 5,
+      "same-direction-same-tier": 2,
+      "stronger-evidence-tier": 57
+    }
+  },
+  {
+    "mode": "no-link",
+    "n": 64,
+    "expected": "not-detected-in-either",
+    "matched": 64,
+    "displays": 0,
+    "otherDisplays": 0,
+    "actual": {
+      "not-detected-in-either": 64
+    }
+  },
+  {
+    "mode": "recent-missing",
+    "n": 64,
+    "expected": "insufficient-recent-evidence",
+    "matched": 64,
+    "displays": 0,
+    "otherDisplays": 0,
+    "actual": {
+      "insufficient-recent-evidence": 64
+    }
+  },
+  {
+    "mode": "recent-trailing",
+    "n": 64,
+    "expected": "stale-recent-period",
+    "matched": 64,
+    "displays": 0,
+    "otherDisplays": 0,
+    "actual": {
+      "stale-recent-period": 64
+    }
+  },
+  {
+    "mode": "previous-missing",
+    "n": 64,
+    "expected": "insufficient-previous-evidence",
+    "matched": 64,
+    "displays": 64,
+    "otherDisplays": 1,
+    "actual": {
+      "insufficient-previous-evidence": 64
+    }
+  },
+  {
+    "mode": "stale",
+    "n": 64,
+    "expected": "stale-recent-period",
+    "matched": 64,
+    "displays": 0,
+    "otherDisplays": 0,
+    "actual": {
+      "stale-recent-period": 64
+    }
+  },
+  {
+    "mode": "gap",
+    "n": 64,
+    "expected": "comparison-gap",
+    "matched": 64,
+    "displays": 64,
+    "otherDisplays": 1,
+    "actual": {
+      "comparison-gap": 64
+    }
+  },
+  {
+    "mode": "previous-trailing",
+    "n": 64,
+    "expected": "insufficient-previous-evidence",
+    "matched": 64,
+    "displays": 64,
+    "otherDisplays": 0,
+    "actual": {
+      "insufficient-previous-evidence": 64
+    }
+  }
+]
