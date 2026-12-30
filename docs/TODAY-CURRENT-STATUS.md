@@ -1,5 +1,10 @@
 # Today — Ana talimata göre güncel durum
 
+## 30 Aralık 2026 — TD-II-01 v0.5
+
+TD-II-01 v0.5 — izole ölçülen sentetik bağlam duyarlılığı. 70/70 yerel hedefli test; 96 etiketli vakada 77 eşleşme, 19 eşdoğrusallık çekimserliği; 24 ayrı stres vakasında doğrusal olmayan ve ölçülmeyen ortak etken ayırt edilemedi. Önceki CI #274 native/platform bağımlılık denetimleri FAIL, tarayıcı/WebKit inceleme anında sürüyor. Üretim değişmedi; nihai kabul açık.
+
+
 ## 30 Aralık 2026 — TD-II-01 v0.4
 
 TD-II-01 v0.4 — izole sentetik Core–Health ilişki prototipi; 57/57 yerel hedefli test, 108 sentetik vaka (seviye kontrolü 69/108, prototip 108/108). Nedensellik, gerçek pilot, kalibrasyon, çoklu karşılaştırma, cihaz ve tam CI açık. v0.3 uzak CI #266 native ve platform bağımlılık auditinde FAIL, tarayıcı/WebKit PASS. Üretim değişmedi; PR #65 taslak.
