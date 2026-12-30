@@ -11,6 +11,7 @@ const required=[
  'contextual-association.test.mjs',
  'daily-demo-v095.test.mjs',
  'feedback-adaptation.test.mjs',
+ 'founder-preview-v096.test.mjs',
  'guarded-v72.test.mjs',
  'hardened-association.test.mjs',
  'independent-stress-v73.test.mjs',
