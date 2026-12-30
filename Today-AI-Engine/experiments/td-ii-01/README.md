@@ -35,3 +35,6 @@ Yalıtılmış Core–Health sentetik çift analizi, ardışık farkların sıra
 
 ## v0.5 — Bağlam duyarlılığı (30 Aralık)
 70/70 hedefli yerel test; 96 etiketli sentetik vaka 77/96, 19 eşdoğrusallık çekimserliği; 24 ayrı stres vakasında önemli yöntem sınırı. [Rapor](CONTEXTUAL-BENCHMARK.md). Nedensellik, gerçek veri, çoklu bağlam ve üretim entegrasyonu yok.
+
+## v0.6 — Geri bildirim tercihi (30 Aralık)
+84/84 hedefli yerel test; 120/120 sentetik karar, sonraki tercih uyumu 743/1440→887/1440; ayrı 24 stres vakasında 288/288→96/288. [Rapor](FEEDBACK-BENCHMARK.md). Sadece Core sunum vurgusu; gözlem, gerçek kullanıcı, sağlık, üretim ve kalıcı öğrenme değişmez.
