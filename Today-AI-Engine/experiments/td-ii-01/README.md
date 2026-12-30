@@ -71,3 +71,9 @@ TD-II-01 v0.9.3 — Kapalı sentetik ürün köprüsü: mevcut onay/context buil
 
 30 Aralık 2026 — TD-II-01 v0.9.4 — Ayrı sentetik gözlem ekranı: iki bağımsız seçim, açık inceleme, kapsam değişiminde eski kartların silinmesi, durdur/reset. 72 kapsam-senaryo-dönem birleşimi, 9 yeni test; ilk eksik adet sunumu hatası düzeltildi. 21 zorunlu test dosyası, 145/145 yerel PASS, zorunlu dosya yoksa exit 1. Platform CI'ya ayrı araştırma kapısı eklendi; audit/izinler değişmedi. Önceki CI 52785382855 platform/Android audit FAIL, iOS cancelled, browser PASS. Tarayıcı demo/fiziksel cihaz/gerçek onay ve pilot açık, #66 ayrı, v1.0/merge/deploy yok. OBSERVATION-SCREEN-V094.md.
 [Önizleme ve pilot kabul hazırlığı](OBSERVATION-SCREEN-V094.md).
+
+
+## v0.9.5 — Günlük değer akışı
+
+30 Aralık 2026 — TD-II-01 v0.9.5 — İki kurgusal gün: isteğe bağlı örnek kayıt, atlama, geri alma, reset; ayrı örnek geçmiş, nedensellik anlama kontrolü. 8 yeni test, 17/17 hedefli, 153/153 tüm deney, 22 zorunlu dosya. Loopback allowlist 3 izinli dosya 200 / 2 kapalı 404, 5 Playwright test x 2 proje eklendi; çalıştırma CI bekliyor, yerel browser yok. Önceki CI 52789775850 araştırma kapısı PASS, platform/Android/iOS audit FAIL; #66 ayrı. Kurucu protokolü, gerçek veri/cihaz/pilot/fiyat ve v1.0 açık. DAILY-LOOP-V095.md. Merge/deploy yok.
+[Kurucu deneme ve kabul planı](DAILY-LOOP-V095.md).
