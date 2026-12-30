@@ -44,3 +44,6 @@ Yalıtılmış Core–Health sentetik çift analizi, ardışık farkların sıra
 
 ## v0.7.1 — İlişki sağlamlaştırması (30 Aralık)
 97/97 yerel test. Eski ve yeni etiketli ailelerde yerleştirilmiş ilişkiler korunurken bağlantısız bildirimler 1→0 ve 3→0; 128 ayrı stres ailesinde yavaş örüntü kaybı ve gizli/değere bağlı eksik etken sınırı açık. [Rapor](HARDENED-BENCHMARK.md). Nihai kabul yok.
+
+## v0.7.2 — Ölçek, bağlam ve geri bildirim koruması (30 Aralık)
+109/109 hedefli yerel test; yavaş örüntü keşif adayları, ek kapsam kapısı, ikinci bağlam dönüşümü, sentetik inceleme/onay/reset. Önceki kümelerin tekrarı; gizli etken, yanlış keşif ve onaylı yanıltıcı geri bildirim açık. [Rapor](GUARDED-V72-BENCHMARK.md).
