@@ -1,3 +1,5 @@
+### 2026-12-30 — TD-II-05-01 — ayrı test/native bağımlılık adayı; lock denetimi platform 1→0, native 5→0. 4/4 temiz kurulum, DOM ve native araç smoke önce/sonra başarılı, 2/2 bağımlılık ağacı. CLI 8.6.0→8.7.2; runtime 8.6.0 değişmedi. Tam kaynak/CI, gerçek cihaz ve nihai onay açık.
+
 ### 2026-11-24 — Canlı kaynak için eksik yedek açılışı koruması adayı
 
 Ürün sahibinin onayıyla PR #38 `28d7763` olarak mevcut GitHub Pages kaynak dalında yayımlandı; canlı `foundation-105` dosyaları ve ayrı sentetik tarayıcı kabulü doğrulandı. Kullanıcı notun iPhone'da kaldığını bildirdi; Safari/kurulu PWA ayrımı henüz açıklanmadı. Bu yeni ayrı görev dalı, canlı dört modüllü kaynağa PR #40'ta doğrulanan dar korumayı uyarlar: Core notu kota/yazma hatasıyla bellekte kaldıysa uygulama içindeki Tam yedek açılışı durur ve dosyanın notu içermeyeceği söylenir. Önceki kayıt ve taslak korunur; anahtar/şema/restore değişmez. Kabuk `foundation-108`; yedek birim 41/41, Chromium yedek 7/7, platform 1448/1448, SW 38/38 ve statik 30/30 PASS. Uzak CI ve fiziksel kabul açık; bu koruma henüz canlıya alınmadı.
