@@ -82,6 +82,10 @@ jobs:
         if: ${{ !cancelled() && steps.install.outcome == 'success' }}
         run: node Today-AI-Engine/tests/run-tests.mjs
 
+      - name: Run TD-II-01 research experiment gate
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: node Today-AI-Engine/experiments/td-ii-01/run-experiments.mjs
+
       - name: Run Today AI integration tests
         if: ${{ !cancelled() && steps.install.outcome == 'success' }}
         run: node tests/run-nut-017.9.cjs
