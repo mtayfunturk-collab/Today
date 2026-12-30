@@ -1,5 +1,10 @@
 # Today — Ana talimata göre güncel durum
 
+## 30 Aralık 2026 — TD-II-05-01
+
+TD-II-05-01 — ayrı test/native bağımlılık adayı; lock denetimi platform 1→0, native 5→0. 4/4 temiz kurulum, DOM ve native araç smoke önce/sonra başarılı, 2/2 bağımlılık ağacı. CLI 8.6.0→8.7.2; runtime 8.6.0 değişmedi. Tam kaynak/CI, gerçek cihaz ve nihai onay açık.
+
+
 ## 24 Kasım 2026 — Yerler yerel kayıt ve v5 tam yedek (T90-261101-PO1-YER03)
 
 Durum: **Yerelde doğrulandı; uzak CI ve fiziksel kabul açık.** Taban Planlar PR #44 / `d0ea037` (PR #43 yedek hazırlığına, o da canlı kaynak `360deae`ye bağımlı); görev dalı `task/t90-261101-po1-yer03-places`. Amaç boş Yerler kartını kullanıcı girişli “Gitmek istiyorum / Gittim” kaydıyla işlevsel yapmak. Hedef `index.html`, Yerler UI/yeni store, v5 şifreli yedek dışa aktarım ve salt okunur önizleme, SW/test/katalog ve görev kaydıdır; tahmini boyut orta. İlk kullanıcı kaydı yeni `today.places.v1` anahtarını oluşturur; mevcut anahtarlar, IndexedDB, şema/migration ve diğer modül kayıtları değişmez. Ad, şehir, isteğe bağlı not/adres/HTTP(S) bağlantı kullanıcı eylemiyle girilir; GPS, otomatik ağ/AI, harita açılışı, bildirim ve üretim restore yoktur. v5 dosya 28 yerel anahtar + Nutrition veritabanını kapsar; v1–v4 eksik Yerler alanını açıkça bildirir. Bozuk/eski veri ve kota reddinde mevcut ham kayıt korunur. Kabul: ekle/düzenle/durum/sil/yeniden açılış, izin istememe, dar ekranda taşmama ve şifreli dosyada Planlar ile Yerler. Store 6/6, yedek portu 23/23, önizleme 48/48, yedek UI 42/42, statik 30/30, SW 38/38, Core katalog 12/12, otomasyon 8/8, tam platform 1531/1531, AI/Radio 336/336, benchmark 16/16 ve sentetik Chromium Yerler+yedek 10/10 PASS. Yerel WebKit bağımlılıkları eksik; uzak CI, fiziksel iPhone Safari/PWA/Windows ve canlı yayın açık. Çok sekmeli eşzamanlı düzenleme son yazan kazanır riski, üretim restore BFCache engeli ve PWA origin verilerinin otomatik taşınmaması açık. PR bağımlılık sırası #43 → #44 → bu dilim; merge/deploy ayrı onay ister. Sonraki bağımsız iş fiziksel kabul ve veri güveni kararları; yeni görünür modül işi ancak mevcut yedek/restore sınırı göz önünde tutularak açılır.
