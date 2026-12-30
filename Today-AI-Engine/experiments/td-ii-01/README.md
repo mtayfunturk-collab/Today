@@ -28,3 +28,6 @@ Mevcut kurallar ve çok dönemli gözlem farklı çıktı amaçlarına sahiptir.
 
 ## v0.3 — Eğilim ve belirsizlik (28 Aralık)
 41/41 hedefli yerel test; yeni sentetik küme 133/137, önceki v0.2 kümesi 100/137 (önceki 110/137; çekimserlik ödünleşimi). [Eğilim benchmark raporu](TREND-BENCHMARK.md). Üretim bağlantısı yok.
+
+## v0.4 — Çok değişkenli ilişki deneyi (30 Aralık)
+Yalıtılmış Core–Health sentetik çift analizi, ardışık farkların sıra korelasyonu ve iki kronolojik yarıda yön desteği. 57/57 hedefli yerel test; yeni 108 vaka kontrol 69/108, v0.4 108/108. [Rapor](ASSOCIATION-BENCHMARK.md). Sky/Radio çıkarımı, gerçek veri, nedensellik ve üretim entegrasyonu kapsam dışında.
