@@ -1,3 +1,5 @@
+### 2026-12-30 — TD-II-01 v0.4 — izole sentetik Core–Health ilişki prototipi; 57/57 yerel hedefli test, 108 sentetik vaka (seviye kontrolü 69/108, prototip 108/108). Nedensellik, gerçek pilot, kalibrasyon, çoklu karşılaştırma, cihaz ve tam CI açık. v0.3 uzak CI #266 native ve platform bağımlılık auditinde FAIL, tarayıcı/WebKit PASS. Üretim değişmedi; PR #65 taslak.
+
 ### 2026-11-24 — Canlı kaynak için eksik yedek açılışı koruması adayı
 
 Ürün sahibinin onayıyla PR #38 `28d7763` olarak mevcut GitHub Pages kaynak dalında yayımlandı; canlı `foundation-105` dosyaları ve ayrı sentetik tarayıcı kabulü doğrulandı. Kullanıcı notun iPhone'da kaldığını bildirdi; Safari/kurulu PWA ayrımı henüz açıklanmadı. Bu yeni ayrı görev dalı, canlı dört modüllü kaynağa PR #40'ta doğrulanan dar korumayı uyarlar: Core notu kota/yazma hatasıyla bellekte kaldıysa uygulama içindeki Tam yedek açılışı durur ve dosyanın notu içermeyeceği söylenir. Önceki kayıt ve taslak korunur; anahtar/şema/restore değişmez. Kabuk `foundation-108`; yedek birim 41/41, Chromium yedek 7/7, platform 1448/1448, SW 38/38 ve statik 30/30 PASS. Uzak CI ve fiziksel kabul açık; bu koruma henüz canlıya alınmadı.
