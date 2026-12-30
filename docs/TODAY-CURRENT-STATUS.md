@@ -1,5 +1,9 @@
 # Today — Ana talimata göre güncel durum
 
+## 30 Aralık 2026 — TD-II-01 v0.8
+
+TD-II-01 v0.8 — Gerçek üretim multi-window tekrar kuralı ve deneysel günlük değişim ilişkisi aynı izinli sentetik veride: 168 vaka/7 aile; negatif 48/48, diğer 120 vakada negatif bildirim 0, pozitif 24/24, 96 çekimser; eski tekrar 24/48 ve diğer 120'de 96 (farklı çıktı anlamı, yanlış alarm sayılmaz). 116/116 yerel hedefli test; izin reddi sınırları geçti. PR #66 CI 4/4 PASS, ayrı tutuldu. Üretim ve gerçek cihaz/pilot değişmedi; v1.0 açık. Rapor: PRODUCTION-COMPARISON.md.
+
 ## 30 Aralık 2026 — TD-II-01 v0.7.3
 
 TD-II-01 v0.7.3 — 111/111 yerel hedefli test; 432 yeni sentetik senaryo (192 çift aile, 144 bağlam, 96 geri bildirim). Etiketli 864 çiftte 48/48 ilişki, 0 bağlantısız kesin bildirim; bağlamda 2 kaydırılmış karesel ve 24 gizli etken ilişki korunması; 48 öneri/0 otomatik, onaylı toplam 864/1152 ile varsayılan eşit. 2.400 yerel ölçüm, mobil değil. #314 platform parse5 high, native 5 audit bulgusu (1 critical, 1 high, 3 moderate); v1.0 hazır değil.
