@@ -38,3 +38,6 @@ Yalıtılmış Core–Health sentetik çift analizi, ardışık farkların sıra
 
 ## v0.6 — Geri bildirim tercihi (30 Aralık)
 84/84 hedefli yerel test; 120/120 sentetik karar, sonraki tercih uyumu 743/1440→887/1440; ayrı 24 stres vakasında 288/288→96/288. [Rapor](FEEDBACK-BENCHMARK.md). Sadece Core sunum vurgusu; gözlem, gerçek kullanıcı, sağlık, üretim ve kalıcı öğrenme değişmez.
+
+## v0.7 — Birleşik deney envanteri (30 Aralık)
+89/89 hedefli yerel test; 192 yeni stres ailesi, 1.728 çift, 64/64 yerleştirilmiş ilişki, bir bağlantısız çift bildirimi. 4.800 yerel mikrobenchmark ölçümü; v1.0 kabul açık. [Rapor](WHOLE-SUITE-BENCHMARK.md).
