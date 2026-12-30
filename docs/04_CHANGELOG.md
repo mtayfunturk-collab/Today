@@ -1,3 +1,5 @@
+### 2026-12-30 — TD-II-01 v0.6 — yalnız sentetik Core sunum tercihi adaptasyonu. 84/84 yerel hedefli test; 120/120 karar eşleşmesi, 1.440 sonraki sentetik etikette 743→887 tercih uyumu; 24 ayrı stres vakasında 288→96 düşüş. Gerçek kullanıcı öğrenmesi, gözlem sınıfı/sağlık eşiği, üretim veya kalıcı veri değişimi yok. Önceki #281 platform/Android audit FAIL, iOS queued, tarayıcı/WebKit sürüyor; nihai kabul açık.
+
 ### 2026-12-30 — TD-II-01 v0.5 — izole ölçülen sentetik bağlam duyarlılığı. 70/70 yerel hedefli test; 96 etiketli vakada 77 eşleşme, 19 eşdoğrusallık çekimserliği; 24 ayrı stres vakasında doğrusal olmayan ve ölçülmeyen ortak etken ayırt edilemedi. Önceki CI #274 native/platform bağımlılık denetimleri FAIL, tarayıcı/WebKit inceleme anında sürüyor. Üretim değişmedi; nihai kabul açık.
 
 ### 2026-12-30 — TD-II-01 v0.4 — izole sentetik Core–Health ilişki prototipi; 57/57 yerel hedefli test, 108 sentetik vaka (seviye kontrolü 69/108, prototip 108/108). Nedensellik, gerçek pilot, kalibrasyon, çoklu karşılaştırma, cihaz ve tam CI açık. v0.3 uzak CI #266 native ve platform bağımlılık auditinde FAIL, tarayıcı/WebKit PASS. Üretim değişmedi; PR #65 taslak.
