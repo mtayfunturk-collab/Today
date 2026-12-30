@@ -21,6 +21,7 @@ const required=[
  'local-performance.test.mjs',
  'observation-screen-v094.test.mjs',
  'personal-baseline.test.mjs',
+ 'pwa-entry-v097.test.mjs',
  'production-comparison.test.mjs',
  'synthetic-benchmark.test.mjs',
  'trend-aware-baseline.test.mjs',
