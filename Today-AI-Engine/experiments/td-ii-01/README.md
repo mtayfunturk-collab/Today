@@ -31,3 +31,7 @@ Mevcut kurallar ve çok dönemli gözlem farklı çıktı amaçlarına sahiptir.
 
 ## v0.4 — Çok değişkenli ilişki deneyi (30 Aralık)
 Yalıtılmış Core–Health sentetik çift analizi, ardışık farkların sıra korelasyonu ve iki kronolojik yarıda yön desteği. 57/57 hedefli yerel test; yeni 108 vaka kontrol 69/108, v0.4 108/108. [Rapor](ASSOCIATION-BENCHMARK.md). Sky/Radio çıkarımı, gerçek veri, nedensellik ve üretim entegrasyonu kapsam dışında.
+
+
+## v0.5 — Bağlam duyarlılığı (30 Aralık)
+70/70 hedefli yerel test; 96 etiketli sentetik vaka 77/96, 19 eşdoğrusallık çekimserliği; 24 ayrı stres vakasında önemli yöntem sınırı. [Rapor](CONTEXTUAL-BENCHMARK.md). Nedensellik, gerçek veri, çoklu bağlam ve üretim entegrasyonu yok.
