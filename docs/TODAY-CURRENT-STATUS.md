@@ -1,3 +1,7 @@
+## 30 Aralık 2026 — TD-II-01 v0.9.4
+
+30 Aralık 2026 — TD-II-01 v0.9.4 — Ayrı sentetik gözlem ekranı: iki bağımsız seçim, açık inceleme, kapsam değişiminde eski kartların silinmesi, durdur/reset. 72 kapsam-senaryo-dönem birleşimi, 9 yeni test; ilk eksik adet sunumu hatası düzeltildi. 21 zorunlu test dosyası, 145/145 yerel PASS, zorunlu dosya yoksa exit 1. Platform CI'ya ayrı araştırma kapısı eklendi; audit/izinler değişmedi. Önceki CI 52785382855 platform/Android audit FAIL, iOS cancelled, browser PASS. Tarayıcı demo/fiziksel cihaz/gerçek onay ve pilot açık, #66 ayrı, v1.0/merge/deploy yok. OBSERVATION-SCREEN-V094.md.
+
 # Today — Ana talimata göre güncel durum
 
 ## 30 Aralık 2026 — TD-II-01 v0.9.3
