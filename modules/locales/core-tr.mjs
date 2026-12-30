@@ -1,6 +1,6 @@
 /** Turkish presentation copy; no language selection or storage. */
 export const CORE_TR = Object.freeze({
-  "home.title": "TODAY",
+  "home.title": "Today II",
   "home.start": "Başla",
   "home.privacy": "verileriniz sadece bu cihazda kaydedilmektedir.",
   "modules.label": "Alanlarım",
