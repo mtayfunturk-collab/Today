@@ -5,9 +5,22 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 export const NATIVE_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const APP_ROOT = path.resolve(NATIVE_ROOT, '..');
 
+// Explicit synthetic UI dependencies only; no reports, tests or founder server.
+const researchRuntime = new Set([
+  "Today-AI-Engine/experiments/td-ii-01/observation-screen-v094.mjs",
+  "Today-AI-Engine/experiments/td-ii-01/integration-preview-v093.mjs",
+  "Today-AI-Engine/experiments/td-ii-01/trend-aware-baseline.mjs",
+  "Today-AI-Engine/experiments/td-ii-01/calibration-v09.mjs",
+  "Today-AI-Engine/experiments/td-ii-01/change-aware-baseline.mjs",
+  "Today-AI-Engine/experiments/td-ii-01/personal-baseline.mjs",
+  "Today-AI-Engine/experiments/td-ii-01/guarded-multiscale.mjs",
+  "Today-AI-Engine/experiments/td-ii-01/hardened-association.mjs",
+  "Today-AI-Engine/experiments/td-ii-01/integrated-association.mjs",
+]);
 // This is an application-asset allowlist, never a recursive repository copy.
 export function isPackagedPath(name) {
   if (typeof name !== 'string' || name.includes('\\') || name.split('/').some(part => part === '..' || part.startsWith('.'))) return false;
+  if (researchRuntime.has(name)) return true;
   if (['index.html', 'backup.html', 'manifest.json', 'nutrition-unit-rules.json'].includes(name)) return true;
   if (/^(?:today-icon-v9-(?:192|512)|apple-touch-icon-v9)\.png$/.test(name)) return true;
   return /^(?:modules\/[\w/-]+\.(?:m?js)|Today-AI-Engine\/src\/[\w/-]+\.mjs|vendor\/[\w/.-]+\.js|assets\/[\w/-]+\.(?:jpg|png|svg|webp)|data\/sky-cities-15000\.json)$/.test(name);
