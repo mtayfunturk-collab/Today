@@ -1,5 +1,10 @@
 # Today — Ana talimata göre güncel durum
 
+## 30 Aralık 2026 — TD-II-01 v0.7.1
+
+TD-II-01 v0.7.1 — ilişki sağlamlaştırma; 97/97 yerel hedefli test. Önceki 192 ailede 64/64 ilişki korunarak 1→0 bağlantısız bildirim; yeni 128 etiketli ailede 64/64 ilişki, 3→0 bağlantısız bildirim; 128 ayrı stres ailesinde yavaş örüntü kaybı ve ölçülmeyen/değere bağlı eksik etken sınırlılıkları açık. Yerel P95 4.42→4.76 ms; mobil değil. Önceki #296 native/platform audit FAIL; v1.0 açık, üretim değişmedi.
+
+
 ## 30 Aralık 2026 — TD-II-01 v0.7
 
 TD-II-01 v0.7 — altı deney tekrar yürütüldü, 89/89 yerel hedefli test; 192 yeni stres ailesi/1.728 çift, 64/64 yerleştirilmiş ilişki, 1 bağlantısız otokorelasyonlu çift bildirimi. 8 girdi x 600 yerel Node ölçümü; en büyük P95 8.70 ms, maksimum 106.24 ms. Fiziksel cihaz değil; önceki #288 platform/Android audit FAIL, iOS queued, WebKit sürüyor. v1.0 hazır değil; üretim değişmedi.
