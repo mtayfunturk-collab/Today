@@ -1,0 +1,506 @@
+{
+  "calibration": {
+    "threshold": 0.3,
+    "qualified": true,
+    "cap": 0.05,
+    "grid": [
+      {
+        "threshold": 0.25,
+        "byMode": [
+          {
+            "mode": "white-null",
+            "n": 128,
+            "k": 2,
+            "upper95": 0.0551809766798172
+          },
+          {
+            "mode": "persistent-null",
+            "n": 128,
+            "k": 2,
+            "upper95": 0.0551809766798172
+          },
+          {
+            "mode": "heterogeneous-null",
+            "n": 128,
+            "k": 2,
+            "upper95": 0.0551809766798172
+          }
+        ]
+      },
+      {
+        "threshold": 0.3,
+        "byMode": [
+          {
+            "mode": "white-null",
+            "n": 128,
+            "k": 1,
+            "upper95": 0.04292625943886061
+          },
+          {
+            "mode": "persistent-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "heterogeneous-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          }
+        ]
+      },
+      {
+        "threshold": 0.35,
+        "byMode": [
+          {
+            "mode": "white-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "persistent-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "heterogeneous-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          }
+        ]
+      },
+      {
+        "threshold": 0.4,
+        "byMode": [
+          {
+            "mode": "white-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "persistent-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "heterogeneous-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          }
+        ]
+      },
+      {
+        "threshold": 0.45,
+        "byMode": [
+          {
+            "mode": "white-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "persistent-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "heterogeneous-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          }
+        ]
+      },
+      {
+        "threshold": 0.5,
+        "byMode": [
+          {
+            "mode": "white-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "persistent-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "heterogeneous-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          }
+        ]
+      },
+      {
+        "threshold": 0.55,
+        "byMode": [
+          {
+            "mode": "white-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "persistent-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "heterogeneous-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          }
+        ]
+      },
+      {
+        "threshold": 0.6,
+        "byMode": [
+          {
+            "mode": "white-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "persistent-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "heterogeneous-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          }
+        ]
+      },
+      {
+        "threshold": 0.65,
+        "byMode": [
+          {
+            "mode": "white-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "persistent-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "heterogeneous-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          }
+        ]
+      },
+      {
+        "threshold": 0.7,
+        "byMode": [
+          {
+            "mode": "white-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "persistent-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "heterogeneous-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          }
+        ]
+      },
+      {
+        "threshold": 0.75,
+        "byMode": [
+          {
+            "mode": "white-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "persistent-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "heterogeneous-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          }
+        ]
+      },
+      {
+        "threshold": 0.8,
+        "byMode": [
+          {
+            "mode": "white-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "persistent-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "heterogeneous-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          }
+        ]
+      },
+      {
+        "threshold": 0.85,
+        "byMode": [
+          {
+            "mode": "white-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "persistent-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "heterogeneous-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          }
+        ]
+      },
+      {
+        "threshold": 0.9,
+        "byMode": [
+          {
+            "mode": "white-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "persistent-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "heterogeneous-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          }
+        ]
+      },
+      {
+        "threshold": 1.01,
+        "byMode": [
+          {
+            "mode": "white-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "persistent-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          },
+          {
+            "mode": "heterogeneous-null",
+            "n": 128,
+            "k": 0,
+            "upper95": 0.029136956273508416
+          }
+        ]
+      }
+    ]
+  },
+  "holdout": [
+    {
+      "mode": "white-null",
+      "n": 128,
+      "priorTarget": 0,
+      "extraTarget": 0,
+      "targetPrior": 0,
+      "targetExploratory": 0,
+      "priorReports": 0,
+      "exploratoryReports": 0,
+      "otherReportFamilies": 0,
+      "reportFamilies": 0,
+      "nullFamilyUpper95": 0.029136956273508416,
+      "qualified": true
+    },
+    {
+      "mode": "persistent-null",
+      "n": 128,
+      "priorTarget": 0,
+      "extraTarget": 0,
+      "targetPrior": 0,
+      "targetExploratory": 0,
+      "priorReports": 0,
+      "exploratoryReports": 1,
+      "otherReportFamilies": 1,
+      "reportFamilies": 1,
+      "nullFamilyUpper95": 0.04292625943886061,
+      "qualified": true
+    },
+    {
+      "mode": "heterogeneous-null",
+      "n": 128,
+      "priorTarget": 0,
+      "extraTarget": 0,
+      "targetPrior": 0,
+      "targetExploratory": 0,
+      "priorReports": 0,
+      "exploratoryReports": 0,
+      "otherReportFamilies": 0,
+      "reportFamilies": 0,
+      "nullFamilyUpper95": 0.029136956273508416,
+      "qualified": true
+    },
+    {
+      "mode": "weak-positive",
+      "n": 64,
+      "priorTarget": 0,
+      "extraTarget": 18,
+      "targetPrior": 0,
+      "targetExploratory": 18,
+      "priorReports": 0,
+      "exploratoryReports": 18,
+      "otherReportFamilies": 0,
+      "reportFamilies": 18
+    },
+    {
+      "mode": "moderate-positive",
+      "n": 64,
+      "priorTarget": 1,
+      "extraTarget": 58,
+      "targetPrior": 1,
+      "targetExploratory": 58,
+      "priorReports": 1,
+      "exploratoryReports": 58,
+      "otherReportFamilies": 0,
+      "reportFamilies": 59
+    },
+    {
+      "mode": "moderate-negative",
+      "n": 64,
+      "priorTarget": 3,
+      "extraTarget": 54,
+      "targetPrior": 3,
+      "targetExploratory": 54,
+      "priorReports": 3,
+      "exploratoryReports": 54,
+      "otherReportFamilies": 0,
+      "reportFamilies": 57
+    },
+    {
+      "mode": "strong-positive",
+      "n": 64,
+      "priorTarget": 63,
+      "extraTarget": 0,
+      "targetPrior": 63,
+      "targetExploratory": 0,
+      "priorReports": 63,
+      "exploratoryReports": 0,
+      "otherReportFamilies": 0,
+      "reportFamilies": 63
+    },
+    {
+      "mode": "strong-negative",
+      "n": 64,
+      "priorTarget": 64,
+      "extraTarget": 0,
+      "targetPrior": 64,
+      "targetExploratory": 0,
+      "priorReports": 64,
+      "exploratoryReports": 2,
+      "otherReportFamilies": 2,
+      "reportFamilies": 64
+    },
+    {
+      "mode": "sign-change",
+      "n": 64,
+      "priorTarget": 0,
+      "extraTarget": 0,
+      "targetPrior": 0,
+      "targetExploratory": 0,
+      "priorReports": 0,
+      "exploratoryReports": 0,
+      "otherReportFamilies": 0,
+      "reportFamilies": 0
+    },
+    {
+      "mode": "missing-block",
+      "n": 64,
+      "priorTarget": 0,
+      "extraTarget": 0,
+      "targetPrior": 0,
+      "targetExploratory": 0,
+      "priorReports": 0,
+      "exploratoryReports": 0,
+      "otherReportFamilies": 0,
+      "reportFamilies": 0
+    },
+    {
+      "mode": "hidden-driver",
+      "n": 64,
+      "priorTarget": 0,
+      "extraTarget": 0,
+      "targetPrior": 64,
+      "targetExploratory": 0,
+      "priorReports": 64,
+      "exploratoryReports": 0,
+      "otherReportFamilies": 64,
+      "reportFamilies": 64
+    },
+    {
+      "mode": "shared-cycle",
+      "n": 64,
+      "priorTarget": 0,
+      "extraTarget": 0,
+      "targetPrior": 0,
+      "targetExploratory": 0,
+      "priorReports": 0,
+      "exploratoryReports": 0,
+      "otherReportFamilies": 0,
+      "reportFamilies": 0
+    }
+  ]
+}
