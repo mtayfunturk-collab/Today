@@ -53,3 +53,6 @@ Yalıtılmış Core–Health sentetik çift analizi, ardışık farkların sıra
 
 ## v0.8 — Üretim kuralıyla ortak veri karşılaştırması
 TD-II-01 v0.8 — Gerçek üretim multi-window tekrar kuralı ve deneysel günlük değişim ilişkisi aynı izinli sentetik veride: 168 vaka/7 aile; negatif 48/48, diğer 120 vakada negatif bildirim 0, pozitif 24/24, 96 çekimser; eski tekrar 24/48 ve diğer 120'de 96 (farklı çıktı anlamı, yanlış alarm sayılmaz). 116/116 yerel hedefli test; izin reddi sınırları geçti. PR #66 CI 4/4 PASS, ayrı tutuldu. Üretim ve gerçek cihaz/pilot değişmedi; v1.0 açık. Rapor: PRODUCTION-COMPARISON.md. [Rapor](PRODUCTION-COMPARISON.md).
+
+## v0.9 — Ayrık sentetik kalibrasyon ve keşif
+TD-II-01 v0.9 — 1344 sentetik aile/12096 çift; 384 null kalibrasyon, 960 ayrık seed holdout. 0.30 keşif eşiği, 384 holdout null ailede 1 keşif/0 doğrulanmış; orta ilişkiler 4/128 doğrulanmış +112 ek keşif, güçlü 127/128 doğrulanmış, negatif güçlü ailelerde 2 ek bağlantısız keşif. Gizli sürücü 64/64 betimleyici ilişki; zayıf 18/64. 121/121 yerel test. v0.8 CI eski audit engeli; #66 ayrı 4/4 PASS. Gerçek kullanıcı/fiziksel cihaz/nihai kabul açık. CALIBRATION-V09.md. [Rapor](CALIBRATION-V09.md).
