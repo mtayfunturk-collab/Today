@@ -6,10 +6,10 @@
   <meta name="referrer" content="no-referrer" />
   <meta name="theme-color" content="#0b1220" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="Today" />
+  <meta name="apple-mobile-web-app-title" content="Today II" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 
-  <title>Today</title>
+  <title>Today II</title>
 
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" href="./today-icon-v9-192.png" />
@@ -1845,6 +1845,20 @@ html[data-theme="light"] [data-view="radio"] select {color-scheme:light}
 html[data-theme="light"] #aiContextPanel select {color-scheme:light}
 @media(max-width:420px) {[data-view="radio"] .radioFilters {grid-template-columns:minmax(0,1fr)}}
 /* End PO1-UX05 */
+/* Today II: isolated home preview, themed without changing other views. */
+#homeTitle::first-letter {color:#14b8a6}
+#btnTodayIIPreview {min-height:44px;max-width:100%;white-space:normal}
+#todayIIPreview {color:var(--text);background:var(--bg0);border:1px solid var(--stroke);border-radius:20px;width:min(92vw,540px);max-height:85dvh;padding:18px;overflow:auto;box-sizing:border-box}
+#todayIIPreview::backdrop {background:rgba(0,0,0,.62)}
+#todayIIPreview h2,#todayIIPreview h3 {margin:0 0 8px}
+#todayIIPreview p {line-height:1.5;overflow-wrap:anywhere}
+#todayIIPreview label {display:block;margin:12px 0;line-height:1.5}
+#todayIIPreview select {display:block;width:100%;min-height:44px;color:var(--text);background:var(--bg0);border:1px solid var(--stroke);border-radius:10px;font:inherit;padding:8px}
+#todayIIPreview button {min-height:44px;max-width:100%;white-space:normal}
+#todayIIPreview .iiActions {display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+#todayIIPreview article {padding:12px;border:1px solid var(--stroke);border-radius:12px;margin:10px 0}
+#todayIIPreview [hidden] {display:none!important}
+
 </style>
 </head>
 
@@ -1862,10 +1876,11 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
         aria-labelledby="homeTitle"
         aria-hidden="false"
       >
-        <h1 class="title" id="homeTitle" data-view-title tabindex="-1">TODAY</h1>
+        <h1 class="title" id="homeTitle" data-view-title tabindex="-1">Today II</h1>
         <div class="sub">verileriniz sadece bu cihazda kaydedilmektedir.</div>
 
         <button class="btn" id="btnStart" type="button">Başla</button>
+        <button class="ghost" id="btnTodayIIPreview" type="button" disabled>Today II · Gözlemler (örnek)</button>
 
        <div class="build mini build" id="buildTag">build: —</div>
         <div class="status" id="statusHome" role="status" aria-live="polite" aria-atomic="true"></div>
@@ -3369,6 +3384,25 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
 
       </div>
 
+      <dialog id="todayIIPreview" aria-labelledby="todayIIPreviewTitle">
+        <h2 id="todayIIPreviewTitle">Today II</h2>
+        <p class="mini">Integrated Intelligence · Araştırma önizlemesi</p>
+        <p>Yalnız örnek veriler kullanılır. Mevcut günlük ve sağlık kayıtların okunmaz; gerçek kişisel gözlem değildir.</p>
+        <div class="iiActions"><button class="ghost" id="btnTodayIIClose" type="button">Kapat</button></div>
+        <p id="todayIIStatus" role="status" aria-live="polite">Gözlem kapalı.</p>
+        <div id="todayIIControls" hidden>
+          <label><input id="todayIIBaseline" type="checkbox"> Kişisel referans (örnek uyku)</label>
+          <label><input id="todayIIAssociation" type="checkbox"> Dönemsel ilişki (örnek Core + uyku)</label>
+          <label for="todayIIScenario">Örnek senaryo</label><select id="todayIIScenario"></select>
+          <label for="todayIIDays">Örnek dönem</label><select id="todayIIDays"></select>
+          <div class="iiActions">
+            <button class="ghost" id="btnTodayIIRun" type="button" disabled>Örneği incele</button>
+            <button class="ghost" id="btnTodayIIStop" type="button">Durdur ve temizle</button>
+          </div>
+        </div>
+        <div id="todayIICards"></div>
+        <p class="mini">Birlikte değişim, neden-sonuç veya sağlık değerlendirmesi değildir.</p>
+      </dialog>
       <div class="radioSharedHost" data-radio-mini-host></div>
     </div>
   </div>
@@ -3414,6 +3448,7 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
 <script type="module" src="./modules/core-static-copy-ui.mjs"></script>
 <script type="module" src="./modules/backup-export-ui.mjs"></script>
 <script type="module" src="./modules/ai-context-ui.mjs"></script>
+<script type="module" src="./modules/today-ii-preview-ui.mjs"></script>
 <script type="module" src="./modules/health-wearable-ui.mjs"></script>
 <script type="module" src="./modules/notification-ui.mjs"></script>
 <script type="module" src="./modules/radio-ui.mjs"></script>
