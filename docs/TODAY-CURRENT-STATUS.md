@@ -1,5 +1,10 @@
 # Today — Ana talimata göre güncel durum
 
+## 30 Aralık 2026 — TD-II-01 v0.7.2
+
+TD-II-01 v0.7.2 — çok ölçek/kapsam, ikinci bağlam dönüşümü ve sentetik öneri-onay-reset. 109/109 yerel hedefli test. Eski etiketli 192+128 ailede 64+64 ilişki korunuyor; 30 yavaş keşif adayı, 1 yanlış keşif adayı; değere bağlı eksiklikte 4→0 doğrulanmış bildirim. 12/12 doğrusal olmayan ölçülen etken risk işareti; gizli etken ayrıştırılmadı. 24 öneri, otomatik değişim 0; onaylı yanıltıcı stres 96/288. Önceki #305 WebKit/tarayıcı PASS, native/platform audit FAIL. v1.0 açık; üretim değişmedi.
+
+
 ## 30 Aralık 2026 — TD-II-01 v0.7.1
 
 TD-II-01 v0.7.1 — ilişki sağlamlaştırma; 97/97 yerel hedefli test. Önceki 192 ailede 64/64 ilişki korunarak 1→0 bağlantısız bildirim; yeni 128 etiketli ailede 64/64 ilişki, 3→0 bağlantısız bildirim; 128 ayrı stres ailesinde yavaş örüntü kaybı ve ölçülmeyen/değere bağlı eksik etken sınırlılıkları açık. Yerel P95 4.42→4.76 ms; mobil değil. Önceki #296 native/platform audit FAIL; v1.0 açık, üretim değişmedi.
