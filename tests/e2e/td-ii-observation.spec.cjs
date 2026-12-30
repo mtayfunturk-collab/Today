@@ -84,3 +84,25 @@ test('research fixture server only exposes explicit demo files, not research rep
  expect((await request.get(scope+research+'OBSERVATION-SCREEN-V094.md')).status()).toBe(404);
  expect((await request.get(scope+research+'daily-demo-v095.test.mjs')).status()).toBe(404);
 });
+test('Today app home: brand, synthetic observations, close and reopen without stale cards',async({page})=>{
+ const scope='/runs/'+randomBytes(12).toString('hex')+'/';
+ await page.goto(scope+'index.html');
+ await expect(page.locator('#homeTitle')).toHaveText('Today II');
+ await expect(page.locator('#btnTodayIIPreview')).toBeEnabled();
+ await expect(page.locator('#btnStart')).toBeVisible();
+ await page.locator('#btnTodayIIPreview').click();
+ await expect(page.locator('#todayIIPreview')).toBeVisible();
+ await expect(page.locator('#todayIIControls')).toBeVisible();
+ await expect(page.locator('#btnTodayIIRun')).toBeDisabled();
+ await page.locator('#todayIIAssociation').check();
+ await expect(page.locator('#todayIICards article')).toHaveCount(0);
+ await page.locator('#btnTodayIIRun').click();
+ await expect(page.locator('#todayIICards article')).toHaveCount(1);
+ await page.locator('#btnTodayIIClose').click();
+ await expect(page.locator('#todayIIPreview')).not.toBeVisible();
+ await page.locator('#btnTodayIIPreview').click();
+ await expect(page.locator('#todayIIAssociation')).not.toBeChecked();
+ await expect(page.locator('#todayIICards article')).toHaveCount(0);
+ await page.locator('#btnTodayIIClose').click();
+ await expect(page.locator('#btnStart')).toBeVisible();
+});
