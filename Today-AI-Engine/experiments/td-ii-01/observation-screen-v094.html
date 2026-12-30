@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Today II — Gözlem deneyi</title>
+<style>
+:root{color-scheme:light;font-family:system-ui,sans-serif;background:#f4f7f7;color:#142536}
+*{box-sizing:border-box}body{margin:0}main{max-width:540px;margin:auto;padding:24px 18px 40px}header{padding:4px 0 22px}h1{font-size:2rem;letter-spacing:-.06em;margin:0}h1 span{color:#087d80}header p{font: .75rem ui-monospace,monospace;letter-spacing:.1em;margin:5px 0}h2{font-size:1.2rem;margin:0 0 8px}h3{font-size:1rem;margin:0 0 5px}p{line-height:1.5;margin:8px 0}section,fieldset,article{background:white;border:1px solid #d9e3e4;border-radius:16px;padding:16px;margin:0 0 12px}legend{font-weight:650}label{display:block;margin:12px 0;line-height:1.5}input{accent-color:#087d80;width:18px;height:18px;vertical-align:middle;margin-right:8px}select,button{font:inherit;border:1px solid #a9bbbe;padding:12px;border-radius:10px}select{width:100%;background:#fff;color:inherit}button{cursor:pointer;font-weight:650;min-height:44px}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #087d80;outline-offset:3px}.actions{display:flex;gap:8px;flex-wrap:wrap}.actions button{flex:1}#run{background:#087d80;color:white;border-color:#087d80}#run:disabled{background:#dce5e5;color:#506060;border-color:#dce5e5;cursor:default}#revoke{background:white;color:#142536}small{display:block;line-height:1.5;color:#435962}.tag{font-size:.8rem;font-weight:700;color:#075861}article{border-left:4px solid #087d80}article strong{display:block;margin:6px 0;font-size:1.1rem}
+</style>
+<script type="module" src="./observation-screen-dom-v094.mjs"></script>
+</head>
+<body><main>
+<header><h1><span>T</span>oday II</h1><p>INTEGRATED INTELLIGENCE</p></header>
+<section><span class="tag">Araştırma önizlemesi · Yalnız örnek veriler</span><h2>Gözlemlerim</h2><p>Bu ekran gerçek kayıtlarını okumaz. Seçimler geçicidir; kişisel veri ve cihaz izni kullanılmaz.</p></section>
+<fieldset><legend>Örnek analizleri seç</legend>
+<label><input type="checkbox" id="baseline">Kişisel referans (örnek uyku)</label>
+<label><input type="checkbox" id="association">Dönemsel ilişki (örnek Core + uyku)</label>
+<label for="scenario">Örnek senaryo</label><select id="scenario"></select>
+<label for="days">Gözlem dönemi</label><select id="days"></select>
+<div class="actions"><button id="run" disabled>Örneği incele</button><button id="revoke">Durdur ve temizle</button></div></fieldset>
+<section aria-labelledby="results-title"><h2 id="results-title">Gözlem sonucu</h2><p id="status" role="status">Gözlem kapalı.</p><div id="cards"></div><small>Sonuçlar örnek dönemi betimler; neden-sonuç, sağlık değerlendirmesi veya tahmin değildir.</small></section>
+</main></body></html>
