@@ -77,3 +77,9 @@ TD-II-01 v0.9.3 — Kapalı sentetik ürün köprüsü: mevcut onay/context buil
 
 30 Aralık 2026 — TD-II-01 v0.9.5 — İki kurgusal gün: isteğe bağlı örnek kayıt, atlama, geri alma, reset; ayrı örnek geçmiş, nedensellik anlama kontrolü. 8 yeni test, 17/17 hedefli, 153/153 tüm deney, 22 zorunlu dosya. Loopback allowlist 3 izinli dosya 200 / 2 kapalı 404, 5 Playwright test x 2 proje eklendi; çalıştırma CI bekliyor, yerel browser yok. Önceki CI 52789775850 araştırma kapısı PASS, platform/Android/iOS audit FAIL; #66 ayrı. Kurucu protokolü, gerçek veri/cihaz/pilot/fiyat ve v1.0 açık. DAILY-LOOP-V095.md. Merge/deploy yok.
 [Kurucu deneme ve kabul planı](DAILY-LOOP-V095.md).
+
+
+## v0.9.6 — Taşınabilir kurucu önizlemesi
+
+30 Aralık 2026 — TD-II-01 v0.9.6 — Taşınabilir sentetik kurucu önizlemesi: 15 pinned runtime blob, 17 SHA-256 doğrulamalı dosya + manifest; ZIP çıkarma ve HTTP 200 doğrulandı. Loopback varsayılan, isteğe bağlı açık özel LAN IPv4, sabit GET allowlist, CSP ve sıfır üretim veri/izin. İlk 2/4 ağ arayüzü sorgusu hatası düzeltildi, 4/4 hedefli, 157/157 tüm deney; 23 test dosyası. Önceki CI 52791456295 research PASS, platform/Android audit FAIL, iOS cancelled, browser henüz sonuçlanmadı. Gerçek iPhone/LAN ve kurucu kabulü, #66, gerçek pilot/v1.0 açık. FOUNDER-PREVIEW-V096.md. Merge/deploy yok.
+[Kurulum ve kabul protokolü](FOUNDER-PREVIEW-V096.md).
