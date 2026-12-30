@@ -65,3 +65,9 @@ TD-II-01 v0.9.2 — 896 sentetik iki dönemli aile/16128 çift-dönem, 883/896 h
 
 ## v0.9.3 — Kapalı sentetik ürün köprüsü
 TD-II-01 v0.9.3 — Kapalı sentetik ürün köprüsü: mevcut onay/context builder ve multi-window, v0.3 kişisel referans + v0.9 ilişki. 256 nominal +128 politika kombinasyonu, 128/128 politika (32 kapalı,52 ret,44 preview); 64 belirgin yön,96 abstain,32 eksik gün,32 aykırı hedef. İlk matris tüm kaynaklar kapalıysa ret beklentisini düzeltir; 136/136 son yerel test. 53 kaynak blob eşit. 180 gün/bağlam/öğrenme/devreye alma, gerçek cihaz/pilot, #66 ve v1.0 açık. INTEGRATION-PREVIEW-V093.md. [Rapor](INTEGRATION-PREVIEW-V093.md).
+
+
+## v0.9.4 — Gözlem ekranı ve ortak test kapısı
+
+30 Aralık 2026 — TD-II-01 v0.9.4 — Ayrı sentetik gözlem ekranı: iki bağımsız seçim, açık inceleme, kapsam değişiminde eski kartların silinmesi, durdur/reset. 72 kapsam-senaryo-dönem birleşimi, 9 yeni test; ilk eksik adet sunumu hatası düzeltildi. 21 zorunlu test dosyası, 145/145 yerel PASS, zorunlu dosya yoksa exit 1. Platform CI'ya ayrı araştırma kapısı eklendi; audit/izinler değişmedi. Önceki CI 52785382855 platform/Android audit FAIL, iOS cancelled, browser PASS. Tarayıcı demo/fiziksel cihaz/gerçek onay ve pilot açık, #66 ayrı, v1.0/merge/deploy yok. OBSERVATION-SCREEN-V094.md.
+[Önizleme ve pilot kabul hazırlığı](OBSERVATION-SCREEN-V094.md).
