@@ -20,7 +20,7 @@
     "@capgo/capacitor-health": "8.11.13"
   },
   "devDependencies": {
-    "@capacitor/cli": "8.6.0",
+    "@capacitor/cli": "8.7.2",
     "esbuild": "0.28.2"
   }
 }

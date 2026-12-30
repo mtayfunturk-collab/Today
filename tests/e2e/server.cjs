@@ -8,9 +8,12 @@ const revisions = new Map();
 const rootFiles = new Set([
   "index.html", "backup.html", "sw.js", "manifest.json", "storage.js", "version.js",
   "health-hub.js", "nutrition-unit-rules.json", "today-icon-v9-192.png",
-  "today-icon-v9-512.png", "apple-touch-icon-v9.png"
+  "today-icon-v9-512.png", "apple-touch-icon-v9.png",
+  "today-ii-icon-192.png", "today-ii-icon-512.png", "apple-touch-icon-ii.png"
 ]);
 const runtimeDirectories = /^(?:modules|assets|vendor|data|contracts|Today-AI-Engine\/src)\//;
+// Closed research demo dependencies; never serve the whole experiment directory.
+const researchFiles = new Set(["observation-screen-v094.html", "observation-screen-dom-v094.mjs", "observation-screen-v094.mjs", "daily-demo-v095.mjs", "integration-preview-v093.mjs", "trend-aware-baseline.mjs", "calibration-v09.mjs", "change-aware-baseline.mjs", "personal-baseline.mjs", "guarded-multiscale.mjs", "hardened-association.mjs", "integrated-association.mjs"].map(name => "Today-AI-Engine/experiments/td-ii-01/" + name));
 const mime = {
   ".html": "text/html; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
@@ -42,7 +45,7 @@ const server = http.createServer(async (request, response) => {
     const [scope, relativePath] = [scopedPath[1], decodeURIComponent(scopedPath[2]) || "index.html"];
     const parts = relativePath.split("/");
     if (parts.some(part => !part || part.startsWith(".")) ||
-        (!rootFiles.has(relativePath) && !runtimeDirectories.test(relativePath))) {
+        (!rootFiles.has(relativePath) && !researchFiles.has(relativePath) && !runtimeDirectories.test(relativePath))) {
       response.writeHead(404).end();
       return;
     }

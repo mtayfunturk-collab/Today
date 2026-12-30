@@ -1,0 +1,2730 @@
+{
+  "suite": "context-v0.5-synthetic",
+  "scored": {
+    "n": 96,
+    "matches": 77,
+    "retained": 24,
+    "sensitive": 5,
+    "abstain": 67,
+    "rawAssociation": 84
+  },
+  "byMode": {
+    "common-driver": {
+      "n": 12,
+      "matches": 0,
+      "retained": 0,
+      "sensitive": 0,
+      "abstain": 12,
+      "rawAssociation": 12
+    },
+    "retained-positive": {
+      "n": 12,
+      "matches": 12,
+      "retained": 12,
+      "sensitive": 0,
+      "abstain": 0,
+      "rawAssociation": 12
+    },
+    "retained-negative": {
+      "n": 12,
+      "matches": 12,
+      "retained": 12,
+      "sensitive": 0,
+      "abstain": 0,
+      "rawAssociation": 12
+    },
+    "unrelated": {
+      "n": 12,
+      "matches": 12,
+      "retained": 0,
+      "sensitive": 0,
+      "abstain": 12,
+      "rawAssociation": 0
+    },
+    "sparse-context": {
+      "n": 12,
+      "matches": 12,
+      "retained": 0,
+      "sensitive": 0,
+      "abstain": 12,
+      "rawAssociation": 12
+    },
+    "constant-context": {
+      "n": 12,
+      "matches": 12,
+      "retained": 0,
+      "sensitive": 0,
+      "abstain": 12,
+      "rawAssociation": 12
+    },
+    "collinear-context": {
+      "n": 12,
+      "matches": 12,
+      "retained": 0,
+      "sensitive": 0,
+      "abstain": 12,
+      "rawAssociation": 12
+    },
+    "direction-reversal": {
+      "n": 12,
+      "matches": 5,
+      "retained": 0,
+      "sensitive": 5,
+      "abstain": 7,
+      "rawAssociation": 12
+    },
+    "nonlinear-common-driver": {
+      "n": 12,
+      "matches": 0,
+      "retained": 12,
+      "sensitive": 0,
+      "abstain": 0,
+      "rawAssociation": 12
+    },
+    "irrelevant-observed-context": {
+      "n": 12,
+      "matches": 0,
+      "retained": 12,
+      "sensitive": 0,
+      "abstain": 0,
+      "rawAssociation": 12
+    }
+  },
+  "rows": [
+    {
+      "id": "29-common-driver",
+      "mode": "common-driver",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "29-retained-positive",
+      "mode": "retained-positive",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9939873417721519,
+          "earlier": 0.9947368421052631,
+          "recent": 0.9868667917448405
+        },
+        "adjusted": {
+          "pooled": 0.9935626098767428,
+          "earlier": 0.9942242176989873,
+          "recent": 0.9859397320022083
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "29-retained-negative",
+      "mode": "retained-negative",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": -0.9932083739045764,
+          "earlier": -0.9902834008097166,
+          "recent": -0.9932457786116323
+        },
+        "adjusted": {
+          "pooled": -0.9925763498826017,
+          "earlier": -0.9897136150784818,
+          "recent": -0.9926938803470223
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "29-unrelated",
+      "mode": "unrelated",
+      "expected": "abstain",
+      "v04": "abstain",
+      "v05": "abstain",
+      "reason": "no-replicated-original-association",
+      "coefficients": {
+        "raw": {
+          "pooled": 0.0014605647517039922,
+          "earlier": -0.05344129554655871,
+          "recent": 0.016697936210131333
+        },
+        "adjusted": {
+          "pooled": -0.006846350605271272,
+          "earlier": -0.055034485195183155,
+          "recent": 0.018171225892001718
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "29-sparse-context",
+      "mode": "sparse-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "insufficient-context-support",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 0,
+        "possibleChanges": 79,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      }
+    },
+    {
+      "id": "29-constant-context",
+      "mode": "constant-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "constant-change-series",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "29-collinear-context",
+      "mode": "collinear-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "29-direction-reversal",
+      "mode": "direction-reversal",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "29-nonlinear-common-driver",
+      "mode": "nonlinear-common-driver",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9210321324245375,
+          "earlier": 0.9263157894736842,
+          "recent": 0.9086303939962477
+        },
+        "adjusted": {
+          "pooled": 0.9212143942530541,
+          "earlier": 0.9271448440246254,
+          "recent": 0.9085760456038049
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "29-irrelevant-observed-context",
+      "mode": "irrelevant-observed-context",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9878773125608569,
+          "earlier": 0.9848178137651822,
+          "recent": 0.9859287054409006
+        },
+        "adjusted": {
+          "pooled": 0.9877153428235785,
+          "earlier": 0.9840100798072632,
+          "recent": 0.9858929239383836
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "83-common-driver",
+      "mode": "common-driver",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "83-retained-positive",
+      "mode": "retained-positive",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.994985394352483,
+          "earlier": 0.9949392712550608,
+          "recent": 0.9926829268292683
+        },
+        "adjusted": {
+          "pooled": 0.9945389481441027,
+          "earlier": 0.9951897518830363,
+          "recent": 0.9913288675465107
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "83-retained-negative",
+      "mode": "retained-negative",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": -0.9959104186952288,
+          "earlier": -0.9945344129554656,
+          "recent": -0.9947467166979362
+        },
+        "adjusted": {
+          "pooled": -0.995576443075938,
+          "earlier": -0.9946319384655441,
+          "recent": -0.993637069066266
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "83-unrelated",
+      "mode": "unrelated",
+      "expected": "abstain",
+      "v04": "abstain",
+      "v05": "abstain",
+      "reason": "no-replicated-original-association",
+      "coefficients": {
+        "raw": {
+          "pooled": 0.04892891918208374,
+          "earlier": -0.09736842105263158,
+          "recent": 0.09099437148217636
+        },
+        "adjusted": {
+          "pooled": 0.046815228948044206,
+          "earlier": -0.06457656282587952,
+          "recent": 0.1253626979700584
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "83-sparse-context",
+      "mode": "sparse-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "insufficient-context-support",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 0,
+        "possibleChanges": 79,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      }
+    },
+    {
+      "id": "83-constant-context",
+      "mode": "constant-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "constant-change-series",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "83-collinear-context",
+      "mode": "collinear-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "83-direction-reversal",
+      "mode": "direction-reversal",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "83-nonlinear-common-driver",
+      "mode": "nonlinear-common-driver",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9466163583252191,
+          "earlier": 0.9619433198380567,
+          "recent": 0.90093808630394
+        },
+        "adjusted": {
+          "pooled": 0.9453935143253008,
+          "earlier": 0.9623483533462299,
+          "recent": 0.8947887115048386
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "83-irrelevant-observed-context",
+      "mode": "irrelevant-observed-context",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9888266796494645,
+          "earlier": 0.9880566801619434,
+          "recent": 0.9818011257035647
+        },
+        "adjusted": {
+          "pooled": 0.9888611018326694,
+          "earlier": 0.9883233403908172,
+          "recent": 0.9823919108510111
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "151-common-driver",
+      "mode": "common-driver",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "151-retained-positive",
+      "mode": "retained-positive",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9946689386562805,
+          "earlier": 0.9902834008097166,
+          "recent": 0.9945590994371483
+        },
+        "adjusted": {
+          "pooled": 0.9943911816454678,
+          "earlier": 0.9898760531623594,
+          "recent": 0.9943209485793363
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "151-retained-negative",
+      "mode": "retained-negative",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": -0.9958860759493671,
+          "earlier": -0.9941295546558705,
+          "recent": -0.9956848030018761
+        },
+        "adjusted": {
+          "pooled": -0.9956620797590714,
+          "earlier": -0.9938764011477236,
+          "recent": -0.9955951771311293
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "151-unrelated",
+      "mode": "unrelated",
+      "expected": "abstain",
+      "v04": "abstain",
+      "v05": "abstain",
+      "reason": "no-replicated-original-association",
+      "coefficients": {
+        "raw": {
+          "pooled": 0.026557935735150924,
+          "earlier": -0.17753036437246963,
+          "recent": 0.16660412757973733
+        },
+        "adjusted": {
+          "pooled": 0.02922655700863766,
+          "earlier": -0.17512323932186555,
+          "recent": 0.16795640423827524
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "151-sparse-context",
+      "mode": "sparse-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "insufficient-context-support",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 0,
+        "possibleChanges": 79,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      }
+    },
+    {
+      "id": "151-constant-context",
+      "mode": "constant-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "constant-change-series",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "151-collinear-context",
+      "mode": "collinear-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "151-direction-reversal",
+      "mode": "direction-reversal",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "context-sensitive",
+      "reason": "adjusted-direction-reversal",
+      "coefficients": {
+        "raw": {
+          "pooled": 0.775730282375852,
+          "earlier": 0.7746963562753036,
+          "recent": 0.7628517823639774
+        },
+        "adjusted": {
+          "pooled": -0.8817944520007591,
+          "earlier": -0.6924939662059908,
+          "recent": -0.8524926299146927
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "151-nonlinear-common-driver",
+      "mode": "nonlinear-common-driver",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9056718597857838,
+          "earlier": 0.8868421052631579,
+          "recent": 0.9048780487804878
+        },
+        "adjusted": {
+          "pooled": 0.9057658790170676,
+          "earlier": 0.8851027037487843,
+          "recent": 0.9048102244872233
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "151-irrelevant-observed-context",
+      "mode": "irrelevant-observed-context",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9866114897760467,
+          "earlier": 0.9769230769230769,
+          "recent": 0.9857410881801125
+        },
+        "adjusted": {
+          "pooled": 0.986002541653148,
+          "earlier": 0.977277582229356,
+          "recent": 0.9837962627280475
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "271-common-driver",
+      "mode": "common-driver",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "271-retained-positive",
+      "mode": "retained-positive",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9918695228821811,
+          "earlier": 0.9888663967611336,
+          "recent": 0.9896810506566605
+        },
+        "adjusted": {
+          "pooled": 0.9912823817573286,
+          "earlier": 0.9879494827513228,
+          "recent": 0.9891396421316789
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "271-retained-negative",
+      "mode": "retained-negative",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": -0.9920155793573515,
+          "earlier": -0.9927125506072875,
+          "recent": -0.9814258911819888
+        },
+        "adjusted": {
+          "pooled": -0.9914097119471654,
+          "earlier": -0.9920525882894322,
+          "recent": -0.9808814215605183
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "271-unrelated",
+      "mode": "unrelated",
+      "expected": "abstain",
+      "v04": "abstain",
+      "v05": "abstain",
+      "reason": "no-replicated-original-association",
+      "coefficients": {
+        "raw": {
+          "pooled": 0.06609055501460565,
+          "earlier": 0.13238866396761134,
+          "recent": -0.05872420262664165
+        },
+        "adjusted": {
+          "pooled": 0.061988147419704195,
+          "earlier": 0.13011537469660084,
+          "recent": -0.05841752546959995
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "271-sparse-context",
+      "mode": "sparse-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "insufficient-context-support",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 0,
+        "possibleChanges": 79,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      }
+    },
+    {
+      "id": "271-constant-context",
+      "mode": "constant-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "constant-change-series",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "271-collinear-context",
+      "mode": "collinear-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "271-direction-reversal",
+      "mode": "direction-reversal",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "271-nonlinear-common-driver",
+      "mode": "nonlinear-common-driver",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9275073028237585,
+          "earlier": 0.9467611336032389,
+          "recent": 0.9058161350844278
+        },
+        "adjusted": {
+          "pooled": 0.9263130635972769,
+          "earlier": 0.9467509189424587,
+          "recent": 0.8980616269436387
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "271-irrelevant-observed-context",
+      "mode": "irrelevant-observed-context",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9877069133398247,
+          "earlier": 0.9777327935222672,
+          "recent": 0.9834896810506567
+        },
+        "adjusted": {
+          "pooled": 0.9877223232730403,
+          "earlier": 0.9778370168160099,
+          "recent": 0.9837396918793242
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "419-common-driver",
+      "mode": "common-driver",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "419-retained-positive",
+      "mode": "retained-positive",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9940360272638754,
+          "earlier": 0.9917004048582996,
+          "recent": 0.9936210131332083
+        },
+        "adjusted": {
+          "pooled": 0.9940637101892877,
+          "earlier": 0.9909405978112714,
+          "recent": 0.9939399106349455
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "419-retained-negative",
+      "mode": "retained-negative",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": -0.9929892891918208,
+          "earlier": -0.9925101214574898,
+          "recent": -0.9870544090056285
+        },
+        "adjusted": {
+          "pooled": -0.9933580677099022,
+          "earlier": -0.9919264860196638,
+          "recent": -0.9872694575751833
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "419-unrelated",
+      "mode": "unrelated",
+      "expected": "abstain",
+      "v04": "abstain",
+      "v05": "abstain",
+      "reason": "no-replicated-original-association",
+      "coefficients": {
+        "raw": {
+          "pooled": -0.01307205452775073,
+          "earlier": -0.15384615384615385,
+          "recent": 0.06791744840525328
+        },
+        "adjusted": {
+          "pooled": 0.015541337112484222,
+          "earlier": -0.16713301373948677,
+          "recent": 0.13989118919080304
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "419-sparse-context",
+      "mode": "sparse-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "insufficient-context-support",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 0,
+        "possibleChanges": 79,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      }
+    },
+    {
+      "id": "419-constant-context",
+      "mode": "constant-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "constant-change-series",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "419-collinear-context",
+      "mode": "collinear-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "419-direction-reversal",
+      "mode": "direction-reversal",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "context-sensitive",
+      "reason": "adjusted-direction-reversal",
+      "coefficients": {
+        "raw": {
+          "pooled": 0.7894595910418695,
+          "earlier": 0.8006072874493927,
+          "recent": 0.750093808630394
+        },
+        "adjusted": {
+          "pooled": -0.793557821921875,
+          "earlier": -0.7587568465006213,
+          "recent": -0.6005484752666731
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "419-nonlinear-common-driver",
+      "mode": "nonlinear-common-driver",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9277750730282376,
+          "earlier": 0.9224696356275304,
+          "recent": 0.899249530956848
+        },
+        "adjusted": {
+          "pooled": 0.928700172436911,
+          "earlier": 0.9221488868616406,
+          "recent": 0.8922520786151018
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "419-irrelevant-observed-context",
+      "mode": "irrelevant-observed-context",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9873417721518988,
+          "earlier": 0.9848178137651822,
+          "recent": 0.9846153846153847
+        },
+        "adjusted": {
+          "pooled": 0.9875973225713299,
+          "earlier": 0.9848227652965991,
+          "recent": 0.9847992238365937
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "619-common-driver",
+      "mode": "common-driver",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "619-retained-positive",
+      "mode": "retained-positive",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9937439143135346,
+          "earlier": 0.9908906882591093,
+          "recent": 0.9949343339587242
+        },
+        "adjusted": {
+          "pooled": 0.9932677436320406,
+          "earlier": 0.9905037781222438,
+          "recent": 0.9946969938434221
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "619-retained-negative",
+      "mode": "retained-negative",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": -0.9944985394352482,
+          "earlier": -0.9912955465587044,
+          "recent": -0.9917448405253283
+        },
+        "adjusted": {
+          "pooled": -0.9940789673474757,
+          "earlier": -0.9906803317651369,
+          "recent": -0.9910574004887761
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "619-unrelated",
+      "mode": "unrelated",
+      "expected": "abstain",
+      "v04": "abstain",
+      "v05": "abstain",
+      "reason": "no-replicated-original-association",
+      "coefficients": {
+        "raw": {
+          "pooled": 0.10501460564751704,
+          "earlier": 0.2074898785425101,
+          "recent": -0.038461538461538464
+        },
+        "adjusted": {
+          "pooled": 0.10274237277135105,
+          "earlier": 0.200970010669144,
+          "recent": -0.03800217582417762
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "619-sparse-context",
+      "mode": "sparse-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "insufficient-context-support",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 0,
+        "possibleChanges": 79,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      }
+    },
+    {
+      "id": "619-constant-context",
+      "mode": "constant-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "constant-change-series",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "619-collinear-context",
+      "mode": "collinear-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "619-direction-reversal",
+      "mode": "direction-reversal",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "619-nonlinear-common-driver",
+      "mode": "nonlinear-common-driver",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9522151898734177,
+          "earlier": 0.959919028340081,
+          "recent": 0.9384615384615385
+        },
+        "adjusted": {
+          "pooled": 0.9519421821799885,
+          "earlier": 0.9592698874348793,
+          "recent": 0.938407131822774
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "619-irrelevant-observed-context",
+      "mode": "irrelevant-observed-context",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9882911392405064,
+          "earlier": 0.9888663967611336,
+          "recent": 0.9896810506566605
+        },
+        "adjusted": {
+          "pooled": 0.9884357985343469,
+          "earlier": 0.9896347477717293,
+          "recent": 0.9895819976380958
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "811-common-driver",
+      "mode": "common-driver",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "811-retained-positive",
+      "mode": "retained-positive",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9908714703018501,
+          "earlier": 0.9876518218623481,
+          "recent": 0.9889305816135084
+        },
+        "adjusted": {
+          "pooled": 0.9903516974531568,
+          "earlier": 0.9871504036539954,
+          "recent": 0.9877270743648641
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "811-retained-negative",
+      "mode": "retained-negative",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": -0.9918938656280428,
+          "earlier": -0.9919028340080972,
+          "recent": -0.9878048780487805
+        },
+        "adjusted": {
+          "pooled": -0.9912376767489804,
+          "earlier": -0.9914518404029735,
+          "recent": -0.9869063218705536
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "811-unrelated",
+      "mode": "unrelated",
+      "expected": "abstain",
+      "v04": "abstain",
+      "v05": "abstain",
+      "reason": "no-replicated-original-association",
+      "coefficients": {
+        "raw": {
+          "pooled": -0.1112950340798442,
+          "earlier": -0.13522267206477734,
+          "recent": -0.06923076923076923
+        },
+        "adjusted": {
+          "pooled": -0.11187480619800709,
+          "earlier": -0.13578971216381122,
+          "recent": -0.06785876360116005
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "811-sparse-context",
+      "mode": "sparse-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "insufficient-context-support",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 0,
+        "possibleChanges": 79,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      }
+    },
+    {
+      "id": "811-constant-context",
+      "mode": "constant-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "constant-change-series",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "811-collinear-context",
+      "mode": "collinear-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "811-direction-reversal",
+      "mode": "direction-reversal",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "811-nonlinear-common-driver",
+      "mode": "nonlinear-common-driver",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9237585199610516,
+          "earlier": 0.9044534412955466,
+          "recent": 0.9298311444652908
+        },
+        "adjusted": {
+          "pooled": 0.9207833271410817,
+          "earlier": 0.8817483629867571,
+          "recent": 0.9292317486647017
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "811-irrelevant-observed-context",
+      "mode": "irrelevant-observed-context",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.987049659201558,
+          "earlier": 0.9815789473684211,
+          "recent": 0.9857410881801125
+        },
+        "adjusted": {
+          "pooled": 0.9870479781988887,
+          "earlier": 0.9814922959068687,
+          "recent": 0.9856838725011384
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "1223-common-driver",
+      "mode": "common-driver",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "1223-retained-positive",
+      "mode": "retained-positive",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9920155793573515,
+          "earlier": 0.9917004048582996,
+          "recent": 0.9919324577861163
+        },
+        "adjusted": {
+          "pooled": 0.9919055390252883,
+          "earlier": 0.9916840271776042,
+          "recent": 0.9920153423272731
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "1223-retained-negative",
+      "mode": "retained-negative",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": -0.991333982473223,
+          "earlier": -0.9854251012145749,
+          "recent": -0.9943714821763602
+        },
+        "adjusted": {
+          "pooled": -0.9912130187193772,
+          "earlier": -0.9855517501760502,
+          "recent": -0.9943041385630188
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "1223-unrelated",
+      "mode": "unrelated",
+      "expected": "abstain",
+      "v04": "abstain",
+      "v05": "abstain",
+      "reason": "no-replicated-original-association",
+      "coefficients": {
+        "raw": {
+          "pooled": -0.0189873417721519,
+          "earlier": -0.09433198380566801,
+          "recent": 0.09362101313320825
+        },
+        "adjusted": {
+          "pooled": -0.018377135590622633,
+          "earlier": -0.11186694151078276,
+          "recent": 0.0973500179936634
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "1223-sparse-context",
+      "mode": "sparse-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "insufficient-context-support",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 0,
+        "possibleChanges": 79,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      }
+    },
+    {
+      "id": "1223-constant-context",
+      "mode": "constant-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "constant-change-series",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "1223-collinear-context",
+      "mode": "collinear-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "1223-direction-reversal",
+      "mode": "direction-reversal",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "context-sensitive",
+      "reason": "adjusted-direction-reversal",
+      "coefficients": {
+        "raw": {
+          "pooled": 0.7678675754625122,
+          "earlier": 0.7797570850202429,
+          "recent": 0.7435272045028143
+        },
+        "adjusted": {
+          "pooled": -0.8310851866678729,
+          "earlier": -0.7360546686096286,
+          "recent": -0.8113488643427968
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "1223-nonlinear-common-driver",
+      "mode": "nonlinear-common-driver",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9030915287244401,
+          "earlier": 0.8902834008097166,
+          "recent": 0.9176360225140713
+        },
+        "adjusted": {
+          "pooled": 0.901431322925316,
+          "earlier": 0.8727545643706093,
+          "recent": 0.9176240026696882
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "1223-irrelevant-observed-context",
+      "mode": "irrelevant-observed-context",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9873904576436222,
+          "earlier": 0.9779352226720648,
+          "recent": 0.9870544090056285
+        },
+        "adjusted": {
+          "pooled": 0.9875171579819892,
+          "earlier": 0.9779600337889266,
+          "recent": 0.9872253076262545
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "1693-common-driver",
+      "mode": "common-driver",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "1693-retained-positive",
+      "mode": "retained-positive",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9932327166504382,
+          "earlier": 0.9908906882591093,
+          "recent": 0.9913696060037523
+        },
+        "adjusted": {
+          "pooled": 0.9928769421257816,
+          "earlier": 0.9906915193410762,
+          "recent": 0.990905172125766
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "1693-retained-negative",
+      "mode": "retained-negative",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": -0.993695228821811,
+          "earlier": -0.9965587044534413,
+          "recent": -0.9872420262664166
+        },
+        "adjusted": {
+          "pooled": -0.9933496660743749,
+          "earlier": -0.9964267780501427,
+          "recent": -0.9869097843389845
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "1693-unrelated",
+      "mode": "unrelated",
+      "expected": "abstain",
+      "v04": "abstain",
+      "v05": "abstain",
+      "reason": "no-replicated-original-association",
+      "coefficients": {
+        "raw": {
+          "pooled": -0.09496105160662123,
+          "earlier": -0.08097165991902834,
+          "recent": -0.08142589118198874
+        },
+        "adjusted": {
+          "pooled": -0.09827472250884357,
+          "earlier": -0.08543273486616304,
+          "recent": -0.08772573508723017
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "1693-sparse-context",
+      "mode": "sparse-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "insufficient-context-support",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 0,
+        "possibleChanges": 79,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      }
+    },
+    {
+      "id": "1693-constant-context",
+      "mode": "constant-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "constant-change-series",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "1693-collinear-context",
+      "mode": "collinear-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "1693-direction-reversal",
+      "mode": "direction-reversal",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "1693-nonlinear-common-driver",
+      "mode": "nonlinear-common-driver",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9346640701071081,
+          "earlier": 0.9109311740890689,
+          "recent": 0.9373358348968105
+        },
+        "adjusted": {
+          "pooled": 0.9337793717894868,
+          "earlier": 0.9033181504537605,
+          "recent": 0.937769354434413
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "1693-irrelevant-observed-context",
+      "mode": "irrelevant-observed-context",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9851022395326193,
+          "earlier": 0.9864372469635627,
+          "recent": 0.9844277673545966
+        },
+        "adjusted": {
+          "pooled": 0.984873583969898,
+          "earlier": 0.9864525221051765,
+          "recent": 0.9839427785434061
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "2221-common-driver",
+      "mode": "common-driver",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "2221-retained-positive",
+      "mode": "retained-positive",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9931110029211295,
+          "earlier": 0.9870445344129555,
+          "recent": 0.9938086303939963
+        },
+        "adjusted": {
+          "pooled": 0.9929293922879788,
+          "earlier": 0.9867461013799502,
+          "recent": 0.993746804839002
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "2221-retained-negative",
+      "mode": "retained-negative",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": -0.9939386562804284,
+          "earlier": -0.9917004048582996,
+          "recent": -0.9909943714821764
+        },
+        "adjusted": {
+          "pooled": -0.9936236515286149,
+          "earlier": -0.9919029928102353,
+          "recent": -0.9909849721803135
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "2221-unrelated",
+      "mode": "unrelated",
+      "expected": "abstain",
+      "v04": "abstain",
+      "v05": "abstain",
+      "reason": "no-replicated-original-association",
+      "coefficients": {
+        "raw": {
+          "pooled": 0.0017770204479065238,
+          "earlier": -0.0018218623481781376,
+          "recent": 0.04127579737335835
+        },
+        "adjusted": {
+          "pooled": -0.00172317544443117,
+          "earlier": 0.048659702490156345,
+          "recent": 0.06446002551534286
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "2221-sparse-context",
+      "mode": "sparse-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "insufficient-context-support",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 0,
+        "possibleChanges": 79,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      }
+    },
+    {
+      "id": "2221-constant-context",
+      "mode": "constant-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "constant-change-series",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "2221-collinear-context",
+      "mode": "collinear-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "2221-direction-reversal",
+      "mode": "direction-reversal",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "context-sensitive",
+      "reason": "adjusted-direction-reversal",
+      "coefficients": {
+        "raw": {
+          "pooled": 0.8009980525803311,
+          "earlier": 0.762753036437247,
+          "recent": 0.8296435272045029
+        },
+        "adjusted": {
+          "pooled": -0.8016701239386783,
+          "earlier": -0.8227878210197437,
+          "recent": -0.5552195688725983
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "2221-nonlinear-common-driver",
+      "mode": "nonlinear-common-driver",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9371470301850049,
+          "earlier": 0.9068825910931174,
+          "recent": 0.9523452157598499
+        },
+        "adjusted": {
+          "pooled": 0.9301674552381213,
+          "earlier": 0.9008132405148335,
+          "recent": 0.9490565378236264
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "2221-irrelevant-observed-context",
+      "mode": "irrelevant-observed-context",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9880720545277507,
+          "earlier": 0.990080971659919,
+          "recent": 0.9816135084427767
+        },
+        "adjusted": {
+          "pooled": 0.9880156615295907,
+          "earlier": 0.9885085161362377,
+          "recent": 0.981819280267433
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "3253-common-driver",
+      "mode": "common-driver",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "3253-retained-positive",
+      "mode": "retained-positive",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9943524829600779,
+          "earlier": 0.9908906882591093,
+          "recent": 0.9926829268292683
+        },
+        "adjusted": {
+          "pooled": 0.9941658848471774,
+          "earlier": 0.991057016902329,
+          "recent": 0.9923081835008996
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "3253-retained-negative",
+      "mode": "retained-negative",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": -0.993695228821811,
+          "earlier": -0.9910931174089069,
+          "recent": -0.9928705440900563
+        },
+        "adjusted": {
+          "pooled": -0.9934728249423161,
+          "earlier": -0.9912285253775832,
+          "recent": -0.9924510639511739
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "3253-unrelated",
+      "mode": "unrelated",
+      "expected": "abstain",
+      "v04": "abstain",
+      "v05": "abstain",
+      "reason": "no-replicated-original-association",
+      "coefficients": {
+        "raw": {
+          "pooled": -0.10209347614410906,
+          "earlier": -0.02874493927125506,
+          "recent": -0.04484052532833021
+        },
+        "adjusted": {
+          "pooled": -0.10216631512920944,
+          "earlier": -0.05892763349246381,
+          "recent": -0.05622980970016361
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "3253-sparse-context",
+      "mode": "sparse-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "insufficient-context-support",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 0,
+        "possibleChanges": 79,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      }
+    },
+    {
+      "id": "3253-constant-context",
+      "mode": "constant-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "constant-change-series",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "3253-collinear-context",
+      "mode": "collinear-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "3253-direction-reversal",
+      "mode": "direction-reversal",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "3253-nonlinear-common-driver",
+      "mode": "nonlinear-common-driver",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9227604673807206,
+          "earlier": 0.9338056680161944,
+          "recent": 0.9067542213883677
+        },
+        "adjusted": {
+          "pooled": 0.9225026684756656,
+          "earlier": 0.9340158857334296,
+          "recent": 0.9064058618397391
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "3253-irrelevant-observed-context",
+      "mode": "irrelevant-observed-context",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9854673807205453,
+          "earlier": 0.9876518218623481,
+          "recent": 0.976360225140713
+        },
+        "adjusted": {
+          "pooled": 0.9854581976470906,
+          "earlier": 0.987438212344912,
+          "recent": 0.9761059990628246
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "4001-common-driver",
+      "mode": "common-driver",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "4001-retained-positive",
+      "mode": "retained-positive",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9932083739045764,
+          "earlier": 0.9904858299595142,
+          "recent": 0.9913696060037523
+        },
+        "adjusted": {
+          "pooled": 0.9929090752853281,
+          "earlier": 0.9904704148999421,
+          "recent": 0.9912436435655408
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "4001-retained-negative",
+      "mode": "retained-negative",
+      "expected": "association-retained",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": -0.990603700097371,
+          "earlier": -0.9921052631578947,
+          "recent": -0.9878048780487805
+        },
+        "adjusted": {
+          "pooled": -0.9902307200864751,
+          "earlier": -0.9919023413107864,
+          "recent": -0.987702898341489
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "4001-unrelated",
+      "mode": "unrelated",
+      "expected": "abstain",
+      "v04": "abstain",
+      "v05": "abstain",
+      "reason": "no-replicated-original-association",
+      "coefficients": {
+        "raw": {
+          "pooled": -0.007108081791626095,
+          "earlier": -0.05789473684210526,
+          "recent": 0.0803001876172608
+        },
+        "adjusted": {
+          "pooled": 0.0004526982490542487,
+          "earlier": -0.06354859057197164,
+          "recent": 0.08881461503372083
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "4001-sparse-context",
+      "mode": "sparse-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "insufficient-context-support",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 0,
+        "possibleChanges": 79,
+        "earlierChanges": 0,
+        "recentChanges": 0
+      }
+    },
+    {
+      "id": "4001-constant-context",
+      "mode": "constant-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "constant-change-series",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "4001-collinear-context",
+      "mode": "collinear-context",
+      "expected": "abstain",
+      "v04": "observed-association",
+      "v05": "abstain",
+      "reason": "context-collinearity",
+      "coefficients": null,
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "4001-direction-reversal",
+      "mode": "direction-reversal",
+      "expected": "context-sensitive",
+      "v04": "observed-association",
+      "v05": "context-sensitive",
+      "reason": "adjusted-direction-reversal",
+      "coefficients": {
+        "raw": {
+          "pooled": 0.7873661148977604,
+          "earlier": 0.7894736842105263,
+          "recent": 0.7652908067542213
+        },
+        "adjusted": {
+          "pooled": -0.8360904534308264,
+          "earlier": -0.7061862366491141,
+          "recent": -0.7642127890019215
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "4001-nonlinear-common-driver",
+      "mode": "nonlinear-common-driver",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9206669912366114,
+          "earlier": 0.9481781376518219,
+          "recent": 0.8928705440900563
+        },
+        "adjusted": {
+          "pooled": 0.9212242832592035,
+          "earlier": 0.9473498085361273,
+          "recent": 0.889772841579927
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    },
+    {
+      "id": "4001-irrelevant-observed-context",
+      "mode": "irrelevant-observed-context",
+      "expected": "stress-only",
+      "v04": "observed-association",
+      "v05": "association-retained",
+      "reason": null,
+      "coefficients": {
+        "raw": {
+          "pooled": 0.9851022395326193,
+          "earlier": 0.9775303643724697,
+          "recent": 0.9866791744840525
+        },
+        "adjusted": {
+          "pooled": 0.9853702932310947,
+          "earlier": 0.9773294706390394,
+          "recent": 0.9866378295069449
+        }
+      },
+      "evidence": {
+        "originalPairChanges": 79,
+        "alignedTripleChanges": 79,
+        "possibleChanges": 79,
+        "earlierChanges": 39,
+        "recentChanges": 40
+      }
+    }
+  ]
+}

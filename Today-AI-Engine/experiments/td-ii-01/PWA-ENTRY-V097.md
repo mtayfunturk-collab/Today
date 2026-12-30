@@ -1,0 +1,11 @@
+# TD-II-01 v0.9.7 — Today II PWA entegrasyon adayı
+30 Aralık 2026 · PR #65 taslak · üretim/canlı dağıtım yok.
+
+Mevcut ana ekranda Today II başlığı, turkuaz T, ayrı "Today II · Gözlemler (örnek)" butonu; mevcut Başla ve tüm Core/Health/Sky/Radio alanları korunur. PWA manifest adı, kısa adı ve Apple web app title Today II; id, start_url, scope, ikon dosyaları ve veri şeması aynı. Onaylı PNG ikon aktarımı ve gerçek veri adaptörü bu dilimde tamamlanmadı. App version 2.23.3 korunur, yalnız service worker shell 111→112; dağıtım sürümü ayrıca belirlenir. Yeni HTML dialog yalnız açık kullanıcı eylemiyle kapalı sentetik fixture motorunu yükler. Gerçek kayıt, cihaz izni, harici aktarım, depolama, üretim AI veya sağlık önerisi yok. Kapat, iptal, pagehide/BFCache ve durdur eski kartları temizler; geç gelen import kapalı dialogu canlandıramaz, yükleme hatası geri kazanılabilir. Offline shell'e gerekli dokuz deney modülü ve UI modülü eklendi; native paketleyici yalnız aynı dokuz exact path'i kabul eder, araştırma raporu/test/başlatıcı hariç. Native izin veya yeni özellik yok.
+
+## Güvenlik adayı
+PR #66 head 51edce56dd0ef65a489bda967b874ca28baa2661 üzerindeki üç bağımlılık dosyası (package-lock.json, native/package-lock.json, native/package.json) ortak tabanla üç eski blob eşitliği kontrolü sonrası birebir taşındı. #66 kendi CI dört işte PASS; burada merge yok, PR ayrı kaldı. Birleşik adayın yeni audit/CI geçmeden güvenli yayın kabulü verilmez. Audit kapıları değiştirilmedi.
+
+## Doğrulama
+Önceki 52792867630 araştırma kapısı PASS; browser job log 208/208, 10/10 yeni sentetik demo testleri (5 Chromium + 5 WebKit); platform/Android audit FAIL, iOS queued (kontrol anında). v0.9.7: 5 yeni hedefli test, 162/162 yerel deney, 24 zorunlu test dosyası. Yeni browser senaryosu gerçek index'ten başlık, Başla, dialog aç/kapat ve eski kart yok; iki projede CI sonucu bekleniyor. Yerel tam platform/npm audit/native/browser koşulmadı; yerel browser bundle yok. Fiziksel iPhone kabulü açık.
+Sıradaki: birleşik CI ve önceki modül regresyonu, fiziksel kabul hazırlığı, onaylı ikon, dağıtım sürümü ve geri dönüş planı; canlı merge/deploy yalnız ayrı onay. Kurucuya ilk gösterim örnek geçmişten, gerçek kişisel kayıt adaptörü ayrı kapsam.

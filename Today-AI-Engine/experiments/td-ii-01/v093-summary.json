@@ -1,0 +1,91 @@
+{
+  "summary": [
+    {
+      "scenario": "linked",
+      "n": 32,
+      "observedBaseline": 28,
+      "aboveBaseline": 9,
+      "confirmedNegative": 32,
+      "confirmedPositive": 0,
+      "exploratory": 0,
+      "associationAbstain": 0
+    },
+    {
+      "scenario": "opposite",
+      "n": 32,
+      "observedBaseline": 32,
+      "aboveBaseline": 7,
+      "confirmedNegative": 0,
+      "confirmedPositive": 32,
+      "exploratory": 0,
+      "associationAbstain": 0
+    },
+    {
+      "scenario": "independent",
+      "n": 32,
+      "observedBaseline": 30,
+      "aboveBaseline": 5,
+      "confirmedNegative": 0,
+      "confirmedPositive": 0,
+      "exploratory": 0,
+      "associationAbstain": 32
+    },
+    {
+      "scenario": "sparse",
+      "n": 32,
+      "observedBaseline": 0,
+      "aboveBaseline": 0,
+      "confirmedNegative": 0,
+      "confirmedPositive": 0,
+      "exploratory": 0,
+      "associationAbstain": 32
+    },
+    {
+      "scenario": "missing-current",
+      "n": 32,
+      "observedBaseline": 0,
+      "aboveBaseline": 0,
+      "confirmedNegative": 32,
+      "confirmedPositive": 0,
+      "exploratory": 0,
+      "associationAbstain": 0
+    },
+    {
+      "scenario": "outlier",
+      "n": 32,
+      "observedBaseline": 32,
+      "aboveBaseline": 32,
+      "confirmedNegative": 0,
+      "confirmedPositive": 0,
+      "exploratory": 0,
+      "associationAbstain": 32
+    },
+    {
+      "scenario": "duplicate",
+      "n": 32,
+      "observedBaseline": 28,
+      "aboveBaseline": 4,
+      "confirmedNegative": 32,
+      "confirmedPositive": 0,
+      "exploratory": 0,
+      "associationAbstain": 0
+    },
+    {
+      "scenario": "excluded-note",
+      "n": 32,
+      "observedBaseline": 27,
+      "aboveBaseline": 6,
+      "confirmedNegative": 32,
+      "confirmedPositive": 0,
+      "exploratory": 0,
+      "associationAbstain": 0
+    }
+  ],
+  "policy": {
+    "n": 128,
+    "pass": 128,
+    "disabled": 32,
+    "rejected": 52,
+    "preview": 44
+  }
+}

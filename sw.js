@@ -17,7 +17,7 @@
  * Uygulama kabuğunda (özellikle index.html) değişiklik yapıldığında
  * bu sürüm mutlaka artırılmalıdır.
  */
-const VERSION = "today-v2-foundation-111";
+const VERSION = "today-v2-foundation-113";
 const CACHE_NAME = `today-cache-${VERSION}`;
 const ACTIVATE_MESSAGE =
   "TODAY_ACTIVATE_UPDATE";
@@ -107,6 +107,16 @@ const APP_SHELL = [
   "./modules/ai-pattern-bridge.mjs",
   "./modules/ai-pattern-feedback-bridge.mjs",
   "./modules/ai-context-ui.mjs",
+  "./modules/today-ii-preview-ui.mjs",
+  "./Today-AI-Engine/experiments/td-ii-01/observation-screen-v094.mjs",
+  "./Today-AI-Engine/experiments/td-ii-01/integration-preview-v093.mjs",
+  "./Today-AI-Engine/experiments/td-ii-01/trend-aware-baseline.mjs",
+  "./Today-AI-Engine/experiments/td-ii-01/calibration-v09.mjs",
+  "./Today-AI-Engine/experiments/td-ii-01/change-aware-baseline.mjs",
+  "./Today-AI-Engine/experiments/td-ii-01/personal-baseline.mjs",
+  "./Today-AI-Engine/experiments/td-ii-01/guarded-multiscale.mjs",
+  "./Today-AI-Engine/experiments/td-ii-01/hardened-association.mjs",
+  "./Today-AI-Engine/experiments/td-ii-01/integrated-association.mjs",
   "./Today-AI-Engine/src/context-builder.mjs",
   "./Today-AI-Engine/src/data-usage-consent.mjs",
   "./Today-AI-Engine/src/daily-support-analyzer.mjs",
@@ -173,9 +183,9 @@ const APP_SHELL = [
   "./modules/module-registry.js",
   "./modules/startup-manager.js",
 
-  "./today-icon-v9-192.png",
-  "./today-icon-v9-512.png",
-  "./apple-touch-icon-v9.png"
+  "./today-ii-icon-192.png",
+  "./today-ii-icon-512.png",
+  "./apple-touch-icon-ii.png"
 ];
 
 /**

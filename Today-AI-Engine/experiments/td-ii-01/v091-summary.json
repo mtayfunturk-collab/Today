@@ -1,0 +1,209 @@
+{
+  "firstAttemptContext": [
+    {
+      "mode": "linear",
+      "n": 64,
+      "prior": 64,
+      "sensitive": 0,
+      "retained": 0,
+      "inconclusive": 64,
+      "unmeasured": 0,
+      "noCandidate": 0
+    },
+    {
+      "mode": "shifted-square",
+      "n": 64,
+      "prior": 64,
+      "sensitive": 0,
+      "retained": 13,
+      "inconclusive": 51,
+      "unmeasured": 0,
+      "noCandidate": 0
+    },
+    {
+      "mode": "lagged",
+      "n": 64,
+      "prior": 64,
+      "sensitive": 0,
+      "retained": 0,
+      "inconclusive": 64,
+      "unmeasured": 0,
+      "noCandidate": 0
+    },
+    {
+      "mode": "retained",
+      "n": 64,
+      "prior": 64,
+      "sensitive": 0,
+      "retained": 64,
+      "inconclusive": 0,
+      "unmeasured": 0,
+      "noCandidate": 0
+    },
+    {
+      "mode": "weak-retained",
+      "n": 64,
+      "prior": 24,
+      "sensitive": 0,
+      "retained": 19,
+      "inconclusive": 5,
+      "unmeasured": 0,
+      "noCandidate": 40
+    },
+    {
+      "mode": "hidden",
+      "n": 64,
+      "prior": 64,
+      "sensitive": 0,
+      "retained": 0,
+      "inconclusive": 0,
+      "unmeasured": 64,
+      "noCandidate": 0
+    },
+    {
+      "mode": "missing",
+      "n": 64,
+      "prior": 64,
+      "sensitive": 0,
+      "retained": 0,
+      "inconclusive": 64,
+      "unmeasured": 0,
+      "noCandidate": 0
+    }
+  ],
+  "holdoutContext": [
+    {
+      "mode": "linear",
+      "n": 64,
+      "prior": 64,
+      "sensitive": 0,
+      "dominated": 64,
+      "retained": 0,
+      "inconclusive": 0,
+      "unmeasured": 0,
+      "noCandidate": 0
+    },
+    {
+      "mode": "shifted-square",
+      "n": 64,
+      "prior": 64,
+      "sensitive": 0,
+      "dominated": 64,
+      "retained": 0,
+      "inconclusive": 0,
+      "unmeasured": 0,
+      "noCandidate": 0
+    },
+    {
+      "mode": "lagged",
+      "n": 64,
+      "prior": 64,
+      "sensitive": 0,
+      "dominated": 64,
+      "retained": 0,
+      "inconclusive": 0,
+      "unmeasured": 0,
+      "noCandidate": 0
+    },
+    {
+      "mode": "retained",
+      "n": 64,
+      "prior": 64,
+      "sensitive": 0,
+      "dominated": 0,
+      "retained": 64,
+      "inconclusive": 0,
+      "unmeasured": 0,
+      "noCandidate": 0
+    },
+    {
+      "mode": "weak-retained",
+      "n": 64,
+      "prior": 24,
+      "sensitive": 0,
+      "dominated": 0,
+      "retained": 20,
+      "inconclusive": 4,
+      "unmeasured": 0,
+      "noCandidate": 40
+    },
+    {
+      "mode": "hidden",
+      "n": 64,
+      "prior": 64,
+      "sensitive": 0,
+      "dominated": 0,
+      "retained": 0,
+      "inconclusive": 0,
+      "unmeasured": 64,
+      "noCandidate": 0
+    },
+    {
+      "mode": "missing",
+      "n": 64,
+      "prior": 64,
+      "sensitive": 0,
+      "dominated": 0,
+      "retained": 0,
+      "inconclusive": 64,
+      "unmeasured": 0,
+      "noCandidate": 0
+    }
+  ],
+  "replication": [
+    {
+      "mode": "weak",
+      "n": 96,
+      "priorTarget": 0,
+      "exploreTarget": 23,
+      "replicateTarget": 4,
+      "otherExplore": 0,
+      "otherReplicate": 0
+    },
+    {
+      "mode": "moderate",
+      "n": 96,
+      "priorTarget": 1,
+      "exploreTarget": 88,
+      "replicateTarget": 78,
+      "otherExplore": 0,
+      "otherReplicate": 0
+    },
+    {
+      "mode": "strong",
+      "n": 96,
+      "priorTarget": 96,
+      "exploreTarget": 0,
+      "replicateTarget": 0,
+      "otherExplore": 0,
+      "otherReplicate": 0
+    },
+    {
+      "mode": "null",
+      "n": 96,
+      "priorTarget": 0,
+      "exploreTarget": 0,
+      "replicateTarget": 0,
+      "otherExplore": 1,
+      "otherReplicate": 0
+    },
+    {
+      "mode": "persistent-null",
+      "n": 96,
+      "priorTarget": 0,
+      "exploreTarget": 0,
+      "replicateTarget": 0,
+      "otherExplore": 0,
+      "otherReplicate": 0
+    },
+    {
+      "mode": "reversal",
+      "n": 96,
+      "priorTarget": 43,
+      "exploreTarget": 41,
+      "replicateTarget": 0,
+      "otherExplore": 0,
+      "otherReplicate": 0
+    }
+  ]
+}

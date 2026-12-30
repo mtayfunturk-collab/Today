@@ -1,0 +1,2215 @@
+{
+  "suite": "synthetic-feedback-v0.6",
+  "total": {
+    "n": 120,
+    "decisionMatches": 120,
+    "adapted": 24,
+    "fixedMatches": 743,
+    "adaptiveMatches": 887,
+    "evaluationN": 1440
+  },
+  "stress": {
+    "n": 24,
+    "evaluationN": 288,
+    "fixedMatches": 288,
+    "adaptiveMatches": 96,
+    "rows": [
+      {
+        "id": "27-coherent-misleading-feedback",
+        "mode": "coherent-misleading-feedback",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "27-post-validation-preference-reversal",
+        "mode": "post-validation-preference-reversal",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "73-coherent-misleading-feedback",
+        "mode": "coherent-misleading-feedback",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "73-post-validation-preference-reversal",
+        "mode": "post-validation-preference-reversal",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "127-coherent-misleading-feedback",
+        "mode": "coherent-misleading-feedback",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "127-post-validation-preference-reversal",
+        "mode": "post-validation-preference-reversal",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "193-coherent-misleading-feedback",
+        "mode": "coherent-misleading-feedback",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "193-post-validation-preference-reversal",
+        "mode": "post-validation-preference-reversal",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "277-coherent-misleading-feedback",
+        "mode": "coherent-misleading-feedback",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "277-post-validation-preference-reversal",
+        "mode": "post-validation-preference-reversal",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "367-coherent-misleading-feedback",
+        "mode": "coherent-misleading-feedback",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "367-post-validation-preference-reversal",
+        "mode": "post-validation-preference-reversal",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "487-coherent-misleading-feedback",
+        "mode": "coherent-misleading-feedback",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "487-post-validation-preference-reversal",
+        "mode": "post-validation-preference-reversal",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "601-coherent-misleading-feedback",
+        "mode": "coherent-misleading-feedback",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "601-post-validation-preference-reversal",
+        "mode": "post-validation-preference-reversal",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "827-coherent-misleading-feedback",
+        "mode": "coherent-misleading-feedback",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "827-post-validation-preference-reversal",
+        "mode": "post-validation-preference-reversal",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "1163-coherent-misleading-feedback",
+        "mode": "coherent-misleading-feedback",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "1163-post-validation-preference-reversal",
+        "mode": "post-validation-preference-reversal",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "1697-coherent-misleading-feedback",
+        "mode": "coherent-misleading-feedback",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "1697-post-validation-preference-reversal",
+        "mode": "post-validation-preference-reversal",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "2003-coherent-misleading-feedback",
+        "mode": "coherent-misleading-feedback",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      },
+      {
+        "id": "2003-post-validation-preference-reversal",
+        "mode": "post-validation-preference-reversal",
+        "threshold": 4.5,
+        "evaluationN": 12,
+        "fixedMatches": 12,
+        "adaptiveMatches": 4
+      }
+    ]
+  },
+  "byMode": {
+    "stable-4": {
+      "n": 12,
+      "decisionMatches": 12,
+      "adapted": 12,
+      "fixedMatches": 96,
+      "adaptiveMatches": 144,
+      "evaluationN": 144
+    },
+    "stable-4.5": {
+      "n": 12,
+      "decisionMatches": 12,
+      "adapted": 12,
+      "fixedMatches": 48,
+      "adaptiveMatches": 144,
+      "evaluationN": 144
+    },
+    "changed-preference": {
+      "n": 12,
+      "decisionMatches": 12,
+      "adapted": 0,
+      "fixedMatches": 144,
+      "adaptiveMatches": 144,
+      "evaluationN": 144
+    },
+    "all-useful": {
+      "n": 12,
+      "decisionMatches": 12,
+      "adapted": 0,
+      "fixedMatches": 144,
+      "adaptiveMatches": 144,
+      "evaluationN": 144
+    },
+    "insufficient": {
+      "n": 12,
+      "decisionMatches": 12,
+      "adapted": 0,
+      "fixedMatches": 48,
+      "adaptiveMatches": 48,
+      "evaluationN": 144
+    },
+    "one-wrong-rating": {
+      "n": 12,
+      "decisionMatches": 12,
+      "adapted": 0,
+      "fixedMatches": 48,
+      "adaptiveMatches": 48,
+      "evaluationN": 144
+    },
+    "disabled": {
+      "n": 12,
+      "decisionMatches": 12,
+      "adapted": 0,
+      "fixedMatches": 48,
+      "adaptiveMatches": 48,
+      "evaluationN": 144
+    },
+    "reset": {
+      "n": 12,
+      "decisionMatches": 12,
+      "adapted": 0,
+      "fixedMatches": 48,
+      "adaptiveMatches": 48,
+      "evaluationN": 144
+    },
+    "expired": {
+      "n": 12,
+      "decisionMatches": 12,
+      "adapted": 0,
+      "fixedMatches": 48,
+      "adaptiveMatches": 48,
+      "evaluationN": 144
+    },
+    "unpredictable": {
+      "n": 12,
+      "decisionMatches": 12,
+      "adapted": 0,
+      "fixedMatches": 71,
+      "adaptiveMatches": 71,
+      "evaluationN": 144
+    }
+  },
+  "rows": [
+    {
+      "id": "27-stable-4",
+      "mode": "stable-4",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 8,
+        "validationGain": 4
+      },
+      "fixedMatches": 8,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "27-stable-4.5",
+      "mode": "stable-4.5",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4.5,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 16,
+        "validationGain": 8
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "27-changed-preference",
+      "mode": "changed-preference",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "27-all-useful",
+      "mode": "all-useful",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "27-insufficient",
+      "mode": "insufficient",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 5,
+        "training": 5,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "27-one-wrong-rating",
+      "mode": "one-wrong-rating",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "candidate-failed-recent-validation",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "27-disabled",
+      "mode": "disabled",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "adaptation-disabled",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "27-reset",
+      "mode": "reset",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "explicit-reset",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "27-expired",
+      "mode": "expired",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 0,
+        "training": 0,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "27-unpredictable",
+      "mode": "unpredictable",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "no-supported-candidate",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 3,
+      "adaptiveMatches": 3,
+      "evaluationN": 12
+    },
+    {
+      "id": "73-stable-4",
+      "mode": "stable-4",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 8,
+        "validationGain": 4
+      },
+      "fixedMatches": 8,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "73-stable-4.5",
+      "mode": "stable-4.5",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4.5,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 16,
+        "validationGain": 8
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "73-changed-preference",
+      "mode": "changed-preference",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "73-all-useful",
+      "mode": "all-useful",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "73-insufficient",
+      "mode": "insufficient",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 5,
+        "training": 5,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "73-one-wrong-rating",
+      "mode": "one-wrong-rating",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "candidate-failed-recent-validation",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "73-disabled",
+      "mode": "disabled",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "adaptation-disabled",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "73-reset",
+      "mode": "reset",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "explicit-reset",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "73-expired",
+      "mode": "expired",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 0,
+        "training": 0,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "73-unpredictable",
+      "mode": "unpredictable",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "no-supported-candidate",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "127-stable-4",
+      "mode": "stable-4",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 8,
+        "validationGain": 4
+      },
+      "fixedMatches": 8,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "127-stable-4.5",
+      "mode": "stable-4.5",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4.5,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 16,
+        "validationGain": 8
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "127-changed-preference",
+      "mode": "changed-preference",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "127-all-useful",
+      "mode": "all-useful",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "127-insufficient",
+      "mode": "insufficient",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 5,
+        "training": 5,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "127-one-wrong-rating",
+      "mode": "one-wrong-rating",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "candidate-failed-recent-validation",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "127-disabled",
+      "mode": "disabled",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "adaptation-disabled",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "127-reset",
+      "mode": "reset",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "explicit-reset",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "127-expired",
+      "mode": "expired",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 0,
+        "training": 0,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "127-unpredictable",
+      "mode": "unpredictable",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "no-supported-candidate",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 5,
+      "adaptiveMatches": 5,
+      "evaluationN": 12
+    },
+    {
+      "id": "193-stable-4",
+      "mode": "stable-4",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 8,
+        "validationGain": 4
+      },
+      "fixedMatches": 8,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "193-stable-4.5",
+      "mode": "stable-4.5",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4.5,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 16,
+        "validationGain": 8
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "193-changed-preference",
+      "mode": "changed-preference",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "193-all-useful",
+      "mode": "all-useful",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "193-insufficient",
+      "mode": "insufficient",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 5,
+        "training": 5,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "193-one-wrong-rating",
+      "mode": "one-wrong-rating",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "candidate-failed-recent-validation",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "193-disabled",
+      "mode": "disabled",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "adaptation-disabled",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "193-reset",
+      "mode": "reset",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "explicit-reset",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "193-expired",
+      "mode": "expired",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 0,
+        "training": 0,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "193-unpredictable",
+      "mode": "unpredictable",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "no-supported-candidate",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 6,
+      "adaptiveMatches": 6,
+      "evaluationN": 12
+    },
+    {
+      "id": "277-stable-4",
+      "mode": "stable-4",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 8,
+        "validationGain": 4
+      },
+      "fixedMatches": 8,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "277-stable-4.5",
+      "mode": "stable-4.5",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4.5,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 16,
+        "validationGain": 8
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "277-changed-preference",
+      "mode": "changed-preference",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "277-all-useful",
+      "mode": "all-useful",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "277-insufficient",
+      "mode": "insufficient",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 5,
+        "training": 5,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "277-one-wrong-rating",
+      "mode": "one-wrong-rating",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "candidate-failed-recent-validation",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "277-disabled",
+      "mode": "disabled",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "adaptation-disabled",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "277-reset",
+      "mode": "reset",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "explicit-reset",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "277-expired",
+      "mode": "expired",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 0,
+        "training": 0,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "277-unpredictable",
+      "mode": "unpredictable",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "no-supported-candidate",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 6,
+      "adaptiveMatches": 6,
+      "evaluationN": 12
+    },
+    {
+      "id": "367-stable-4",
+      "mode": "stable-4",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 8,
+        "validationGain": 4
+      },
+      "fixedMatches": 8,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "367-stable-4.5",
+      "mode": "stable-4.5",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4.5,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 16,
+        "validationGain": 8
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "367-changed-preference",
+      "mode": "changed-preference",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "367-all-useful",
+      "mode": "all-useful",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "367-insufficient",
+      "mode": "insufficient",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 5,
+        "training": 5,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "367-one-wrong-rating",
+      "mode": "one-wrong-rating",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "candidate-failed-recent-validation",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "367-disabled",
+      "mode": "disabled",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "adaptation-disabled",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "367-reset",
+      "mode": "reset",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "explicit-reset",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "367-expired",
+      "mode": "expired",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 0,
+        "training": 0,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "367-unpredictable",
+      "mode": "unpredictable",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "no-supported-candidate",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 5,
+      "adaptiveMatches": 5,
+      "evaluationN": 12
+    },
+    {
+      "id": "487-stable-4",
+      "mode": "stable-4",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 8,
+        "validationGain": 4
+      },
+      "fixedMatches": 8,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "487-stable-4.5",
+      "mode": "stable-4.5",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4.5,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 16,
+        "validationGain": 8
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "487-changed-preference",
+      "mode": "changed-preference",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "487-all-useful",
+      "mode": "all-useful",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "487-insufficient",
+      "mode": "insufficient",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 5,
+        "training": 5,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "487-one-wrong-rating",
+      "mode": "one-wrong-rating",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "candidate-failed-recent-validation",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "487-disabled",
+      "mode": "disabled",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "adaptation-disabled",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "487-reset",
+      "mode": "reset",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "explicit-reset",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "487-expired",
+      "mode": "expired",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 0,
+        "training": 0,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "487-unpredictable",
+      "mode": "unpredictable",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "no-supported-candidate",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 7,
+      "adaptiveMatches": 7,
+      "evaluationN": 12
+    },
+    {
+      "id": "601-stable-4",
+      "mode": "stable-4",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 8,
+        "validationGain": 4
+      },
+      "fixedMatches": 8,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "601-stable-4.5",
+      "mode": "stable-4.5",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4.5,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 16,
+        "validationGain": 8
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "601-changed-preference",
+      "mode": "changed-preference",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "601-all-useful",
+      "mode": "all-useful",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "601-insufficient",
+      "mode": "insufficient",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 5,
+        "training": 5,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "601-one-wrong-rating",
+      "mode": "one-wrong-rating",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "candidate-failed-recent-validation",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "601-disabled",
+      "mode": "disabled",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "adaptation-disabled",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "601-reset",
+      "mode": "reset",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "explicit-reset",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "601-expired",
+      "mode": "expired",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 0,
+        "training": 0,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "601-unpredictable",
+      "mode": "unpredictable",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "no-supported-candidate",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 5,
+      "adaptiveMatches": 5,
+      "evaluationN": 12
+    },
+    {
+      "id": "827-stable-4",
+      "mode": "stable-4",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 8,
+        "validationGain": 4
+      },
+      "fixedMatches": 8,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "827-stable-4.5",
+      "mode": "stable-4.5",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4.5,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 16,
+        "validationGain": 8
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "827-changed-preference",
+      "mode": "changed-preference",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "827-all-useful",
+      "mode": "all-useful",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "827-insufficient",
+      "mode": "insufficient",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 5,
+        "training": 5,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "827-one-wrong-rating",
+      "mode": "one-wrong-rating",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "candidate-failed-recent-validation",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "827-disabled",
+      "mode": "disabled",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "adaptation-disabled",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "827-reset",
+      "mode": "reset",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "explicit-reset",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "827-expired",
+      "mode": "expired",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 0,
+        "training": 0,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "827-unpredictable",
+      "mode": "unpredictable",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "no-supported-candidate",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 8,
+      "adaptiveMatches": 8,
+      "evaluationN": 12
+    },
+    {
+      "id": "1163-stable-4",
+      "mode": "stable-4",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 8,
+        "validationGain": 4
+      },
+      "fixedMatches": 8,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "1163-stable-4.5",
+      "mode": "stable-4.5",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4.5,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 16,
+        "validationGain": 8
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "1163-changed-preference",
+      "mode": "changed-preference",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "1163-all-useful",
+      "mode": "all-useful",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "1163-insufficient",
+      "mode": "insufficient",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 5,
+        "training": 5,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "1163-one-wrong-rating",
+      "mode": "one-wrong-rating",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "candidate-failed-recent-validation",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "1163-disabled",
+      "mode": "disabled",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "adaptation-disabled",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "1163-reset",
+      "mode": "reset",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "explicit-reset",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "1163-expired",
+      "mode": "expired",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 0,
+        "training": 0,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "1163-unpredictable",
+      "mode": "unpredictable",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "no-supported-candidate",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 6,
+      "adaptiveMatches": 6,
+      "evaluationN": 12
+    },
+    {
+      "id": "1697-stable-4",
+      "mode": "stable-4",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 8,
+        "validationGain": 4
+      },
+      "fixedMatches": 8,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "1697-stable-4.5",
+      "mode": "stable-4.5",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4.5,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 16,
+        "validationGain": 8
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "1697-changed-preference",
+      "mode": "changed-preference",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "1697-all-useful",
+      "mode": "all-useful",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "1697-insufficient",
+      "mode": "insufficient",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 5,
+        "training": 5,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "1697-one-wrong-rating",
+      "mode": "one-wrong-rating",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "candidate-failed-recent-validation",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "1697-disabled",
+      "mode": "disabled",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "adaptation-disabled",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "1697-reset",
+      "mode": "reset",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "explicit-reset",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "1697-expired",
+      "mode": "expired",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 0,
+        "training": 0,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "1697-unpredictable",
+      "mode": "unpredictable",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "candidate-failed-recent-validation",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 9,
+      "adaptiveMatches": 9,
+      "evaluationN": 12
+    },
+    {
+      "id": "2003-stable-4",
+      "mode": "stable-4",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 8,
+        "validationGain": 4
+      },
+      "fixedMatches": 8,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "2003-stable-4.5",
+      "mode": "stable-4.5",
+      "expected": "adapted",
+      "status": "adapted",
+      "threshold": 4.5,
+      "reason": "chronologically-validated-preference",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12,
+        "trainingGain": 16,
+        "validationGain": 8
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "2003-changed-preference",
+      "mode": "changed-preference",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "2003-all-useful",
+      "mode": "all-useful",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 12,
+      "adaptiveMatches": 12,
+      "evaluationN": 12
+    },
+    {
+      "id": "2003-insufficient",
+      "mode": "insufficient",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 5,
+        "training": 5,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "2003-one-wrong-rating",
+      "mode": "one-wrong-rating",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "candidate-failed-recent-validation",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "2003-disabled",
+      "mode": "disabled",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "adaptation-disabled",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "2003-reset",
+      "mode": "reset",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "explicit-reset",
+      "evidence": {
+        "eligible": 36
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "2003-expired",
+      "mode": "expired",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "insufficient-feedback-support",
+      "evidence": {
+        "eligible": 0,
+        "training": 0,
+        "validation": 0
+      },
+      "fixedMatches": 4,
+      "adaptiveMatches": 4,
+      "evaluationN": 12
+    },
+    {
+      "id": "2003-unpredictable",
+      "mode": "unpredictable",
+      "expected": "default",
+      "status": "default",
+      "threshold": 3.5,
+      "reason": "no-supported-candidate",
+      "evidence": {
+        "eligible": 36,
+        "training": 24,
+        "validation": 12
+      },
+      "fixedMatches": 7,
+      "adaptiveMatches": 7,
+      "evaluationN": 12
+    }
+  ]
+}

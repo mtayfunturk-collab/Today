@@ -1,0 +1,20 @@
+{
+  "environment": {
+    "node": "v24.24.0",
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "warmup": 100,
+  "repetitions": 400,
+  "input": "6 metrics x 90 dated rows",
+  "prior": {
+    "medianMs": 1.6979400000000169,
+    "p95Ms": 4.424563000000035,
+    "maxMs": 26.672525000000405
+  },
+  "hardened": {
+    "medianMs": 1.9551579999997557,
+    "p95Ms": 4.763654000000088,
+    "maxMs": 97.32715000000007
+  }
+}
