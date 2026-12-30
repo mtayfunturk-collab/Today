@@ -56,3 +56,6 @@ TD-II-01 v0.8 — Gerçek üretim multi-window tekrar kuralı ve deneysel günl�
 
 ## v0.9 — Ayrık sentetik kalibrasyon ve keşif
 TD-II-01 v0.9 — 1344 sentetik aile/12096 çift; 384 null kalibrasyon, 960 ayrık seed holdout. 0.30 keşif eşiği, 384 holdout null ailede 1 keşif/0 doğrulanmış; orta ilişkiler 4/128 doğrulanmış +112 ek keşif, güçlü 127/128 doğrulanmış, negatif güçlü ailelerde 2 ek bağlantısız keşif. Gizli sürücü 64/64 betimleyici ilişki; zayıf 18/64. 121/121 yerel test. v0.8 CI eski audit engeli; #66 ayrı 4/4 PASS. Gerçek kullanıcı/fiziksel cihaz/nihai kabul açık. CALIBRATION-V09.md. [Rapor](CALIBRATION-V09.md).
+
+## v0.9.1 — Bağlam ve dönem tekrarı
+TD-II-01 v0.9.1 — 448 ilk geliştirme + 448 ayrık seed bağlam, 576 iki dönemli aile; yeni değerlendirme 1024. İlk rank ayarında karesel 13/64 retained hatası; sayısal ortak ayar sonrası doğrusal/karesel/gecikmeli 192/192 context-dominated, 64/64 güçlü retained, 64 ölçülmemiş ve 64 eksik bağlam ayrı belirsizlik. 192 null ailede keşif 1→0 tekrar, orta 88→78, zayıf 23→4; yön değişimi 41→0 keşif, 43 önceki dönem doğrulanmış kayıt korunuyor. 125/125 yerel test. Gerçek kullanıcı, cihaz, güncellik ve v1.0 açık. CONTEXT-REPLICATION-V091.md. [Rapor](CONTEXT-REPLICATION-V091.md).
