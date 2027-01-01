@@ -73,7 +73,7 @@ test('Offline reload runs the cached binding dependency chain and preserves save
   await page.evaluate(() => navigator.serviceWorker.ready);
   await expect.poll(() => page.evaluate(() => Boolean(navigator.serviceWorker.controller))).toBe(true);
   const cached = await page.evaluate(async () => {
-    const cache = await caches.open('today-cache-today-v2-foundation-115');
+    const cache = await caches.open('today-cache-today-v2-foundation-116');
     return Promise.all(['core-static-copy-ui.mjs', 'core-static-copy.mjs', 'date-presentation.mjs', 'locales/core-tr.mjs']
       .map(async name => Boolean(await cache.match(new URL('./modules/' + name, location.href)))));
   });
@@ -158,4 +158,36 @@ test('UX-01B: module introductions are quiet while health actions, Sky profile a
   await page.locator('.radioPlaybackDetails summary').click();
   await expect(page.locator('.radioPlaybackDetails p')).toBeVisible();
   await expect(page.locator('#radioResults li')).toHaveCount(0);
+});
+
+
+test('UX-01C: settings hides unrelated calendar, keeps consent and controls, restores calendar on exit', async ({page,context}) => {
+  await context.addInitScript(() => Object.defineProperty(navigator, 'serviceWorker', {value:undefined}));
+  await open(page);
+  await page.locator('#btnStart').click();
+  await page.locator('#btnCalendar').click();
+  await expect(page.locator('#calGrid')).toBeVisible();
+  await page.locator('#btnOpenSettings').click();
+  await expect(page.locator('body')).toHaveAttribute('data-route','settings');
+  await expect(page.locator('[data-view="calendar"]')).toHaveAttribute('aria-labelledby','accSettingsHead');
+  await expect(page.locator('#calGrid')).toBeHidden();
+  await expect(page.locator('#calPill')).toBeHidden();
+  await expect(page.locator('#accStats')).toBeHidden();
+  await expect(page.locator('#themeSelect')).toBeVisible();
+  await expect(page.locator('#btnBackupLaunch')).toBeVisible();
+  await expect(page.locator('.settingsInfo p')).toBeHidden();
+  await page.locator('.settingsInfo summary').click();
+  await expect(page.locator('.settingsInfo p')).toContainText('Veriler cihazda tutulur.');
+  await expect(page.locator('.settingsInfo p')).toBeVisible();
+  await expect(page.locator('.aiContextPurpose')).toBeVisible();
+  await expect(page.locator('#aiConsentConfirm')).toBeVisible();
+  await expect(page.locator('#aiConsentConfirm')).not.toBeChecked();
+  await expect(page.locator('#btnAiContextPreview')).toBeVisible();
+  await expect(page.locator('#notificationArchiveConsent')).toBeVisible();
+  await page.locator('#accSettingsHead').click();
+  await expect(page.locator('body')).toHaveAttribute('data-route','calendar');
+  await expect(page.locator('[data-view="calendar"]')).toHaveAttribute('aria-labelledby','calPill');
+  await expect(page.locator('#calGrid')).toBeVisible();
+  await expect(page.locator('#calPill')).toBeVisible();
+  await expect(page.locator('#accSettingsBody')).toBeHidden();
 });
