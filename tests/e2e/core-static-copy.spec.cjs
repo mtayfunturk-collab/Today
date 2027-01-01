@@ -73,7 +73,7 @@ test('Offline reload runs the cached binding dependency chain and preserves save
   await page.evaluate(() => navigator.serviceWorker.ready);
   await expect.poll(() => page.evaluate(() => Boolean(navigator.serviceWorker.controller))).toBe(true);
   const cached = await page.evaluate(async () => {
-    const cache = await caches.open('today-cache-today-v2-foundation-113');
+    const cache = await caches.open('today-cache-today-v2-foundation-114');
     return Promise.all(['core-static-copy-ui.mjs', 'core-static-copy.mjs', 'date-presentation.mjs', 'locales/core-tr.mjs']
       .map(async name => Boolean(await cache.match(new URL('./modules/' + name, location.href)))));
   });
@@ -98,4 +98,33 @@ test('Offline reload runs the cached binding dependency chain and preserves save
   await page.locator('#btnStart').click();
   await expect(page.locator('#note')).toHaveValue('Sentetik çevrimdışı not');
   expect(await page.evaluate(() => document.documentElement.lang)).toBe('tr');
+});
+
+
+test('UX-01A: minimal home, Core and module cards preserve actions and saved note', async ({ page, context }) => {
+  await context.addInitScript(() => Object.defineProperty(navigator, 'serviceWorker', { value: undefined }));
+  await open(page);
+  await expect(page.locator('#homeTitle')).toHaveText('Today II');
+  await expect(page.locator('[data-view="home"] > .sub')).toBeHidden();
+  await expect(page.locator('#buildTag')).toBeHidden();
+  await expect(page.locator('#btnTodayIIPreview')).toHaveText('Gözlemler (örnek)');
+  await page.locator('#btnStart').click();
+  await expect(page.locator('#coreModulesHint')).toBeHidden();
+  await expect(page.locator('.choice .cdesc').first()).toBeHidden();
+  await expect(page.locator('[data-view="pick"] .colors + .mini')).toBeHidden();
+  await expect(page.locator('#choices [role="radio"]')).toHaveCount(3);
+  await expect(page.locator('[data-view="pick"] .cbtn')).toHaveCount(12);
+  await page.locator('#note').fill('UX sentetik kayıt');
+  await page.locator('#btnHomeFromPick').click();
+  await expect(page.locator('[data-view="modules"] .moduleCard')).toHaveCount(7);
+  for (const desc of await page.locator('[data-view="modules"] .moduleText small').all()) await expect(desc).toBeHidden();
+  await page.locator('#btnCoreFromModules').click();
+  await expect(page.locator('#note')).toHaveValue('UX sentetik kayıt');
+  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('today_store_v2')).days[TodayDay.todayKey()]?.note)).toBe('UX sentetik kayıt');
+  await page.locator('#btnSettingsFromPick').click();
+  await expect(page.locator('#btnBackupLaunch')).toBeVisible();
+  await expect(page.locator('#buildTag')).toBeHidden();
+  await page.locator('.aboutDetails summary').click();
+  await expect(page.locator('#buildTag')).toBeVisible();
+  await expect(page.locator('#buildTag')).toContainText('2.23.3');
 });

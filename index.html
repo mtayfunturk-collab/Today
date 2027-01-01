@@ -1859,6 +1859,19 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
 #todayIIPreview article {padding:12px;border:1px solid var(--stroke);border-radius:12px;margin:10px 0}
 #todayIIPreview [hidden] {display:none!important}
 
+/* TD-II-UX-01A: hide redundant copy, not data or action feedback. */
+[data-view="home"] > .sub,
+[data-view="pick"] #coreModulesHint,
+[data-view="pick"] .cdesc,
+[data-view="pick"] .colors + .mini,
+[data-view="modules"] .moduleText small {display:none!important}
+[data-view="modules"] .moduleCard {min-height:104px;padding:12px 10px;gap:8px}
+[data-view="modules"] .moduleText strong {font-size:16px;line-height:1.25}
+[data-view="home"] .brandTagline {font-family:ui-monospace,monospace;text-align:center;color:var(--muted);font-size:14px;margin:0 0 24px;overflow-wrap:anywhere}
+#accSettingsBody .aboutDetails {margin-top:12px;color:var(--muted)}
+#accSettingsBody .aboutDetails summary {cursor:pointer;min-height:44px;display:list-item;padding:12px 0}
+#accSettingsBody .aboutDetails .build {text-align:left;margin:0 0 12px;opacity:1}
+
 </style>
 </head>
 
@@ -1878,11 +1891,11 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
       >
         <h1 class="title" id="homeTitle" data-view-title tabindex="-1">Today II</h1>
         <div class="sub">verileriniz sadece bu cihazda kaydedilmektedir.</div>
+        <p class="brandTagline">Integrated Intelligence</p>
 
         <button class="btn" id="btnStart" type="button">Başla</button>
-        <button class="ghost" id="btnTodayIIPreview" type="button" disabled>Today II · Gözlemler (örnek)</button>
+        <button class="ghost" id="btnTodayIIPreview" type="button" disabled>Gözlemler (örnek)</button>
 
-       <div class="build mini build" id="buildTag">build: —</div>
         <div class="status" id="statusHome" role="status" aria-live="polite" aria-atomic="true"></div>
       </div>
 
@@ -2051,7 +2064,7 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
             class="back"
             id="btnHomeFromPick"
             type="button"
-            aria-label="Modülleri aç" aria-describedby="coreModulesHint"
+            aria-label="Modülleri aç"
           >
             <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
           </button>
@@ -2079,7 +2092,6 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
             tabindex="0"
             aria-checked="false"
             aria-labelledby="choiceATitle"
-            aria-describedby="choiceADesc"
           >
             <div class="radio" aria-hidden="true"></div>
             <div>
@@ -2095,7 +2107,6 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
             tabindex="-1"
             aria-checked="false"
             aria-labelledby="choiceBTitle"
-            aria-describedby="choiceBDesc"
           >
             <div class="radio" aria-hidden="true"></div>
             <div>
@@ -2111,7 +2122,6 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
             tabindex="-1"
             aria-checked="false"
             aria-labelledby="choiceCTitle"
-            aria-describedby="choiceCDesc"
           >
             <div class="radio" aria-hidden="true"></div>
             <div>
@@ -3006,6 +3016,9 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
             <div class="mini" style="margin-top:12px;">
               Bu uygulama şu an backend kullanmıyor. Veriler cihazda tutulur.
             </div>
+            <details class="aboutDetails"><summary>Hakkında</summary>
+              <div class="build mini" id="buildTag">build: —</div>
+            </details>
 
             <div class="field" style="margin-top:12px;">
               <button class="btn" id="btnBackupLaunch" type="button" data-backup-launch>Tam yedek</button>

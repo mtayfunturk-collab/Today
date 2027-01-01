@@ -38,9 +38,9 @@ const { JSDOM } = require('jsdom');
     }
   });
 
-  await test('Catalog pins reviewed Today II home/brand source and parent', () => {
-    assert.equal(catalog.sourceRef, 'f582845d2d38638027bf038fe8a56314846b6095');
-    assert.equal(catalog.sourceBranch, 'task/td-ii-01-personal-baseline-experiment');
+  await test('Catalog pins reviewed Today II UX-01A source and parent', () => {
+    assert.equal(catalog.sourceRef, '0a0076fa71b123c92013b18f2e634aa825978b9b');
+    assert.equal(catalog.sourceBranch, 'task/td-ii-ux-01a-minimal');
     assert.equal(catalog.sourceSha256, createHash('sha256').update(html).digest('hex'));
     assert.notEqual(catalog.sourceSha256, '77e2283d83790441bc2b2b62fe08e08dc78abd4aaa781e931ad85fc19c6f6450');
   });

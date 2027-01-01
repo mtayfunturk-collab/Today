@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "purpose": "Source-aligned preparation catalog; not loaded by Today. Raw occurrences are evidence, not DOM bindings or complete UI coverage.",
-  "sourceRef": "f582845d2d38638027bf038fe8a56314846b6095",
-  "sourceSha256": "3a36427c2e37f403d1058d423a44a4f6b44cdd3e095f73a7d973604481a06d94",
-  "sourceBranch": "task/td-ii-01-personal-baseline-experiment",
+  "sourceRef": "0a0076fa71b123c92013b18f2e634aa825978b9b",
+  "sourceSha256": "fa47038d4daaea1d7c5b501c28d67d1fff7e7f9c2decec9277a69d74304ca1e9",
+  "sourceBranch": "task/td-ii-ux-01a-minimal",
   "completeEnglishRelease": false,
   "dictionaryModule": "modules/locales/core-tr.mjs",
   "priorCatalogSha256": "6788fba98e50d7cc3e4aa433717e54af79ec2a2f445d384374abf0b569bc4202",
@@ -37,15 +37,11 @@
             "lineText": "/* Today II: isolated home preview, themed without changing other views. */"
           },
           {
-            "line": 1879,
+            "line": 1892,
             "lineText": "        <h1 class=\"title\" id=\"homeTitle\" data-view-title tabindex=\"-1\">Today II</h1>"
           },
           {
-            "line": 1883,
-            "lineText": "        <button class=\"ghost\" id=\"btnTodayIIPreview\" type=\"button\" disabled>Today II · Gözlemler (örnek)</button>"
-          },
-          {
-            "line": 3388,
+            "line": 3401,
             "lineText": "        <h2 id=\"todayIIPreviewTitle\">Today II</h2>"
           }
         ]
@@ -63,15 +59,15 @@
         "literal": "Başla",
         "occurrences": [
           {
-            "line": 1882,
+            "line": 1896,
             "lineText": "        <button class=\"btn\" id=\"btnStart\" type=\"button\">Başla</button>"
           },
           {
-            "line": 1992,
+            "line": 2005,
             "lineText": "            <button id=\"focusStart\" type=\"button\">Başlat</button>"
           },
           {
-            "line": 3527,
+            "line": 3540,
             "lineText": "    text.textContent = copyText(\"startup.managerFailed\", \"Başlangıç yöneticisi yüklenemedi. Kayıtların silinmedi. İnternet bağlantını kontrol edip yeniden dene.\");"
           }
         ]
@@ -89,7 +85,7 @@
         "literal": "verileriniz sadece bu cihazda kaydedilmektedir.",
         "occurrences": [
           {
-            "line": 1880,
+            "line": 1893,
             "lineText": "        <div class=\"sub\">verileriniz sadece bu cihazda kaydedilmektedir.</div>"
           }
         ]
@@ -107,31 +103,31 @@
         "literal": "Alanlarım",
         "occurrences": [
           {
-            "line": 1899,
+            "line": 1912,
             "lineText": "    <h1 class=\"title\" id=\"modulesTitle\" data-view-title tabindex=\"-1\">Alanlarım</h1>"
           },
           {
-            "line": 1906,
+            "line": 1919,
             "lineText": "  <div class=\"moduleCards\" role=\"group\" aria-label=\"Alanlarım\">"
           },
           {
-            "line": 1982,
+            "line": 1995,
             "lineText": "        <div class=\"topbar\"><h1 class=\"title\" id=\"focusTitle\" data-view-title tabindex=\"-1\">Today Odak</h1><button class=\"back\" id=\"btnFocusBack\" type=\"button\">Alanlarım</button></div>"
           },
           {
-            "line": 2002,
+            "line": 2015,
             "lineText": "        <div class=\"topbar\"><h1 class=\"title\" id=\"plansTitle\" data-view-title tabindex=\"-1\">Today Planlar</h1><button class=\"back\" id=\"btnPlansBack\" type=\"button\">Alanlarım</button></div>"
           },
           {
-            "line": 2022,
+            "line": 2035,
             "lineText": "        <div class=\"topbar\"><h1 class=\"title\" id=\"placesTitle\" data-view-title tabindex=\"-1\">Today Yerler</h1><button class=\"back\" id=\"btnPlacesBack\" type=\"button\">Alanlarım</button></div>"
           },
           {
-            "line": 2992,
+            "line": 3002,
             "lineText": "            <nav class=\"settingsQuickNav\" aria-label=\"Core ve Alanlarım'a geçiş\">"
           },
           {
-            "line": 2994,
+            "line": 3004,
             "lineText": "              <button class=\"ghost\" id=\"btnModulesFromSettings\" type=\"button\">Alanlarım</button>"
           }
         ]
@@ -149,27 +145,27 @@
         "literal": "Today Core",
         "occurrences": [
           {
-            "line": 1919,
+            "line": 1932,
             "lineText": "        <strong id=\"moduleCoreTitle\">Today Core</strong>"
           },
           {
-            "line": 2156,
+            "line": 2166,
             "lineText": "    aria-label=\"Today Core\""
           },
           {
-            "line": 2738,
+            "line": 2748,
             "lineText": "      aria-label=\"Today Core\""
           },
           {
-            "line": 2807,
+            "line": 2817,
             "lineText": "      aria-label=\"Today Core\""
           },
           {
-            "line": 2845,
+            "line": 2855,
             "lineText": "          <button class=\"back\" id=\"btnBackToPick\" type=\"button\" aria-label=\"Today Core'a dön\">"
           },
           {
-            "line": 2993,
+            "line": 3003,
             "lineText": "              <button class=\"ghost\" id=\"btnCoreFromSettings\" type=\"button\">Today Core</button>"
           }
         ]
@@ -187,7 +183,7 @@
         "literal": "Günlük, notlar ve ajanda",
         "occurrences": [
           {
-            "line": 1920,
+            "line": 1933,
             "lineText": "        <small id=\"moduleCoreDesc\">Günlük, notlar ve ajanda</small>"
           }
         ]
@@ -205,31 +201,31 @@
         "literal": "Today Health",
         "occurrences": [
           {
-            "line": 1935,
+            "line": 1948,
             "lineText": "        <strong id=\"moduleHealthTitle\">Today Health</strong>"
           },
           {
-            "line": 2167,
+            "line": 2177,
             "lineText": "    aria-label=\"Today Health\""
           },
           {
-            "line": 2203,
+            "line": 2213,
             "lineText": "    <span class=\"pill\">Today Health</span>"
           },
           {
-            "line": 2748,
+            "line": 2758,
             "lineText": "      aria-label=\"Today Health\""
           },
           {
-            "line": 2817,
+            "line": 2827,
             "lineText": "      aria-label=\"Today Health\""
           },
           {
-            "line": 3749,
+            "line": 3762,
             "lineText": "      \"Today Health beslenme arayüzü yüklenemedi.\""
           },
           {
-            "line": 3760,
+            "line": 3773,
             "lineText": "      \"Today Health kütüphane yönetim arayüzü yüklenemedi.\""
           }
         ]
@@ -247,7 +243,7 @@
         "literal": "Beslenme, su ve yaşam",
         "occurrences": [
           {
-            "line": 1936,
+            "line": 1949,
             "lineText": "        <small id=\"moduleHealthDesc\">Beslenme, su ve yaşam</small>"
           }
         ]
@@ -265,27 +261,27 @@
         "literal": "Today Sky",
         "occurrences": [
           {
-            "line": 1951,
+            "line": 1964,
             "lineText": "        <strong id=\"moduleSkyTitle\">Today Sky</strong>"
           },
           {
-            "line": 2177,
+            "line": 2187,
             "lineText": "    aria-label=\"Today Sky\""
           },
           {
-            "line": 2759,
+            "line": 2769,
             "lineText": "      aria-label=\"Today Sky\""
           },
           {
-            "line": 2785,
+            "line": 2795,
             "lineText": "    <span class=\"pill\">Today Sky</span>"
           },
           {
-            "line": 2792,
+            "line": 2802,
             "lineText": "    <h1 class=\"q\" id=\"skyTitle\" data-view-title tabindex=\"-1\">Today Sky</h1>"
           },
           {
-            "line": 2827,
+            "line": 2837,
             "lineText": "      aria-label=\"Today Sky\""
           }
         ]
@@ -303,7 +299,7 @@
         "literal": "Haritan ve gökyüzü",
         "occurrences": [
           {
-            "line": 1952,
+            "line": 1965,
             "lineText": "        <small id=\"moduleSkyDesc\">Haritan ve gökyüzü</small>"
           }
         ]
@@ -321,27 +317,27 @@
         "literal": "Today Radio",
         "occurrences": [
           {
-            "line": 1957,
+            "line": 1970,
             "lineText": "  <button class=\"moduleCard\" id=\"btnModuleRadio\" type=\"button\" data-module=\"radio\" aria-label=\"Today Radio\">"
           },
           {
-            "line": 1958,
+            "line": 1971,
             "lineText": "    <span class=\"moduleIcon\" aria-hidden=\"true\">♫</span><span class=\"moduleText\"><strong>Today Radio</strong><small>Türkiye ve dünyadan istasyonlar</small></span>"
           },
           {
-            "line": 1975,
+            "line": 1988,
             "lineText": "        <div class=\"topbar\"><h1 class=\"title\" id=\"radioTitle\" data-view-title tabindex=\"-1\">Today Radio</h1><button class=\"back\" id=\"btnRadioBack\" type=\"button\">Modüller</button></div>"
           },
           {
-            "line": 2182,
+            "line": 2192,
             "lineText": "<button class=\"navItem\" type=\"button\" data-open-module=\"radio\" aria-label=\"Today Radio\"><span class=\"navIcon\" aria-hidden=\"true\">♫</span><span>Radio</span></button></nav>"
           },
           {
-            "line": 2764,
+            "line": 2774,
             "lineText": "  <button class=\"navItem\" type=\"button\" data-open-module=\"radio\" aria-label=\"Today Radio\"><span class=\"navIcon\" aria-hidden=\"true\">♫</span><span>Radio</span></button></nav>"
           },
           {
-            "line": 2833,
+            "line": 2843,
             "lineText": "  <button class=\"navItem\" type=\"button\" data-open-module=\"radio\" aria-label=\"Today Radio\"><span class=\"navIcon\" aria-hidden=\"true\">♫</span><span>Radio</span></button></nav>"
           }
         ]
@@ -359,11 +355,11 @@
         "literal": "Türkiye ve dünyadan istasyonlar",
         "occurrences": [
           {
-            "line": 1958,
+            "line": 1971,
             "lineText": "    <span class=\"moduleIcon\" aria-hidden=\"true\">♫</span><span class=\"moduleText\"><strong>Today Radio</strong><small>Türkiye ve dünyadan istasyonlar</small></span>"
           },
           {
-            "line": 1976,
+            "line": 1989,
             "lineText": "        <p class=\"sub\">Türkiye ve dünyadan istasyonları keşfet ve dinle.</p>"
           }
         ]
@@ -381,7 +377,7 @@
         "literal": "Takvimi aç",
         "occurrences": [
           {
-            "line": 2063,
+            "line": 2076,
             "lineText": "            aria-label=\"Takvimi aç\""
           }
         ]
@@ -399,7 +395,7 @@
         "literal": "Bugün sende ne oldu?",
         "occurrences": [
           {
-            "line": 2072,
+            "line": 2085,
             "lineText": "        <h1 class=\"q\" id=\"pickTitle\" data-view-title tabindex=\"-1\">Bugün sende ne oldu?</h1>"
           }
         ]
@@ -417,11 +413,11 @@
         "literal": "Bir şey oldu ama adı yok",
         "occurrences": [
           {
-            "line": 2086,
+            "line": 2098,
             "lineText": "              <div class=\"ctitle\" id=\"choiceATitle\">Bir şey oldu ama adı yok</div>"
           },
           {
-            "line": 4366,
+            "line": 4379,
             "lineText": "    A:\"Bir şey oldu ama adı yok\","
           }
         ]
@@ -439,7 +435,7 @@
         "literal": "Adını koyma. Sadece fark et.",
         "occurrences": [
           {
-            "line": 2087,
+            "line": 2099,
             "lineText": "              <div class=\"cdesc\" id=\"choiceADesc\">Adını koyma. Sadece fark et.</div>"
           }
         ]
@@ -457,11 +453,11 @@
         "literal": "Her şey çok net",
         "occurrences": [
           {
-            "line": 2102,
+            "line": 2113,
             "lineText": "              <div class=\"ctitle\" id=\"choiceBTitle\">Her şey çok net</div>"
           },
           {
-            "line": 4367,
+            "line": 4380,
             "lineText": "    B:\"Her şey çok net\","
           }
         ]
@@ -479,7 +475,7 @@
         "literal": "Bir cümleyle söyleyebiliyorsan tamam.",
         "occurrences": [
           {
-            "line": 2103,
+            "line": 2114,
             "lineText": "              <div class=\"cdesc\" id=\"choiceBDesc\">Bir cümleyle söyleyebiliyorsan tamam.</div>"
           }
         ]
@@ -497,15 +493,15 @@
         "literal": "Zordu bugün",
         "occurrences": [
           {
-            "line": 2118,
+            "line": 2128,
             "lineText": "              <div class=\"ctitle\" id=\"choiceCTitle\">Zordu bugün</div>"
           },
           {
-            "line": 3184,
+            "line": 3197,
             "lineText": "                  değerlendirir. “Zordu bugün” ile kısa uyku ya da düşük enerji"
           },
           {
-            "line": 4368,
+            "line": 4381,
             "lineText": "    C:\"Zordu bugün\""
           }
         ]
@@ -523,7 +519,7 @@
         "literal": "zorluklar olgunlaşma için gereklidir",
         "occurrences": [
           {
-            "line": 2119,
+            "line": 2129,
             "lineText": "              <div class=\"cdesc\" id=\"choiceCDesc\">zorluklar olgunlaşma için gereklidir</div>"
           }
         ]
@@ -541,7 +537,7 @@
         "literal": "Renk seçimi, opsiyonel",
         "occurrences": [
           {
-            "line": 2125,
+            "line": 2135,
             "lineText": "        <div class=\"colors\" role=\"group\" aria-label=\"Renk seçimi, opsiyonel\">"
           }
         ]
@@ -559,7 +555,7 @@
         "literal": "Renk seçmek zorunlu değil.",
         "occurrences": [
           {
-            "line": 2139,
+            "line": 2149,
             "lineText": "        <div class=\"mini\" style=\"text-align:center; margin-top:2px;\">Renk seçmek zorunlu değil.</div>"
           }
         ]
@@ -577,11 +573,11 @@
         "literal": "Lacivert",
         "occurrences": [
           {
-            "line": 2126,
+            "line": 2136,
             "lineText": "          <button class=\"cbtn\" type=\"button\" data-color=\"navy\" title=\"Lacivert\" aria-label=\"Lacivert\" aria-pressed=\"false\"></button>"
           },
           {
-            "line": 4372,
+            "line": 4385,
             "lineText": "    navy:\"Lacivert\","
           }
         ]
@@ -599,11 +595,11 @@
         "literal": "Turuncu",
         "occurrences": [
           {
-            "line": 2127,
+            "line": 2137,
             "lineText": "          <button class=\"cbtn\" type=\"button\" data-color=\"orange\" title=\"Turuncu\" aria-label=\"Turuncu\" aria-pressed=\"false\"></button>"
           },
           {
-            "line": 4373,
+            "line": 4386,
             "lineText": "    orange:\"Turuncu\","
           }
         ]
@@ -621,11 +617,11 @@
         "literal": "Kırmızı",
         "occurrences": [
           {
-            "line": 2128,
+            "line": 2138,
             "lineText": "          <button class=\"cbtn\" type=\"button\" data-color=\"red\" title=\"Kırmızı\" aria-label=\"Kırmızı\" aria-pressed=\"false\"></button>"
           },
           {
-            "line": 4374,
+            "line": 4387,
             "lineText": "    red:\"Kırmızı\","
           }
         ]
@@ -643,11 +639,11 @@
         "literal": "Mavi",
         "occurrences": [
           {
-            "line": 2129,
+            "line": 2139,
             "lineText": "          <button class=\"cbtn\" type=\"button\" data-color=\"blue\" title=\"Mavi\" aria-label=\"Mavi\" aria-pressed=\"false\"></button>"
           },
           {
-            "line": 4375,
+            "line": 4388,
             "lineText": "    blue:\"Mavi\","
           }
         ]
@@ -665,11 +661,11 @@
         "literal": "Sarı",
         "occurrences": [
           {
-            "line": 2130,
+            "line": 2140,
             "lineText": "          <button class=\"cbtn\" type=\"button\" data-color=\"yellow\" title=\"Sarı\" aria-label=\"Sarı\" aria-pressed=\"false\"></button>"
           },
           {
-            "line": 4376,
+            "line": 4389,
             "lineText": "    yellow:\"Sarı\","
           }
         ]
@@ -687,11 +683,11 @@
         "literal": "Yeşil",
         "occurrences": [
           {
-            "line": 2131,
+            "line": 2141,
             "lineText": "          <button class=\"cbtn\" type=\"button\" data-color=\"green\" title=\"Yeşil\" aria-label=\"Yeşil\" aria-pressed=\"false\"></button>"
           },
           {
-            "line": 4377,
+            "line": 4390,
             "lineText": "    green:\"Yeşil\","
           }
         ]
@@ -709,11 +705,11 @@
         "literal": "Derin",
         "occurrences": [
           {
-            "line": 2132,
+            "line": 2142,
             "lineText": "          <button class=\"cbtn\" type=\"button\" data-color=\"deep\" title=\"Derin\" aria-label=\"Derin\" aria-pressed=\"false\"></button>"
           },
           {
-            "line": 4378,
+            "line": 4391,
             "lineText": "    deep:\"Derin\","
           }
         ]
@@ -731,7 +727,7 @@
         "literal": "Not (opsiyonel)",
         "occurrences": [
           {
-            "line": 2143,
+            "line": 2153,
             "lineText": "          <label class=\"mini\" for=\"note\" style=\"margin:0 0 8px; display:block;\">Not (opsiyonel)</label>"
           }
         ]
@@ -749,7 +745,7 @@
         "literal": "Bugünden küçük bir not…",
         "occurrences": [
           {
-            "line": 2144,
+            "line": 2154,
             "lineText": "          <textarea id=\"note\" placeholder=\"Bugünden küçük bir not…\"></textarea>"
           }
         ]
@@ -767,7 +763,7 @@
         "literal": "Bugünü sıfırla",
         "occurrences": [
           {
-            "line": 2148,
+            "line": 2158,
             "lineText": "          <button class=\"ghost\" id=\"btnResetToday\" type=\"button\">Bugünü sıfırla</button>"
           }
         ]
@@ -785,15 +781,15 @@
         "literal": "Today ana modülleri",
         "occurrences": [
           {
-            "line": 2151,
+            "line": 2161,
             "lineText": "        <nav class=\"bottomNav\" aria-label=\"Today ana modülleri\">"
           },
           {
-            "line": 2733,
+            "line": 2743,
             "lineText": "  <nav class=\"bottomNav\" aria-label=\"Today ana modülleri\">"
           },
           {
-            "line": 2802,
+            "line": 2812,
             "lineText": "  <nav class=\"bottomNav\" aria-label=\"Today ana modülleri\">"
           }
         ]
@@ -819,19 +815,19 @@
             "lineText": "    /* Alt toolbar (Takvim / İstatistik / Ayarlar) */"
           },
           {
-            "line": 2018,
+            "line": 2031,
             "lineText": "        <p class=\"mini\">Planlar yalnız bu cihazda saklanır. Takvime, AI'a veya başka bir servise aktarılmaz.</p>"
           },
           {
-            "line": 2063,
+            "line": 2076,
             "lineText": "            aria-label=\"Takvimi aç\""
           },
           {
-            "line": 2856,
+            "line": 2866,
             "lineText": "            Takvim"
           },
           {
-            "line": 4150,
+            "line": 4163,
             "lineText": "    $(\"#calPill\").textContent = window.TodayCalendarCopy?.title || \"Takvim\";"
           }
         ]
@@ -849,7 +845,7 @@
         "literal": "Today Core'a dön",
         "occurrences": [
           {
-            "line": 2845,
+            "line": 2855,
             "lineText": "          <button class=\"back\" id=\"btnBackToPick\" type=\"button\" aria-label=\"Today Core'a dön\">"
           }
         ]
@@ -867,7 +863,7 @@
         "literal": "İstatistiği aç",
         "occurrences": [
           {
-            "line": 2862,
+            "line": 2872,
             "lineText": "            aria-label=\"İstatistiği aç\""
           }
         ]
@@ -885,7 +881,7 @@
         "literal": "Sadece bu ay görünür.",
         "occurrences": [
           {
-            "line": 2872,
+            "line": 2882,
             "lineText": "          <div class=\"mini\" id=\"calHint\">Sadece bu ay görünür.</div>"
           }
         ]
@@ -907,11 +903,11 @@
             "lineText": "    /* Alt toolbar (Takvim / İstatistik / Ayarlar) */"
           },
           {
-            "line": 2891,
+            "line": 2901,
             "lineText": "            İstatistik"
           },
           {
-            "line": 2914,
+            "line": 2924,
             "lineText": "            <span>İstatistik</span>"
           }
         ]
@@ -933,19 +929,19 @@
             "lineText": "    /* Alt toolbar (Takvim / İstatistik / Ayarlar) */"
           },
           {
-            "line": 1902,
+            "line": 1915,
             "lineText": "      <button class=\"ghost\" id=\"btnSettingsFromModules\" type=\"button\">Ayarlar</button>"
           },
           {
-            "line": 2070,
+            "line": 2083,
             "lineText": "        <div class=\"coreQuickNav\"><button class=\"ghost\" id=\"btnSettingsFromPick\" type=\"button\">Ayarlar</button></div>"
           },
           {
-            "line": 2900,
+            "line": 2910,
             "lineText": "            Ayarlar"
           },
           {
-            "line": 2988,
+            "line": 2998,
             "lineText": "            <span>Ayarlar</span>"
           }
         ]
@@ -963,7 +959,7 @@
         "literal": "Tema",
         "occurrences": [
           {
-            "line": 2997,
+            "line": 3007,
             "lineText": "              <label class=\"mini\" for=\"themeSelect\">Tema</label>"
           }
         ]
@@ -981,15 +977,15 @@
         "literal": "Varsayılan",
         "occurrences": [
           {
-            "line": 2452,
+            "line": 2462,
             "lineText": "            <span class=\"healthFieldLabel\">Varsayılan miktar</span>"
           },
           {
-            "line": 2999,
+            "line": 3009,
             "lineText": "                <option value=\"system\">Varsayılan</option>"
           },
           {
-            "line": 3135,
+            "line": 3148,
             "lineText": "                    Varsayılan olarak kapalıdır. Yalnız kullanıcının bağladığı,"
           }
         ]
@@ -1007,7 +1003,7 @@
         "literal": "Açık",
         "occurrences": [
           {
-            "line": 3000,
+            "line": 3010,
             "lineText": "                <option value=\"light\">Açık</option>"
           }
         ]
@@ -1025,7 +1021,7 @@
         "literal": "Koyu",
         "occurrences": [
           {
-            "line": 3001,
+            "line": 3011,
             "lineText": "                <option value=\"dark\">Koyu</option>"
           }
         ]
@@ -1043,7 +1039,7 @@
         "literal": "Kontrastlı",
         "occurrences": [
           {
-            "line": 3002,
+            "line": 3012,
             "lineText": "                <option value=\"contrast\">Kontrastlı</option>"
           }
         ]
@@ -1061,7 +1057,7 @@
         "literal": "Bu uygulama şu an backend kullanmıyor. Veriler cihazda tutulur.",
         "occurrences": [
           {
-            "line": 3007,
+            "line": 3017,
             "lineText": "              Bu uygulama şu an backend kullanmıyor. Veriler cihazda tutulur."
           }
         ]
@@ -1079,11 +1075,11 @@
         "literal": "Gün içi giriş ritmi (00:00 → 23:59)",
         "occurrences": [
           {
-            "line": 2919,
+            "line": 2929,
             "lineText": "              <div class=\"chartTitle\" id=\"chartLabel\">Gün içi giriş ritmi (00:00 → 23:59)</div>"
           },
           {
-            "line": 4597,
+            "line": 4610,
             "lineText": "    if(mode===\"hour\"){ arr = seriesHour(); $(\"#chartLabel\").textContent = statisticsText(window.TodayStatisticsCopy?.titles?.hour, \"Gün içi giriş ritmi (00:00 → 23:59)\"); }"
           }
         ]
@@ -1101,7 +1097,7 @@
         "literal": "Son 7 gün ivmesi",
         "occurrences": [
           {
-            "line": 4598,
+            "line": 4611,
             "lineText": "    if(mode===\"day\"){ arr = seriesDay(); $(\"#chartLabel\").textContent = statisticsText(window.TodayStatisticsCopy?.titles?.day, \"Son 7 gün ivmesi\"); }"
           }
         ]
@@ -1119,7 +1115,7 @@
         "literal": "Son 4 hafta ivmesi",
         "occurrences": [
           {
-            "line": 4599,
+            "line": 4612,
             "lineText": "    if(mode===\"week\"){ arr = seriesWeek(); $(\"#chartLabel\").textContent = statisticsText(window.TodayStatisticsCopy?.titles?.week, \"Son 4 hafta ivmesi\"); }"
           }
         ]
@@ -1137,7 +1133,7 @@
         "literal": "Son 12 ay ivmesi",
         "occurrences": [
           {
-            "line": 4600,
+            "line": 4613,
             "lineText": "    if(mode===\"month\"){ arr = seriesMonth(); $(\"#chartLabel\").textContent = statisticsText(window.TodayStatisticsCopy?.titles?.month, \"Son 12 ay ivmesi\"); }"
           }
         ]
@@ -1155,7 +1151,7 @@
         "literal": "Soldan sağa: gün akışı. Aşağıdan yukarı: biriken ivme.",
         "occurrences": [
           {
-            "line": 2939,
+            "line": 2949,
             "lineText": "                Soldan sağa: gün akışı. Aşağıdan yukarı: biriken ivme."
           }
         ]
@@ -1173,7 +1169,7 @@
         "literal": "Grafik verisi hazırlanıyor.",
         "occurrences": [
           {
-            "line": 2941,
+            "line": 2951,
             "lineText": "              <div class=\"visuallyHidden\" id=\"chartSummary\">Grafik verisi hazırlanıyor.</div>"
           }
         ]
@@ -1191,7 +1187,7 @@
         "literal": "Grafik zaman aralığı",
         "occurrences": [
           {
-            "line": 2943,
+            "line": 2953,
             "lineText": "              <div class=\"modeRow\" role=\"group\" aria-label=\"Grafik zaman aralığı\">"
           }
         ]
@@ -1209,7 +1205,7 @@
         "literal": "Saatlik grafik",
         "occurrences": [
           {
-            "line": 2944,
+            "line": 2954,
             "lineText": "                <button class=\"mode active\" type=\"button\" data-mode=\"hour\" title=\"Saat\" aria-label=\"Saatlik grafik\" aria-pressed=\"true\">🕒</button>"
           }
         ]
@@ -1227,7 +1223,7 @@
         "literal": "Son 7 gün grafiği",
         "occurrences": [
           {
-            "line": 2945,
+            "line": 2955,
             "lineText": "                <button class=\"mode\" type=\"button\" data-mode=\"day\" title=\"Gün\" aria-label=\"Son 7 gün grafiği\" aria-pressed=\"false\">📅</button>"
           }
         ]
@@ -1245,7 +1241,7 @@
         "literal": "Son 4 hafta grafiği",
         "occurrences": [
           {
-            "line": 2946,
+            "line": 2956,
             "lineText": "                <button class=\"mode\" type=\"button\" data-mode=\"week\" title=\"Hafta\" aria-label=\"Son 4 hafta grafiği\" aria-pressed=\"false\">📆</button>"
           }
         ]
@@ -1263,7 +1259,7 @@
         "literal": "Son 12 ay grafiği",
         "occurrences": [
           {
-            "line": 2947,
+            "line": 2957,
             "lineText": "                <button class=\"mode\" type=\"button\" data-mode=\"month\" title=\"Ay\" aria-label=\"Son 12 ay grafiği\" aria-pressed=\"false\">🗓️</button>"
           }
         ]
@@ -1281,7 +1277,7 @@
         "literal": "Özet",
         "occurrences": [
           {
-            "line": 2960,
+            "line": 2970,
             "lineText": "                <span>Özet</span><span class=\"mini\" aria-hidden=\"true\">▼</span>"
           }
         ]
@@ -1299,7 +1295,7 @@
         "literal": "CSV indir",
         "occurrences": [
           {
-            "line": 2968,
+            "line": 2978,
             "lineText": "              <button class=\"ghost\" id=\"btnExport\" type=\"button\">CSV indir</button>"
           }
         ]
@@ -1317,7 +1313,7 @@
         "literal": "Bugün loglarını temizle",
         "occurrences": [
           {
-            "line": 2969,
+            "line": 2979,
             "lineText": "              <button class=\"ghost\" id=\"btnClearTodayLogs\" type=\"button\">Bugün loglarını temizle</button>"
           }
         ]
@@ -1335,7 +1331,7 @@
         "literal": "Geçmiş günler düzenlenemez.",
         "occurrences": [
           {
-            "line": 3916,
+            "line": 3929,
             "lineText": "    $(\"#statusPick\").textContent = editable ? \"\" : coreMessage(\"core.readOnly\", \"Geçmiş günler düzenlenemez.\");"
           }
         ]
@@ -1353,7 +1349,7 @@
         "literal": "Kaydedildi.",
         "occurrences": [
           {
-            "line": 3989,
+            "line": 4002,
             "lineText": "        ? coreMessage(\"core.saved\", \"Kaydedildi.\")"
           }
         ]
@@ -1371,7 +1367,7 @@
         "literal": "Renk kaydedildi.",
         "occurrences": [
           {
-            "line": 4049,
+            "line": 4062,
             "lineText": "        ? coreMessage(\"core.colorSaved\", \"Renk kaydedildi.\")"
           }
         ]
@@ -1389,7 +1385,7 @@
         "literal": "Not kaydedildi.",
         "occurrences": [
           {
-            "line": 4076,
+            "line": 4089,
             "lineText": "        ? coreMessage(\"core.noteSaved\", \"Not kaydedildi.\")"
           }
         ]
@@ -1407,7 +1403,7 @@
         "literal": "Bugün temizlendi.",
         "occurrences": [
           {
-            "line": 4113,
+            "line": 4126,
             "lineText": "      ? coreMessage(\"core.todayCleared\", \"Bugün temizlendi.\")"
           }
         ]
@@ -1425,7 +1421,7 @@
         "literal": "Today başlatılamadı",
         "occurrences": [
           {
-            "line": 3522,
+            "line": 3535,
             "lineText": "    title.textContent = copyText(\"startup.failed\", \"Today başlatılamadı\");"
           }
         ]
@@ -1443,7 +1439,7 @@
         "literal": "Yeniden dene",
         "occurrences": [
           {
-            "line": 3534,
+            "line": 3547,
             "lineText": "    retryButton.textContent = copyText(\"common.retry\", \"Yeniden dene\");"
           }
         ]
@@ -1461,7 +1457,7 @@
         "literal": "Core’a dön",
         "occurrences": [
           {
-            "line": 1901,
+            "line": 1914,
             "lineText": "      <button class=\"ghost\" id=\"btnCoreFromModules\" type=\"button\">Core’a dön</button>"
           }
         ]
@@ -1479,8 +1475,8 @@
         "literal": "Modülleri aç",
         "occurrences": [
           {
-            "line": 2054,
-            "lineText": "            aria-label=\"Modülleri aç\" aria-describedby=\"coreModulesHint\""
+            "line": 2067,
+            "lineText": "            aria-label=\"Modülleri aç\""
           }
         ]
       },
@@ -1497,7 +1493,7 @@
         "literal": "Diğer modüller için ızgara simgesine dokun.",
         "occurrences": [
           {
-            "line": 2069,
+            "line": 2082,
             "lineText": "        <p class=\"hint\" id=\"coreModulesHint\">Diğer modüller için ızgara simgesine dokun.</p>"
           }
         ]
@@ -1515,11 +1511,11 @@
         "literal": "Pembe",
         "occurrences": [
           {
-            "line": 2133,
+            "line": 2143,
             "lineText": "          <button class=\"cbtn\" type=\"button\" data-color=\"pink\" title=\"Pembe\" aria-label=\"Pembe\" aria-pressed=\"false\"></button>"
           },
           {
-            "line": 4379,
+            "line": 4392,
             "lineText": "    pink:\"Pembe\","
           }
         ]
@@ -1537,11 +1533,11 @@
         "literal": "Mor",
         "occurrences": [
           {
-            "line": 2134,
+            "line": 2144,
             "lineText": "          <button class=\"cbtn\" type=\"button\" data-color=\"purple\" title=\"Mor\" aria-label=\"Mor\" aria-pressed=\"false\"></button>"
           },
           {
-            "line": 4380,
+            "line": 4393,
             "lineText": "    purple:\"Mor\","
           }
         ]
@@ -1559,11 +1555,11 @@
         "literal": "Turkuaz",
         "occurrences": [
           {
-            "line": 2135,
+            "line": 2145,
             "lineText": "          <button class=\"cbtn\" type=\"button\" data-color=\"teal\" title=\"Turkuaz\" aria-label=\"Turkuaz\" aria-pressed=\"false\"></button>"
           },
           {
-            "line": 4381,
+            "line": 4394,
             "lineText": "    teal:\"Turkuaz\","
           }
         ]
@@ -1581,11 +1577,11 @@
         "literal": "Nane",
         "occurrences": [
           {
-            "line": 2136,
+            "line": 2146,
             "lineText": "          <button class=\"cbtn\" type=\"button\" data-color=\"mint\" title=\"Nane\" aria-label=\"Nane\" aria-pressed=\"false\"></button>"
           },
           {
-            "line": 4382,
+            "line": 4395,
             "lineText": "    mint:\"Nane\","
           }
         ]
@@ -1631,31 +1627,31 @@
             "lineText": " [data-view=\"health\"] :is(.healthLibraryEditorGrid,.healthLibraryNutritionGrid,.healthLibraryMetaGrid,.healthRecipeIngredientControls,.healthConsumptionEditor) {grid-template-columns:minmax(0,1fr)}"
           },
           {
-            "line": 2137,
+            "line": 2147,
             "lineText": "          <button class=\"cbtn\" type=\"button\" data-color=\"gray\" title=\"Gri\" aria-label=\"Gri\" aria-pressed=\"false\"></button>"
           },
           {
-            "line": 2437,
+            "line": 2447,
             "lineText": "        <div class=\"healthLibraryEditorGrid\">"
           },
           {
-            "line": 2489,
+            "line": 2499,
             "lineText": "          <div class=\"healthLibraryNutritionGrid\">"
           },
           {
-            "line": 2597,
+            "line": 2607,
             "lineText": "        <div class=\"healthLibraryMetaGrid\">"
           },
           {
-            "line": 2877,
+            "line": 2887,
             "lineText": "          id=\"calGrid\""
           },
           {
-            "line": 4152,
+            "line": 4165,
             "lineText": "    const grid = $(\"#calGrid\");"
           },
           {
-            "line": 4383,
+            "line": 4396,
             "lineText": "    gray:\"Gri\""
           }
         ]
@@ -1673,7 +1669,7 @@
         "literal": "Not kaydedilemedi. Taslak bu oturumda korunuyor.",
         "occurrences": [
           {
-            "line": 4077,
+            "line": 4090,
             "lineText": "        : coreMessage(\"core.noteFailed\", \"Not kaydedilemedi. Taslak bu oturumda korunuyor.\"));"
           }
         ]
@@ -1691,7 +1687,7 @@
         "literal": "Saat",
         "occurrences": [
           {
-            "line": 2944,
+            "line": 2954,
             "lineText": "                <button class=\"mode active\" type=\"button\" data-mode=\"hour\" title=\"Saat\" aria-label=\"Saatlik grafik\" aria-pressed=\"true\">🕒</button>"
           }
         ]
@@ -1709,47 +1705,47 @@
         "literal": "Gün",
         "occurrences": [
           {
-            "line": 1920,
+            "line": 1933,
             "lineText": "        <small id=\"moduleCoreDesc\">Günlük, notlar ve ajanda</small>"
           },
           {
-            "line": 2008,
+            "line": 2021,
             "lineText": "          <label id=\"planDayRow\" hidden>Gün <input id=\"planDay\" type=\"date\"></label>"
           },
           {
-            "line": 2691,
+            "line": 2701,
             "lineText": "        <h2 class=\"healthSectionTitle\" id=\"healthPlanTitle\">Günün planı</h2>"
           },
           {
-            "line": 2701,
+            "line": 2711,
             "lineText": "        <h2 class=\"healthSectionTitle\" id=\"healthEntriesTitle\">Günün kayıtları</h2>"
           },
           {
-            "line": 2919,
+            "line": 2929,
             "lineText": "              <div class=\"chartTitle\" id=\"chartLabel\">Gün içi giriş ritmi (00:00 → 23:59)</div>"
           },
           {
-            "line": 2945,
+            "line": 2955,
             "lineText": "                <button class=\"mode\" type=\"button\" data-mode=\"day\" title=\"Gün\" aria-label=\"Son 7 gün grafiği\" aria-pressed=\"false\">📅</button>"
           },
           {
-            "line": 3027,
+            "line": 3040,
             "lineText": "                  <legend>Günlük kayıtlar</legend>"
           },
           {
-            "line": 3035,
+            "line": 3048,
             "lineText": "                    Günlük seçim"
           },
           {
-            "line": 3044,
+            "line": 3057,
             "lineText": "                    Günlük renk"
           },
           {
-            "line": 3052,
+            "line": 3065,
             "lineText": "                    Günlük not metni"
           },
           {
-            "line": 4597,
+            "line": 4610,
             "lineText": "    if(mode===\"hour\"){ arr = seriesHour(); $(\"#chartLabel\").textContent = statisticsText(window.TodayStatisticsCopy?.titles?.hour, \"Gün içi giriş ritmi (00:00 → 23:59)\"); }"
           }
         ]
@@ -1767,7 +1763,7 @@
         "literal": "Hafta",
         "occurrences": [
           {
-            "line": 2946,
+            "line": 2956,
             "lineText": "                <button class=\"mode\" type=\"button\" data-mode=\"week\" title=\"Hafta\" aria-label=\"Son 4 hafta grafiği\" aria-pressed=\"false\">📆</button>"
           }
         ]
@@ -1789,23 +1785,23 @@
             "lineText": "    /* Alt toolbar (Takvim / İstatistik / Ayarlar) */"
           },
           {
-            "line": 1902,
+            "line": 1915,
             "lineText": "      <button class=\"ghost\" id=\"btnSettingsFromModules\" type=\"button\">Ayarlar</button>"
           },
           {
-            "line": 2070,
+            "line": 2083,
             "lineText": "        <div class=\"coreQuickNav\"><button class=\"ghost\" id=\"btnSettingsFromPick\" type=\"button\">Ayarlar</button></div>"
           },
           {
-            "line": 2900,
+            "line": 2910,
             "lineText": "            Ayarlar"
           },
           {
-            "line": 2947,
+            "line": 2957,
             "lineText": "                <button class=\"mode\" type=\"button\" data-mode=\"month\" title=\"Ay\" aria-label=\"Son 12 ay grafiği\" aria-pressed=\"false\">🗓️</button>"
           },
           {
-            "line": 2988,
+            "line": 2998,
             "lineText": "            <span>Ayarlar</span>"
           }
         ]
@@ -1823,7 +1819,7 @@
         "literal": "Not: “değişim logları” sadece bugün görünür, yarına kalmaz (ama veri saklanır).",
         "occurrences": [
           {
-            "line": 2973,
+            "line": 2983,
             "lineText": "              Not: “değişim logları” sadece bugün görünür, yarına kalmaz (ama veri saklanır)."
           }
         ]
@@ -1841,15 +1837,15 @@
         "literal": "Değişiklik tam kaydedilemedi. Tekrar deneyebilirsin.",
         "occurrences": [
           {
-            "line": 3990,
+            "line": 4003,
             "lineText": "        : coreMessage(\"core.changeFailed\", \"Değişiklik tam kaydedilemedi. Tekrar deneyebilirsin.\"));"
           },
           {
-            "line": 4050,
+            "line": 4063,
             "lineText": "        : coreMessage(\"core.changeFailed\", \"Değişiklik tam kaydedilemedi. Tekrar deneyebilirsin.\"));"
           },
           {
-            "line": 4114,
+            "line": 4127,
             "lineText": "      : coreMessage(\"core.changeFailed\", \"Değişiklik tam kaydedilemedi. Tekrar deneyebilirsin.\"));"
           }
         ]
@@ -1867,7 +1863,7 @@
         "literal": "Pzt",
         "occurrences": [
           {
-            "line": 4161,
+            "line": 4174,
             "lineText": "      [\"Pzt\",\"Pazartesi\"],"
           }
         ]
@@ -1885,11 +1881,11 @@
         "literal": "Pazartesi",
         "occurrences": [
           {
-            "line": 4135,
+            "line": 4148,
             "lineText": "    // TR haftası: Pazartesi başlangıç gibi düşünelim (1)"
           },
           {
-            "line": 4161,
+            "line": 4174,
             "lineText": "      [\"Pzt\",\"Pazartesi\"],"
           }
         ]
@@ -1907,7 +1903,7 @@
         "literal": "Sal",
         "occurrences": [
           {
-            "line": 4162,
+            "line": 4175,
             "lineText": "      [\"Sal\",\"Salı\"],"
           }
         ]
@@ -1925,7 +1921,7 @@
         "literal": "Salı",
         "occurrences": [
           {
-            "line": 4162,
+            "line": 4175,
             "lineText": "      [\"Sal\",\"Salı\"],"
           }
         ]
@@ -1943,7 +1939,7 @@
         "literal": "Çar",
         "occurrences": [
           {
-            "line": 4163,
+            "line": 4176,
             "lineText": "      [\"Çar\",\"Çarşamba\"],"
           }
         ]
@@ -1961,7 +1957,7 @@
         "literal": "Çarşamba",
         "occurrences": [
           {
-            "line": 4163,
+            "line": 4176,
             "lineText": "      [\"Çar\",\"Çarşamba\"],"
           }
         ]
@@ -1979,7 +1975,7 @@
         "literal": "Per",
         "occurrences": [
           {
-            "line": 4164,
+            "line": 4177,
             "lineText": "      [\"Per\",\"Perşembe\"],"
           }
         ]
@@ -1997,7 +1993,7 @@
         "literal": "Perşembe",
         "occurrences": [
           {
-            "line": 4164,
+            "line": 4177,
             "lineText": "      [\"Per\",\"Perşembe\"],"
           }
         ]
@@ -2015,11 +2011,11 @@
         "literal": "Cum",
         "occurrences": [
           {
-            "line": 4165,
+            "line": 4178,
             "lineText": "      [\"Cum\",\"Cuma\"],"
           },
           {
-            "line": 4166,
+            "line": 4179,
             "lineText": "      [\"Cmt\",\"Cumartesi\"],"
           }
         ]
@@ -2037,11 +2033,11 @@
         "literal": "Cuma",
         "occurrences": [
           {
-            "line": 4165,
+            "line": 4178,
             "lineText": "      [\"Cum\",\"Cuma\"],"
           },
           {
-            "line": 4166,
+            "line": 4179,
             "lineText": "      [\"Cmt\",\"Cumartesi\"],"
           }
         ]
@@ -2059,7 +2055,7 @@
         "literal": "Cmt",
         "occurrences": [
           {
-            "line": 4166,
+            "line": 4179,
             "lineText": "      [\"Cmt\",\"Cumartesi\"],"
           }
         ]
@@ -2077,7 +2073,7 @@
         "literal": "Cumartesi",
         "occurrences": [
           {
-            "line": 4166,
+            "line": 4179,
             "lineText": "      [\"Cmt\",\"Cumartesi\"],"
           }
         ]
@@ -2095,15 +2091,15 @@
         "literal": "Paz",
         "occurrences": [
           {
-            "line": 4135,
+            "line": 4148,
             "lineText": "    // TR haftası: Pazartesi başlangıç gibi düşünelim (1)"
           },
           {
-            "line": 4161,
+            "line": 4174,
             "lineText": "      [\"Pzt\",\"Pazartesi\"],"
           },
           {
-            "line": 4167,
+            "line": 4180,
             "lineText": "      [\"Paz\",\"Pazar\"]"
           }
         ]
@@ -2121,15 +2117,15 @@
         "literal": "Pazar",
         "occurrences": [
           {
-            "line": 4135,
+            "line": 4148,
             "lineText": "    // TR haftası: Pazartesi başlangıç gibi düşünelim (1)"
           },
           {
-            "line": 4161,
+            "line": 4174,
             "lineText": "      [\"Pzt\",\"Pazartesi\"],"
           },
           {
-            "line": 4167,
+            "line": 4180,
             "lineText": "      [\"Paz\",\"Pazar\"]"
           }
         ]
@@ -2147,11 +2143,11 @@
         "literal": "geçmiş gün",
         "occurrences": [
           {
-            "line": 3783,
+            "line": 3796,
             "lineText": "     - geçmiş günler: görüntülenir ama değiştirilemez"
           },
           {
-            "line": 4219,
+            "line": 4232,
             "lineText": "          ? calendarText(\"past\", \"geçmiş gün\")"
           }
         ]
@@ -2169,11 +2165,11 @@
         "literal": "gelecek gün",
         "occurrences": [
           {
-            "line": 3784,
+            "line": 3797,
             "lineText": "     - gelecek günler: seçilemez"
           },
           {
-            "line": 4221,
+            "line": 4234,
             "lineText": "            ? calendarText(\"future\", \"gelecek gün\")"
           }
         ]
@@ -2191,59 +2187,59 @@
         "literal": "bugün",
         "occurrences": [
           {
-            "line": 2118,
+            "line": 2128,
             "lineText": "              <div class=\"ctitle\" id=\"choiceCTitle\">Zordu bugün</div>"
           },
           {
-            "line": 2973,
+            "line": 2983,
             "lineText": "              Not: “değişim logları” sadece bugün görünür, yarına kalmaz (ama veri saklanır)."
           },
           {
-            "line": 3184,
+            "line": 3197,
             "lineText": "                  değerlendirir. “Zordu bugün” ile kısa uyku ya da düşük enerji"
           },
           {
-            "line": 3782,
+            "line": 3795,
             "lineText": "     - sadece bugün düzenlenebilir"
           },
           {
-            "line": 3912,
+            "line": 3925,
             "lineText": "    // bugün değilse: tüm seçim alanlarını disable gibi yap"
           },
           {
-            "line": 3922,
+            "line": 3935,
             "lineText": "    // sadece bugün gösterilecek ama saklanacak → yine de çok büyümesin"
           },
           {
-            "line": 4092,
+            "line": 4105,
             "lineText": "  // bugünü sıfırla (sadece bugün)"
           },
           {
-            "line": 4222,
+            "line": 4235,
             "lineText": "            : calendarText(\"today\", \"bugün\");"
           },
           {
-            "line": 4256,
+            "line": 4269,
             "lineText": "      // sadece bugün tıklanabilir (düzenleme kuralı)"
           },
           {
-            "line": 4260,
+            "line": 4273,
             "lineText": "          // bugüne geri dön ve düzenle"
           },
           {
-            "line": 4368,
+            "line": 4381,
             "lineText": "    C:\"Zordu bugün\""
           },
           {
-            "line": 4456,
+            "line": 4469,
             "lineText": "  /* “değişim logları” sadece bugün ekranda görünsün, istenirse temizle */"
           },
           {
-            "line": 4472,
+            "line": 4485,
             "lineText": "    // bugün: saatlik giriş sayıları (00-23)"
           },
           {
-            "line": 4678,
+            "line": 4691,
             "lineText": "  // home açılışında bugünün accent'ini hazırla"
           }
         ]
@@ -2261,11 +2257,11 @@
         "literal": "kayıt yok",
         "occurrences": [
           {
-            "line": 2720,
+            "line": 2730,
             "lineText": "        <li class=\"healthEmptyItem\">Bu gün için arşivlenen kayıt yok.</li>"
           },
           {
-            "line": 4226,
+            "line": 4239,
             "lineText": "          : calendarText(\"noRecord\", \"kayıt yok\");"
           }
         ]
@@ -2283,7 +2279,7 @@
         "literal": "not var",
         "occurrences": [
           {
-            "line": 4215,
+            "line": 4228,
             "lineText": "      if(d && d.note) recordParts.push(calendarText(\"hasNote\", \"not var\"));"
           }
         ]
@@ -2303,7 +2299,7 @@
         "literal": "renk {color}",
         "occurrences": [
           {
-            "line": 4214,
+            "line": 4227,
             "lineText": "      if(d && d.color) recordParts.push(calendarText(\"color\", \"renk {color}\").replace(\"{color}\", () => coreDisplayLabel(\"colors\", d.color, colorLabelTR(d.color))));"
           }
         ]
@@ -2321,7 +2317,7 @@
         "literal": ". Düzenlemek için Enter veya Boşluk tuşuna basın",
         "occurrences": [
           {
-            "line": 4233,
+            "line": 4246,
             "lineText": "            ? calendarText(\"editHint\", \". Düzenlemek için Enter veya Boşluk tuşuna basın\")"
           }
         ]
@@ -2422,7 +2418,7 @@
         "literal": "Başlangıç yöneticisi yüklenemedi. Kayıtların silinmedi. İnternet bağlantını kontrol edip yeniden dene.",
         "occurrences": [
           {
-            "line": 3527,
+            "line": 3540,
             "lineText": "    text.textContent = copyText(\"startup.managerFailed\", \"Başlangıç yöneticisi yüklenemedi. Kayıtların silinmedi. İnternet bağlantını kontrol edip yeniden dene.\");"
           }
         ]
@@ -2944,7 +2940,7 @@
         "literal": "Grafik verisi hazırlanıyor.",
         "occurrences": [
           {
-            "line": 2941,
+            "line": 2951,
             "lineText": "              <div class=\"visuallyHidden\" id=\"chartSummary\">Grafik verisi hazırlanıyor.</div>"
           }
         ]
@@ -2982,7 +2978,7 @@
         "literal": "Tam yedek",
         "occurrences": [
           {
-            "line": 3011,
+            "line": 3024,
             "lineText": "              <button class=\"btn\" id=\"btnBackupLaunch\" type=\"button\" data-backup-launch>Tam yedek</button>"
           }
         ]
