@@ -16,7 +16,8 @@ test('Start opens Core and grid preserves real Back Forward and explicit Core re
   await open(page);await route(page,'home');
   await page.locator('#btnStart').click();await route(page,'pick');
   await expect(page.getByRole('button',{name:'Modülleri aç',exact:true})).toBeVisible();
-  await expect(page.locator('#coreModulesHint')).toBeVisible();
+  // UX-01A: redundant hint is intentionally hidden; the named grid button remains visible and usable.
+  await expect(page.locator('#coreModulesHint')).toBeHidden();
   await page.locator('#btnHomeFromPick').click();await route(page,'modules');
   await page.locator('#btnCoreFromModules').click();await route(page,'pick');
   await page.goForward();await route(page,'modules');

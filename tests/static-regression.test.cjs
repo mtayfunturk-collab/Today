@@ -10,12 +10,12 @@ const updatedHtml = fs.readFileSync(
   "utf8"
 );
 
-// Reviewed Today II home/manifest icon and shell changes; remaining 22 production hashes stay pinned.
+// Reviewed TD-II-UX-01D index and shell changes; remaining 22 production hashes stay pinned.
 const expectedProductionHashes = {
   "index.html":
-    "3a36427c2e37f403d1058d423a44a4f6b44cdd3e095f73a7d973604481a06d94",
+    "8f10b290835bfcfd5e77d86204836aad289c37ecaab6b0d7d91e8089c56caddf",
   "sw.js":
-    "fb540d27a9b516efbc97e479a2d5f3f5ebb28e9eed2e1ef14449f6b5eefaddd8",
+    "202615d7d4098ceaee10337965971c0f73509d253dffb99e33e79c1e1cdfc5ab",
   "modules/adapter-interfaces.js":
     "af8ff0d53ef71fcc321f13bd30aecd4cb9f654789e6a1dd06e540bb676bdabe5",
   "modules/error-manager.js":
@@ -1314,7 +1314,7 @@ test(
 );
 
 test(
-  "Service Worker foundation-113 ve 160 dosyalık kabuk kullanıyor",
+  "Service Worker foundation-117 ve 160 dosyalık kabuk kullanıyor",
   () => {
     const sw = fs.readFileSync(
       "sw.js",
@@ -1326,7 +1326,7 @@ test(
 
     assert.ok(
       sw.includes(
-        'const VERSION = "today-v2-foundation-113"'
+        'const VERSION = "today-v2-foundation-117"'
       )
     );
     assert.ok(shellMatch);

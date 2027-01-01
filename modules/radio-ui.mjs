@@ -56,7 +56,7 @@ export function mountRadioUI({root=document,directory=createLiveRadioDirectory()
  const consent=make('input',{id:'radioDirectoryConsent',type:'checkbox'});
  if(!preview){const label=make('label',{},'Radio Browser’a bağlanmayı kabul ediyorum. IP adresim ve arama/filtre seçimlerim bu dizine iletilir; Today geçmiş veya sağlık verimi göndermez.');label.prepend(consent);label.className='radioConsent';form.append(label);}
  const actions=make('div',{class:'radioActions'}),submit=make('button',{class:'back',type:'submit',id:'btnRadioSearch'},preview?'Örnek istasyonları göster':'İstasyonları yükle'),cancel=make('button',{class:'back',type:'button',id:'btnRadioCancel'},'İptal');cancel.disabled=true;actions.append(submit,cancel);form.append(actions);
- const status=make('p',{id:'radioStatus',role:'status','aria-live':'polite'},preview?'Henüz arama yapılmadı. Filtrelerini seçip örnek istasyonları açabilirsin.':'Henüz arama yapılmadı. Filtrelerini ve bağlantı iznini seçip istasyonları yükleyebilirsin.');
+ const status=make('p',{id:'radioStatus',role:'status','aria-live':'polite'},preview?'Henüz arama yapılmadı. Filtrelerini seçip örnek istasyonları açabilirsin.':'Henüz arama yapılmadı.');
  const list=make('ul',{id:'radioResults',class:'radioList','aria-label':preview?'Örnek istasyon sonuçları':'İstasyon sonuçları'});const next=make('button',{class:'back',type:'button',id:'btnRadioNext'},'Sonraki 30 kayıt');next.hidden=true;panel.append(form,status,list,next);
  let chosen=null;
  const playback=make('section',{class:'radioStation','aria-label':'Radyo oynatma'}),streamConsent=make('input',{id:'radioStreamConsent',type:'checkbox'});
@@ -75,7 +75,9 @@ export function mountRadioUI({root=document,directory=createLiveRadioDirectory()
  replayActions.set(player,{canReplay:()=>Boolean(chosen&&streamConsent.checked),replay:()=>{if(!chosen||!streamConsent.checked)return;if(player.getState().status==='paused')player.resume({userConfirmed:true});else start(chosen);}});
  streamConsent.addEventListener('change',()=>{if(!streamConsent.checked)player.stop();});
  stopButton.addEventListener('click',()=>player.stop());retry.addEventListener('click',()=>{if(chosen)start(chosen);});
- playback.append(streamLabel,playerStatus,retry,stopButton,make('p',{class:'mini'},'Canlı yayın internet kullanır. Bağlantı kesilirse otomatik yeniden başlamaz. Kesintisiz arka plan oynatma garanti edilmez. Bu cihazda ses düzeyini sistem tuşlarıyla ayarlayabilirsin.'));
+ const playbackDetails=make('details',{class:'radioPlaybackDetails'});
+ playbackDetails.append(make('summary',{},'Oynatma bilgisi'),make('p',{class:'mini'},'Canlı yayın internet kullanır. Bağlantı kesilirse otomatik yeniden başlamaz. Kesintisiz arka plan oynatma garanti edilmez. Bu cihazda ses düzeyini sistem tuşlarıyla ayarlayabilirsin.'));
+ playback.append(streamLabel,playerStatus,retry,stopButton,playbackDetails);
  if(!preview)panel.prepend(playback);player.subscribe(reflectPlayer);reflectPlayer();
  let epoch=0,busy=false,offset=0,lastQuery=null;
  const pageQuery=()=>({query:query.value,countryCode:country.value,language:language.value,genre:genre.value});

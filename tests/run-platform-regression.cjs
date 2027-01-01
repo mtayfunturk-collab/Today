@@ -48,7 +48,7 @@ const TEST_GROUPS = Object.freeze([
   },
   {
     file: "tests/core-static-copy.test.cjs",
-    count: 26
+    count: 27
   },
   {
     file: "tests/core-save-status.test.cjs",

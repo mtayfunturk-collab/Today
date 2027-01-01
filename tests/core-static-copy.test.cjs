@@ -140,7 +140,7 @@ const { JSDOM } = require('jsdom');
     const sw = fs.readFileSync('sw.js', 'utf8');
     for (const file of ['core-static-copy-ui.mjs', 'core-static-copy.mjs', 'date-presentation.mjs', 'locales/core-tr.mjs']) assert.ok(sw.includes(`"./modules/${file}"`), file);
     assert.equal((html.match(/<script type="module" src="\.\/modules\/core-static-copy-ui\.mjs"><\/script>/g) || []).length, 1);
-    assert.ok(sw.includes('today-v2-foundation-113'));
+    assert.ok(sw.includes('today-v2-foundation-117'));
   });
   await test('All 29 shared targets resolve once and match normalized HTML fallback', () => {
     const doc = make();
@@ -165,6 +165,18 @@ const { JSDOM } = require('jsdom');
       const node = doc.querySelector(b.selector);
       assert.equal(b.field === 'text' ? node.textContent : node.getAttribute(b.field), CORE_TR[b.key], b.key);
     }
+  });
+  await test('Settings privacy disclosure retains translated copy without opening itself', () => {
+    const doc = make();
+    const details = doc.querySelector('#accSettingsBody .settingsInfo');
+    const p = details.querySelector('p.mini');
+    const summary = details.querySelector('summary');
+    assert.equal(details.open, false);
+    apply(doc, { ...CORE_TR, 'settings.storage': 'Sentetik gizlilik metni' });
+    assert.equal(p.textContent, 'Sentetik gizlilik metni');
+    assert.equal(summary.textContent, 'Gizlilik ve veriler');
+    assert.equal(details.open, false);
+    assert.equal(details.querySelector('p.mini'), p);
   });
   await test('Changing option text preserves every theme value selection focus and change listener', () => {
     for (const value of ['system', 'light', 'dark', 'contrast']) {

@@ -1859,6 +1859,47 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
 #todayIIPreview article {padding:12px;border:1px solid var(--stroke);border-radius:12px;margin:10px 0}
 #todayIIPreview [hidden] {display:none!important}
 
+/* TD-II-UX-01A: hide redundant copy, not data or action feedback. */
+[data-view="home"] > .sub,
+[data-view="pick"] #coreModulesHint,
+[data-view="pick"] .cdesc,
+[data-view="pick"] .colors + .mini,
+[data-view="modules"] .moduleText small {display:none!important}
+[data-view="modules"] .moduleCard {min-height:104px;padding:12px 10px;gap:8px}
+[data-view="modules"] .moduleText strong {font-size:16px;line-height:1.25}
+[data-view="home"] .brandTagline {font-family:ui-monospace,monospace;text-align:center;color:var(--muted);font-size:14px;margin:0 0 24px;overflow-wrap:anywhere}
+#accSettingsBody .aboutDetails {margin-top:12px;color:var(--muted)}
+#accSettingsBody .aboutDetails summary {cursor:pointer;min-height:44px;display:list-item;padding:12px 0}
+#accSettingsBody .aboutDetails .build {text-align:left;margin:0 0 12px;opacity:1}
+
+/* TD-II-UX-01C: settings is its own visual surface on the existing route. */
+body[data-route="settings"] [data-view="calendar"] > :is(.calHead,#calGrid,.toolbar,#accStats),
+body[data-route="settings"] #calPill {display:none}
+body[data-route="settings"] #accSettings {margin-top:0}
+#accSettingsBody .settingsInfo summary,
+#aiContextPanel .aiMethodHelp summary {cursor:pointer;min-height:44px;padding:10px 0;display:list-item;color:var(--muted);overflow-wrap:anywhere}
+#accSettingsBody .settingsInfo p {margin:0 0 12px;color:var(--muted);line-height:1.5}
+#aiContextPanel .aiMethodHelp p {margin:0 0 12px;line-height:1.5}
+#aiContextPanel .aiContextScopeGroup {padding:8px 12px}
+#aiContextPanel .aiContextScopes {gap:8px}
+#aiContextPanel > h3 {text-align:left}
+
+/* TD-II-UX-01B: remove generic descriptions; keep state, controls and consent. */
+[data-view="health"] :is(.healthHubIntro,.wellnessHubIntro,.sportHubIntro,.nutritionHubIntro),
+[data-view="health"] .healthHubCopy > span,
+[data-view="health"] :is(.wellnessHubCardCopy,.sportHubCardCopy,.nutritionHubCardCopy) > small,
+[data-view="sky"] .skyHubIntro,
+[data-view="sky"] .skyCardCopy > span:not(.skyCardMeta),
+[data-view="radio"] > .sub,
+[data-view="focus"] > .sub,
+[data-view="plans"] > .sub,
+[data-view="places"] > .sub {display:none!important}
+[data-view="health"] :is(.healthHubCard,.wellnessHubCard,.wellnessHistoryButton,.sportHubCard,.nutritionHubCard),
+[data-view="sky"] .skyHubCard {min-height:64px;gap:10px}
+[data-view="radio"] :is(.radioHelp,.radioPlaybackDetails) {color:var(--muted);font-size:14px;line-height:1.5;margin:6px 0}
+[data-view="radio"] :is(.radioHelp,.radioPlaybackDetails) > summary {min-height:44px;padding:10px 0;cursor:pointer}
+[data-view="radio"] :is(.radioHelp,.radioPlaybackDetails) > p {margin:4px 0 12px}
+
 </style>
 </head>
 
@@ -1878,11 +1919,11 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
       >
         <h1 class="title" id="homeTitle" data-view-title tabindex="-1">Today II</h1>
         <div class="sub">verileriniz sadece bu cihazda kaydedilmektedir.</div>
+        <p class="brandTagline">Integrated Intelligence</p>
 
         <button class="btn" id="btnStart" type="button">Başla</button>
-        <button class="ghost" id="btnTodayIIPreview" type="button" disabled>Today II · Gözlemler (örnek)</button>
+        <button class="ghost" id="btnTodayIIPreview" type="button" disabled>Gözlemler (örnek)</button>
 
-       <div class="build mini build" id="buildTag">build: —</div>
         <div class="status" id="statusHome" role="status" aria-live="polite" aria-atomic="true"></div>
       </div>
 
@@ -1974,7 +2015,7 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
       <section class="inner" data-view="radio" role="main" aria-labelledby="radioTitle" aria-hidden="true">
         <div class="topbar"><h1 class="title" id="radioTitle" data-view-title tabindex="-1">Today Radio</h1><button class="back" id="btnRadioBack" type="button">Modüller</button></div>
         <p class="sub">Türkiye ve dünyadan istasyonları keşfet ve dinle.</p>
-        <p class="mini">Arama için Radio Browser’a bağlantı izni gerekir. Sayfayı açmak bağlantı başlatmaz; dinleme geçmişi tutulmaz.</p>
+        <details class="radioHelp"><summary>Bağlantı ve gizlilik</summary><p class="mini">Arama için Radio Browser’a bağlantı izni gerekir. Sayfayı açmak bağlantı başlatmaz; dinleme geçmişi tutulmaz.</p></details>
         <div id="radioPanel"></div>
       </section>
 
@@ -2051,7 +2092,7 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
             class="back"
             id="btnHomeFromPick"
             type="button"
-            aria-label="Modülleri aç" aria-describedby="coreModulesHint"
+            aria-label="Modülleri aç"
           >
             <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
           </button>
@@ -2079,7 +2120,6 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
             tabindex="0"
             aria-checked="false"
             aria-labelledby="choiceATitle"
-            aria-describedby="choiceADesc"
           >
             <div class="radio" aria-hidden="true"></div>
             <div>
@@ -2095,7 +2135,6 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
             tabindex="-1"
             aria-checked="false"
             aria-labelledby="choiceBTitle"
-            aria-describedby="choiceBDesc"
           >
             <div class="radio" aria-hidden="true"></div>
             <div>
@@ -2111,7 +2150,6 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
             tabindex="-1"
             aria-checked="false"
             aria-labelledby="choiceCTitle"
-            aria-describedby="choiceCDesc"
           >
             <div class="radio" aria-hidden="true"></div>
             <div>
@@ -3003,9 +3041,12 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
               </select>
             </div>
 
-            <div class="mini" style="margin-top:12px;">
-              Bu uygulama şu an backend kullanmıyor. Veriler cihazda tutulur.
-            </div>
+            <details class="settingsInfo"><summary>Gizlilik ve veriler</summary>
+              <p class="mini">Bu uygulama şu an backend kullanmıyor. Veriler cihazda tutulur.</p>
+            </details>
+            <details class="aboutDetails"><summary>Hakkında</summary>
+              <div class="build mini" id="buildTag">build: —</div>
+            </details>
 
             <div class="field" style="margin-top:12px;">
               <button class="btn" id="btnBackupLaunch" type="button" data-backup-launch>Tam yedek</button>
@@ -3179,6 +3220,7 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
               </div>
 
               <div class="aiAnalysisRequest" id="aiAnalysisRequest" hidden>
+                <details class="aiMethodHelp"><summary>Değerlendirme yöntemi</summary>
                 <p>
                   Bugünkü öneriye bak; günlük seçim, uyku ve enerji kayıtlarını
                   değerlendirir. “Zordu bugün” ile kısa uyku ya da düşük enerji
@@ -3186,6 +3228,7 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
                   hazırlayabilir. Son 7 güne bak yalnız günlük seçim ile kısa
                   uyku tekrarını inceler. Sky bu değerlendirmelerde kullanılmaz.
                 </p>
+                </details>
                 <div class="smallBtns">
                   <button class="ghost" id="btnAiAnalysis" type="button">
                     Bugünkü öneriye bak
@@ -4647,6 +4690,8 @@ $("#btnModulesFromSettings").addEventListener("click", () => router.navigate("mo
       to === "statistics" ||
       to === "settings"
     ) {
+      $('[data-view="calendar"]').setAttribute("aria-labelledby",
+        to === "settings" ? "accSettingsHead" : "calPill");
       setAccordionState(
         "#accStats",
         to === "statistics"

@@ -73,7 +73,7 @@ test('Offline reload runs the cached binding dependency chain and preserves save
   await page.evaluate(() => navigator.serviceWorker.ready);
   await expect.poll(() => page.evaluate(() => Boolean(navigator.serviceWorker.controller))).toBe(true);
   const cached = await page.evaluate(async () => {
-    const cache = await caches.open('today-cache-today-v2-foundation-113');
+    const cache = await caches.open('today-cache-today-v2-foundation-117');
     return Promise.all(['core-static-copy-ui.mjs', 'core-static-copy.mjs', 'date-presentation.mjs', 'locales/core-tr.mjs']
       .map(async name => Boolean(await cache.match(new URL('./modules/' + name, location.href)))));
   });
@@ -98,4 +98,129 @@ test('Offline reload runs the cached binding dependency chain and preserves save
   await page.locator('#btnStart').click();
   await expect(page.locator('#note')).toHaveValue('Sentetik çevrimdışı not');
   expect(await page.evaluate(() => document.documentElement.lang)).toBe('tr');
+});
+
+
+test('UX-01A: minimal home, Core and module cards preserve actions and saved note', async ({ page, context }) => {
+  await context.addInitScript(() => Object.defineProperty(navigator, 'serviceWorker', { value: undefined }));
+  await open(page);
+  await expect(page.locator('#homeTitle')).toHaveText('Today II');
+  await expect(page.locator('[data-view="home"] > .sub')).toBeHidden();
+  await expect(page.locator('#buildTag')).toBeHidden();
+  await expect(page.locator('#btnTodayIIPreview')).toHaveText('Gözlemler (örnek)');
+  await page.locator('#btnStart').click();
+  await expect(page.locator('#coreModulesHint')).toBeHidden();
+  await expect(page.locator('.choice .cdesc').first()).toBeHidden();
+  await expect(page.locator('[data-view="pick"] .colors + .mini')).toBeHidden();
+  await expect(page.locator('#choices [role="radio"]')).toHaveCount(3);
+  await expect(page.locator('[data-view="pick"] .cbtn')).toHaveCount(12);
+  await page.locator('#note').fill('UX sentetik kayıt');
+  await page.locator('#btnHomeFromPick').click();
+  await expect(page.locator('[data-view="modules"] .moduleCard')).toHaveCount(7);
+  for (const desc of await page.locator('[data-view="modules"] .moduleText small').all()) await expect(desc).toBeHidden();
+  await page.locator('#btnCoreFromModules').click();
+  await expect(page.locator('#note')).toHaveValue('UX sentetik kayıt');
+  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('today_store_v2')).days[TodayDay.todayKey()]?.note)).toBe('UX sentetik kayıt');
+  await page.locator('#btnSettingsFromPick').click();
+  await expect(page.locator('#btnBackupLaunch')).toBeVisible();
+  await expect(page.locator('#buildTag')).toBeHidden();
+  await page.locator('.aboutDetails summary').click();
+  await expect(page.locator('#buildTag')).toBeVisible();
+  await expect(page.locator('#buildTag')).toContainText('2.23.3');
+});
+
+
+test('UX-01B: module introductions are quiet while health actions, Sky profile and Radio consent remain available', async ({page,context}) => {
+  await context.addInitScript(() => Object.defineProperty(navigator, 'serviceWorker', {value:undefined}));
+  await open(page);
+  await page.locator('#btnStart').click();
+  await page.locator('#btnHomeFromPick').click();
+  await page.locator('#btnModuleHealth').click();
+  await expect(page.locator('.healthHubIntro')).toBeHidden();
+  await expect(page.locator('[data-health-hub-open]')).toHaveCount(3);
+  await page.locator('[data-health-hub-open="wellness"]').click();
+  await expect(page.locator('.wellnessHubIntro')).toBeHidden();
+  await expect(page.locator('[data-wellness-open="personalData"]')).toBeVisible();
+  await page.locator('[data-view="health"] [data-open-module="sky"]').click();
+  await expect(page.locator('.skyHubIntro')).toBeHidden();
+  await expect(page.locator('#skyPrimaryDescription')).toBeHidden();
+  await expect(page.locator('#skyPrimaryMeta')).toBeVisible();
+  await expect(page.locator('#skyPrimaryMeta')).toHaveText('Profil gerekli');
+  await page.locator('[data-view="sky"] [data-open-module="radio"]').click();
+  await expect(page.locator('#radioDirectoryConsent')).toBeVisible();
+  await expect(page.locator('#radioDirectoryConsent')).not.toBeChecked();
+  await expect(page.locator('#radioStreamConsent')).toBeVisible();
+  await expect(page.locator('#radioStreamConsent')).not.toBeChecked();
+  await expect(page.locator('.radioHelp p')).toBeHidden();
+  await page.locator('.radioHelp summary').click();
+  await expect(page.locator('.radioHelp p')).toBeVisible();
+  await expect(page.locator('.radioPlaybackDetails p')).toBeHidden();
+  await page.locator('.radioPlaybackDetails summary').click();
+  await expect(page.locator('.radioPlaybackDetails p')).toBeVisible();
+  await expect(page.locator('#radioResults li')).toHaveCount(0);
+});
+
+
+test('UX-01C: settings hides unrelated calendar, keeps consent and controls, restores calendar on exit', async ({page,context}) => {
+  await context.addInitScript(() => Object.defineProperty(navigator, 'serviceWorker', {value:undefined}));
+  await open(page);
+  await page.locator('#btnStart').click();
+  await page.locator('#btnCalendar').click();
+  await expect(page.locator('#calGrid')).toBeVisible();
+  await page.locator('#btnOpenSettings').click();
+  await expect(page.locator('body')).toHaveAttribute('data-route','settings');
+  await expect(page.locator('[data-view="calendar"]')).toHaveAttribute('aria-labelledby','accSettingsHead');
+  await expect(page.locator('#calGrid')).toBeHidden();
+  await expect(page.locator('#calPill')).toBeHidden();
+  await expect(page.locator('#accStats')).toBeHidden();
+  await expect(page.locator('#themeSelect')).toBeVisible();
+  await expect(page.locator('#btnBackupLaunch')).toBeVisible();
+  await expect(page.locator('.settingsInfo p')).toBeHidden();
+  await page.locator('.settingsInfo summary').click();
+  await expect(page.locator('.settingsInfo p')).toContainText('Veriler cihazda tutulur.');
+  await expect(page.locator('.settingsInfo p')).toBeVisible();
+  await expect(page.locator('.aiContextPurpose')).toBeVisible();
+  await expect(page.locator('#aiConsentConfirm')).toBeVisible();
+  await expect(page.locator('#aiConsentConfirm')).not.toBeChecked();
+  await expect(page.locator('#btnAiContextPreview')).toBeVisible();
+  await expect(page.locator('#notificationArchiveConsent')).toBeVisible();
+  await page.locator('#accSettingsHead').click();
+  await expect(page.locator('body')).toHaveAttribute('data-route','calendar');
+  await expect(page.locator('[data-view="calendar"]')).toHaveAttribute('aria-labelledby','calPill');
+  await expect(page.locator('#calGrid')).toBeVisible();
+  await expect(page.locator('#calPill')).toBeVisible();
+  await expect(page.locator('#accSettingsBody')).toBeHidden();
+});
+
+
+test('UX-01D: combined 12-route narrow screen review across three themes', async ({page,context}) => {
+  test.setTimeout(90000);
+  await context.addInitScript(() => Object.defineProperty(navigator, 'serviceWorker', {value:undefined}));
+  await page.setViewportSize({width:320,height:640});
+  await open(page);
+  const routes = ['home','pick','modules','health','sky','radio','focus','plans','places','calendar','statistics','settings'];
+  for (const theme of ['light','dark','contrast']) {
+    await page.evaluate(() => TodayRouter.navigate('settings'));
+    await page.locator('#themeSelect').selectOption(theme);
+    await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
+    for (const route of routes) {
+      await page.evaluate(name => TodayRouter.navigate(name),route);
+      await expect(page.locator('body')).toHaveAttribute('data-route',route);
+      const view = ['statistics','settings'].includes(route) ? 'calendar' : route;
+      await expect(page.locator('[data-view].show')).toHaveCount(1);
+      await expect(page.locator('[data-view="'+view+'"]')).toHaveAttribute('aria-hidden','false');
+      await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
+        {message:theme+' / '+route+' fits narrow viewport'}).toBe(true);
+    }
+  }
+  await page.locator('#btnCoreFromSettings').click();
+  await page.locator('[data-choice="B"]').click();
+  await page.locator('[data-color="mint"]').click();
+  await page.locator('#note').fill('UX-01D sentetik kayıt');
+  await page.locator('#btnHomeFromPick').click();
+  await page.locator('#btnCoreFromModules').click();
+  await expect(page.locator('#note')).toHaveValue('UX-01D sentetik kayıt');
+  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('today_store_v2')).days[TodayDay.todayKey()])).toMatchObject({
+    choice:'B',color:'mint',note:'UX-01D sentetik kayıt'
+  });
 });
