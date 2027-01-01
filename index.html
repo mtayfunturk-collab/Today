@@ -1872,6 +1872,18 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
 #accSettingsBody .aboutDetails summary {cursor:pointer;min-height:44px;display:list-item;padding:12px 0}
 #accSettingsBody .aboutDetails .build {text-align:left;margin:0 0 12px;opacity:1}
 
+/* TD-II-UX-01C: settings is its own visual surface on the existing route. */
+body[data-route="settings"] [data-view="calendar"] > :is(.calHead,#calGrid,.toolbar,#accStats),
+body[data-route="settings"] #calPill {display:none}
+body[data-route="settings"] #accSettings {margin-top:0}
+#accSettingsBody .settingsInfo summary,
+#aiContextPanel .aiMethodHelp summary {cursor:pointer;min-height:44px;padding:10px 0;display:list-item;color:var(--muted);overflow-wrap:anywhere}
+#accSettingsBody .settingsInfo p {margin:0 0 12px;color:var(--muted);line-height:1.5}
+#aiContextPanel .aiMethodHelp p {margin:0 0 12px;line-height:1.5}
+#aiContextPanel .aiContextScopeGroup {padding:8px 12px}
+#aiContextPanel .aiContextScopes {gap:8px}
+#aiContextPanel > h3 {text-align:left}
+
 /* TD-II-UX-01B: remove generic descriptions; keep state, controls and consent. */
 [data-view="health"] :is(.healthHubIntro,.wellnessHubIntro,.sportHubIntro,.nutritionHubIntro),
 [data-view="health"] .healthHubCopy > span,
@@ -3029,9 +3041,9 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
               </select>
             </div>
 
-            <div class="mini" style="margin-top:12px;">
-              Bu uygulama şu an backend kullanmıyor. Veriler cihazda tutulur.
-            </div>
+            <details class="settingsInfo"><summary>Gizlilik ve veriler</summary>
+              <p class="mini">Bu uygulama şu an backend kullanmıyor. Veriler cihazda tutulur.</p>
+            </details>
             <details class="aboutDetails"><summary>Hakkında</summary>
               <div class="build mini" id="buildTag">build: —</div>
             </details>
@@ -3208,6 +3220,7 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
               </div>
 
               <div class="aiAnalysisRequest" id="aiAnalysisRequest" hidden>
+                <details class="aiMethodHelp"><summary>Değerlendirme yöntemi</summary>
                 <p>
                   Bugünkü öneriye bak; günlük seçim, uyku ve enerji kayıtlarını
                   değerlendirir. “Zordu bugün” ile kısa uyku ya da düşük enerji
@@ -3215,6 +3228,7 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
                   hazırlayabilir. Son 7 güne bak yalnız günlük seçim ile kısa
                   uyku tekrarını inceler. Sky bu değerlendirmelerde kullanılmaz.
                 </p>
+                </details>
                 <div class="smallBtns">
                   <button class="ghost" id="btnAiAnalysis" type="button">
                     Bugünkü öneriye bak
@@ -4676,6 +4690,8 @@ $("#btnModulesFromSettings").addEventListener("click", () => router.navigate("mo
       to === "statistics" ||
       to === "settings"
     ) {
+      $('[data-view="calendar"]').setAttribute("aria-labelledby",
+        to === "settings" ? "accSettingsHead" : "calPill");
       setAccordionState(
         "#accStats",
         to === "statistics"
