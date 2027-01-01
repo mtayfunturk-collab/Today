@@ -43,7 +43,7 @@ test('PWA brand and scope preserved, explicit shell dependencies and no user dat
  const html=read('index.html'),sw=read('sw.js'),manifest=JSON.parse(read('manifest.json')),ui=read('modules/today-ii-preview-ui.mjs');
  assert.match(html,/id="btnTodayIIPreview" type="button" disabled/);assert.match(html,/Yalnız örnek veriler kullanılır/);assert.match(html,/<title>Today II<\/title>/);
  assert.equal(manifest.name,'Today II');assert.equal(manifest.id,'./');assert.equal(manifest.start_url,'./index.html');assert.equal(manifest.scope,'./');
- assert.match(sw,/today-v2-foundation-114/);
+ assert.match(sw,/today-v2-foundation-115/);
  for(const f of ['modules/today-ii-preview-ui.mjs',...['observation-screen-v094','integration-preview-v093','trend-aware-baseline','calibration-v09','change-aware-baseline','personal-baseline','guarded-multiscale','hardened-association','integrated-association'].map(n=>'Today-AI-Engine/experiments/td-ii-01/'+n+'.mjs')])assert.ok(sw.includes('"./'+f+'"'),f);
  assert.doesNotMatch(ui,/localStorage|sessionStorage|indexedDB|fetch\(|TodayStorage|navigator\.permissions|innerHTML/);
 });

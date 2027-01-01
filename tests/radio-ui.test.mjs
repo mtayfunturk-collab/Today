@@ -113,4 +113,17 @@ await check('shared mini host keeps one player outside routed views and opens Ra
  assert.equal(f.plays(),0);
  assert.equal(f.view.localStorage.length,0);
 });
+await check('optional playback information is collapsed without altering live consent or making requests',()=>{
+ const f=fixture({cancel(){},search(){throw Error('unexpected search');}},{mode:'live'});
+ const info=f.doc.querySelector('.radioPlaybackDetails');
+ assert.equal(info.open,false);
+ assert.equal(info.querySelector('summary').textContent,'Oynatma bilgisi');
+ assert.match(info.querySelector('p').textContent,/Kesintisiz arka plan oynatma garanti edilmez/);
+ for(const id of ['radioDirectoryConsent','radioStreamConsent']){
+  const input=f.doc.getElementById(id);
+  assert(!input.checked);assert.equal(input.closest('details'),null);
+  assert.match(input.parentElement.textContent,/IP adresim/);
+ }
+ assert.equal(f.doc.querySelectorAll('#radioResults li').length,0);
+});
 console.log(`NUT-RADIO UI: ${passed}/${passed} başarılı`);

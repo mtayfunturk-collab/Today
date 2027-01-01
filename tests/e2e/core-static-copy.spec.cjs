@@ -73,7 +73,7 @@ test('Offline reload runs the cached binding dependency chain and preserves save
   await page.evaluate(() => navigator.serviceWorker.ready);
   await expect.poll(() => page.evaluate(() => Boolean(navigator.serviceWorker.controller))).toBe(true);
   const cached = await page.evaluate(async () => {
-    const cache = await caches.open('today-cache-today-v2-foundation-114');
+    const cache = await caches.open('today-cache-today-v2-foundation-115');
     return Promise.all(['core-static-copy-ui.mjs', 'core-static-copy.mjs', 'date-presentation.mjs', 'locales/core-tr.mjs']
       .map(async name => Boolean(await cache.match(new URL('./modules/' + name, location.href)))));
   });
@@ -127,4 +127,35 @@ test('UX-01A: minimal home, Core and module cards preserve actions and saved not
   await page.locator('.aboutDetails summary').click();
   await expect(page.locator('#buildTag')).toBeVisible();
   await expect(page.locator('#buildTag')).toContainText('2.23.3');
+});
+
+
+test('UX-01B: module introductions are quiet while health actions, Sky profile and Radio consent remain available', async ({page,context}) => {
+  await context.addInitScript(() => Object.defineProperty(navigator, 'serviceWorker', {value:undefined}));
+  await open(page);
+  await page.locator('#btnStart').click();
+  await page.locator('#btnHomeFromPick').click();
+  await page.locator('#btnModuleHealth').click();
+  await expect(page.locator('.healthHubIntro')).toBeHidden();
+  await expect(page.locator('[data-health-hub-open]')).toHaveCount(3);
+  await page.locator('[data-health-hub-open="wellness"]').click();
+  await expect(page.locator('.wellnessHubIntro')).toBeHidden();
+  await expect(page.locator('[data-wellness-open="personalData"]')).toBeVisible();
+  await page.locator('[data-view="health"] [data-open-module="sky"]').click();
+  await expect(page.locator('.skyHubIntro')).toBeHidden();
+  await expect(page.locator('#skyPrimaryDescription')).toBeHidden();
+  await expect(page.locator('#skyPrimaryMeta')).toBeVisible();
+  await expect(page.locator('#skyPrimaryMeta')).toHaveText('Profil gerekli');
+  await page.locator('[data-view="sky"] [data-open-module="radio"]').click();
+  await expect(page.locator('#radioDirectoryConsent')).toBeVisible();
+  await expect(page.locator('#radioDirectoryConsent')).not.toBeChecked();
+  await expect(page.locator('#radioStreamConsent')).toBeVisible();
+  await expect(page.locator('#radioStreamConsent')).not.toBeChecked();
+  await expect(page.locator('.radioHelp p')).toBeHidden();
+  await page.locator('.radioHelp summary').click();
+  await expect(page.locator('.radioHelp p')).toBeVisible();
+  await expect(page.locator('.radioPlaybackDetails p')).toBeHidden();
+  await page.locator('.radioPlaybackDetails summary').click();
+  await expect(page.locator('.radioPlaybackDetails p')).toBeVisible();
+  await expect(page.locator('#radioResults li')).toHaveCount(0);
 });
