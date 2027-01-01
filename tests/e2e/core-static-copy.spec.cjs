@@ -73,7 +73,7 @@ test('Offline reload runs the cached binding dependency chain and preserves save
   await page.evaluate(() => navigator.serviceWorker.ready);
   await expect.poll(() => page.evaluate(() => Boolean(navigator.serviceWorker.controller))).toBe(true);
   const cached = await page.evaluate(async () => {
-    const cache = await caches.open('today-cache-today-v2-foundation-116');
+    const cache = await caches.open('today-cache-today-v2-foundation-117');
     return Promise.all(['core-static-copy-ui.mjs', 'core-static-copy.mjs', 'date-presentation.mjs', 'locales/core-tr.mjs']
       .map(async name => Boolean(await cache.match(new URL('./modules/' + name, location.href)))));
   });
@@ -190,4 +190,37 @@ test('UX-01C: settings hides unrelated calendar, keeps consent and controls, res
   await expect(page.locator('#calGrid')).toBeVisible();
   await expect(page.locator('#calPill')).toBeVisible();
   await expect(page.locator('#accSettingsBody')).toBeHidden();
+});
+
+
+test('UX-01D: combined 12-route narrow screen review across three themes', async ({page,context}) => {
+  test.setTimeout(90000);
+  await context.addInitScript(() => Object.defineProperty(navigator, 'serviceWorker', {value:undefined}));
+  await page.setViewportSize({width:320,height:640});
+  await open(page);
+  const routes = ['home','pick','modules','health','sky','radio','focus','plans','places','calendar','statistics','settings'];
+  for (const theme of ['light','dark','contrast']) {
+    await page.evaluate(() => TodayRouter.navigate('settings'));
+    await page.locator('#themeSelect').selectOption(theme);
+    await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
+    for (const route of routes) {
+      await page.evaluate(name => TodayRouter.navigate(name),route);
+      await expect(page.locator('body')).toHaveAttribute('data-route',route);
+      const view = ['statistics','settings'].includes(route) ? 'calendar' : route;
+      await expect(page.locator('[data-view].show')).toHaveCount(1);
+      await expect(page.locator('[data-view="'+view+'"]')).toHaveAttribute('aria-hidden','false');
+      await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
+        {message:theme+' / '+route+' fits narrow viewport'}).toBe(true);
+    }
+  }
+  await page.locator('#btnCoreFromSettings').click();
+  await page.locator('[data-choice="B"]').click();
+  await page.locator('[data-color="mint"]').click();
+  await page.locator('#note').fill('UX-01D sentetik kayıt');
+  await page.locator('#btnHomeFromPick').click();
+  await page.locator('#btnCoreFromModules').click();
+  await expect(page.locator('#note')).toHaveValue('UX-01D sentetik kayıt');
+  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('today_store_v2')).days[TodayDay.todayKey()])).toMatchObject({
+    choice:'B',color:'mint',note:'UX-01D sentetik kayıt'
+  });
 });
