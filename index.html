@@ -1872,6 +1872,22 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
 #accSettingsBody .aboutDetails summary {cursor:pointer;min-height:44px;display:list-item;padding:12px 0}
 #accSettingsBody .aboutDetails .build {text-align:left;margin:0 0 12px;opacity:1}
 
+/* TD-II-UX-01B: remove generic descriptions; keep state, controls and consent. */
+[data-view="health"] :is(.healthHubIntro,.wellnessHubIntro,.sportHubIntro,.nutritionHubIntro),
+[data-view="health"] .healthHubCopy > span,
+[data-view="health"] :is(.wellnessHubCardCopy,.sportHubCardCopy,.nutritionHubCardCopy) > small,
+[data-view="sky"] .skyHubIntro,
+[data-view="sky"] .skyCardCopy > span:not(.skyCardMeta),
+[data-view="radio"] > .sub,
+[data-view="focus"] > .sub,
+[data-view="plans"] > .sub,
+[data-view="places"] > .sub {display:none!important}
+[data-view="health"] :is(.healthHubCard,.wellnessHubCard,.wellnessHistoryButton,.sportHubCard,.nutritionHubCard),
+[data-view="sky"] .skyHubCard {min-height:64px;gap:10px}
+[data-view="radio"] :is(.radioHelp,.radioPlaybackDetails) {color:var(--muted);font-size:14px;line-height:1.5;margin:6px 0}
+[data-view="radio"] :is(.radioHelp,.radioPlaybackDetails) > summary {min-height:44px;padding:10px 0;cursor:pointer}
+[data-view="radio"] :is(.radioHelp,.radioPlaybackDetails) > p {margin:4px 0 12px}
+
 </style>
 </head>
 
@@ -1987,7 +2003,7 @@ html[data-theme="light"] #aiContextPanel select {color-scheme:light}
       <section class="inner" data-view="radio" role="main" aria-labelledby="radioTitle" aria-hidden="true">
         <div class="topbar"><h1 class="title" id="radioTitle" data-view-title tabindex="-1">Today Radio</h1><button class="back" id="btnRadioBack" type="button">Modüller</button></div>
         <p class="sub">Türkiye ve dünyadan istasyonları keşfet ve dinle.</p>
-        <p class="mini">Arama için Radio Browser’a bağlantı izni gerekir. Sayfayı açmak bağlantı başlatmaz; dinleme geçmişi tutulmaz.</p>
+        <details class="radioHelp"><summary>Bağlantı ve gizlilik</summary><p class="mini">Arama için Radio Browser’a bağlantı izni gerekir. Sayfayı açmak bağlantı başlatmaz; dinleme geçmişi tutulmaz.</p></details>
         <div id="radioPanel"></div>
       </section>
 
